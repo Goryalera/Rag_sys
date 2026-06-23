@@ -1,0 +1,25 @@
+Source: PPG/2012/page_29.pdf
+FinQA ID: PPG/2012/page_29.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+see note 3 , 201cworking capital detail 201d under item 8 of this form 10-k for further information related to the components of the company 2019s operating working capital .
+we believe operating working capital represents the key components of working capital under the operating control of our businesses .
+operating working capital at december 31 , 2012 and 2011 was $ 2.9 billion and $ 2.7 billion , respectively .
+a key metric we use to measure our working capital management is operating working capital as a percentage of sales ( fourth quarter sales annualized ) . .
+
+Financial table:
+| (Millions, except percentages) | 2012 | 2011 |
+| --- | --- | --- |
+| Trade Receivables, net | $2,568 | $2,512 |
+| Inventories, FIFO | 1,930 | 1,839 |
+| Trade Creditor's Liabilities | 1,620 | 1,612 |
+| Operating Working Capital | $2,878 | $2,739 |
+| Operating Working Capital as % of Sales | 19.7% | 19.5% |
+
+Context after table:
+operating working capital at december 31 , 2012 increased $ 139 million compared with the prior year end level ; however , excluding the impact of currency and acquisitions , the change was a decrease of $ 21 million during the year ended december 31 , 2012 .
+this decrease was the net result of decreases in all components of operating working capital .
+trade receivables from customers , net , as a percentage of fourth quarter sales , annualized , for 2012 was 17.6% ( 17.6 % ) , down slightly from 17.9% ( 17.9 % ) for 2011 .
+days sales outstanding was 61 days in 2012 , a one day improvement from 2011 .

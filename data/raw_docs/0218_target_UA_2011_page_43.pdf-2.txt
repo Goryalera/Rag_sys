@@ -1,0 +1,22 @@
+Source: UA/2011/page_43.pdf
+FinQA ID: UA/2011/page_43.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the increase in 2010 was due to higher net losses on the combined foreign currency exchange rate changes on transactions denominated in the euro and canadian dollar and our derivative financial instruments as compared to 2009 .
+provision for income taxes increased $ 4.8 million to $ 40.4 million in 2010 from $ 35.6 million in 2009 .
+our effective tax rate was 37.1% ( 37.1 % ) in 2010 compared to 43.2% ( 43.2 % ) in 2009 , primarily due to tax planning strategies and federal and state tax credits reducing the effective tax rate , partially offset by a valuation allowance recorded against our foreign net operating loss carryforward .
+segment results of operations year ended december 31 , 2011 compared to year ended december 31 , 2010 net revenues by geographic region are summarized below: .
+
+Financial table:
+|  | Year Ended December 31, |  |  |  |
+| --- | --- | --- | --- | --- |
+| <i>(In thousands)</i> | 2011 | 2010 | $ Change | % Change |
+| North America | $1,383,346 | $997,816 | $385,530 | 38.6% |
+| Other foreign countries | 89,338 | 66,111 | 23,227 | 35.1 |
+| Total net revenues | $1,472,684 | $1,063,927 | $408,757 | 38.4% |
+
+Context after table:
+net revenues in our north american operating segment increased $ 385.5 million to $ 1383.3 million in 2011 from $ 997.8 million in 2010 primarily due to the items discussed above in the consolidated results of operations .
+net revenues in other foreign countries increased by $ 23.2 million to $ 89.3 million in 2011 from $ 66.1 million in 2010 primarily due to footwear shipments to our dome licensee , as well as unit sales growth to our distributors in our latin american operating segment. .

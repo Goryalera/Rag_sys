@@ -1,0 +1,23 @@
+Source: APD/2016/page_40.pdf
+FinQA ID: APD/2016/page_40.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+this included a loss , net of tax , of $ 7.5 for the cost of efw land leases and commercial and administrative expenses .
+this loss was partially offset by a gain of $ 3.9 for the sale of the remaining homecare business and settlement of contingencies related to a sale of a separate portion of the business to the linde group in 2012 .
+refer to note 4 , discontinued operations , for additional details .
+segment analysis industrial gases 2013 americas .
+
+Financial table:
+|  | 2016 | 2015 | 2014 |
+| --- | --- | --- | --- |
+| Sales | $3,343.6 | $3,693.9 | $4,078.5 |
+| Operating income | 895.2 | 808.4 | 762.6 |
+| Operating margin | 26.8% | 21.9% | 18.7% |
+| Equity affiliates’ income | 52.7 | 64.6 | 60.9 |
+| Adjusted EBITDA | 1,390.4 | 1,289.9 | 1,237.9 |
+| Adjusted EBITDA margin | 41.6% | 34.9% | 30.4% |
+
+Context after table:
+No relevant following text.

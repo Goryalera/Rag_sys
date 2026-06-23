@@ -1,0 +1,24 @@
+Source: IPG/2018/page_39.pdf
+FinQA ID: IPG/2018/page_39.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+management 2019s discussion and analysis of financial condition and results of operations 2013 ( continued ) ( amounts in millions , except per share amounts ) liquidity and capital resources cash flow overview the following tables summarize key financial data relating to our liquidity , capital resources and uses of capital. .
+
+Financial table:
+|  | Years ended December 31, |  |  |
+| --- | --- | --- | --- |
+| Cash Flow Data | 2018 | 2017 | 2016 |
+| Net income, adjusted to reconcile to net cash provided by operating activities<sup>1</sup> | $1,013.0 | $852.1 | $1,018.6 |
+| Net cash (used in) provided by working capital<sup>2</sup> | (431.1) | 5.3 | (410.3) |
+| Changes in other non-current assets and liabilities | (16.8) | 24.4 | (95.5) |
+| Net cash provided by operating activities | $565.1 | $881.8 | $512.8 |
+| Net cash used in investing activities | (2,491.5) | (196.2) | (263.9) |
+| Net cash provided by (used in) financing activities | 1,853.2 | (1,004.9) | (666.4) |
+
+Context after table:
+1 reflects net income adjusted primarily for depreciation and amortization of fixed assets and intangible assets , amortization of restricted stock and other non-cash compensation , net losses on sales of businesses and deferred income taxes .
+2 reflects changes in accounts receivable , accounts receivable billable to clients , other current assets , accounts payable and accrued liabilities .
+operating activities due to the seasonality of our business , we typically use cash from working capital in the first nine months of a year , with the largest impact in the first quarter , and generate cash from working capital in the fourth quarter , driven by the seasonally strong media spending by our clients .
+quarterly and annual working capital results are impacted by the fluctuating annual media spending budgets of our clients as well as their changing media spending patterns throughout each year across various countries .

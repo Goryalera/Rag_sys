@@ -1,0 +1,22 @@
+Source: IP/2006/page_34.pdf
+FinQA ID: IP/2006/page_34.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+this segment 2019s 2006 net sales increased 2% ( 2 % ) from 2005 , but declined 17% ( 17 % ) from 2004 .
+operating profits in 2006 were up substantially from both 2005 and 2004 .
+the decline in sales compared with 2004 principally reflects declining contributions from businesses sold or closed .
+specialty businesses and other in millions 2006 2005 2004 .
+
+Financial table:
+| <i>In millions</i> | 2006 | 2005 | 2004 |
+| --- | --- | --- | --- |
+| Sales | $935 | $915 | $1,120 |
+| Operating Profit | $61 | $4 | $38 |
+
+Context after table:
+arizona chemical sales were $ 769 million in 2006 , compared with $ 692 million in 2005 and $ 672 million in 2004 .
+sales volumes declined in 2006 compared with 2005 , but average sales price realiza- tions in 2006 were higher in both the united states and europe .
+operating earnings in 2006 were sig- nificantly higher than in 2005 and more than 49% ( 49 % ) higher than in 2004 .
+the increase over 2005 reflects the impact of the higher average sales price realiza- tions and lower manufacturing costs , partially offset by higher prices for crude tall oil ( cto ) .

@@ -1,0 +1,24 @@
+Source: AAPL/2003/page_24.pdf
+FinQA ID: AAPL/2003/page_24.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the company would incur substantial costs should it choose to terminate its retail segment or close individual stores .
+such costs could adversely affect the company 2019s results of operations and financial condition .
+investment in a new business model such as the retail segment is inherently risky , particularly in light of the significant investment involved , the current economic climate , and the fixed nature of a substantial portion of the retail segment 2019s operating expenses .
+gross margin gross margin for the three fiscal years ended september 27 , 2003 are as follows ( in millions , except gross margin percentages ) : .
+
+Financial table:
+|  | 2003 | 2002 | 2001 |
+| --- | --- | --- | --- |
+| Net sales | $6,207 | $5,742 | $5,363 |
+| Cost of sales | 4,499 | 4,139 | 4,128 |
+| Gross margin | $1,708 | $1,603 | $1,235 |
+| Gross margin percentage | 27.5% | 27.9% | 23.0% |
+
+Context after table:
+gross margin decreased to 27.5% ( 27.5 % ) of net sales in 2003 from 27.9% ( 27.9 % ) of net sales in 2002 .
+this decline in gross margin reflects relatively aggressive pricing actions on several macintosh models instituted by the company beginning in late fiscal 2002 as a result of continued pricing pressure throughout the personal computer industry , lower sales of relatively higher margin power macintosh systems during the first three fiscal quarters of 2003 , and increased air freight and manufacturing costs associated with the production ramp-up of the new power mac g5 and 15-inch powerbook , both of which began shipping in volume during september 2003 .
+this decline is also attributable to a rise in certain component costs as the year progressed .
+the aforementioned negative factors affecting gross margins during 2003 were partially offset by the increase in higher margin software and direct sales .

@@ -1,0 +1,23 @@
+Source: DISCA/2018/page_39.pdf
+FinQA ID: DISCA/2018/page_39.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+and time warner , inc. , were acquired in 2018 .
+the stock performance chart shows the peer group including scripps networks interactive , inc .
+and excluding both acquired companies for the entire five year period .
+december 31 , december 31 , december 31 , december 31 , december 31 , december 31 .
+
+Financial table:
+|  | December 31,2013 | December 31,2014 | December 31,2015 | December 31,2016 | December 31,2017 | December 31,2018 |
+| --- | --- | --- | --- | --- | --- | --- |
+| DISCA | $100.00 | $74.58 | $57.76 | $59.34 | $48.45 | $53.56 |
+| DISCB | $100.00 | $80.56 | $58.82 | $63.44 | $53.97 | $72.90 |
+| DISCK | $100.00 | $80.42 | $60.15 | $63.87 | $50.49 | $55.04 |
+| S&P 500 | $100.00 | $111.39 | $110.58 | $121.13 | $144.65 | $135.63 |
+| Peer Group incl. Acquired Companies | $100.00 | $116.64 | $114.02 | $127.96 | $132.23 | $105.80 |
+| Peer Group ex. Acquired Companies | $100.00 | $113.23 | $117.27 | $120.58 | $127.90 | $141.58 |
+
+Context after table:
+equity compensation plan information information regarding securities authorized for issuance under equity compensation plans will be set forth in our definitive proxy statement for our 2019 annual meeting of stockholders under the caption 201csecurities authorized for issuance under equity compensation plans , 201d which is incorporated herein by reference. .

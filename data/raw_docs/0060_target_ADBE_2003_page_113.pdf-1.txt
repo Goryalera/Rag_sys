@@ -1,0 +1,32 @@
+Source: ADBE/2003/page_113.pdf
+FinQA ID: ADBE/2003/page_113.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+accelio was a provider of web-enabled solutions that helped customers manage business processes driven by electronic forms .
+the acquisition of accelio broadened our epaper solution business .
+at the date of acquisition , the aggregate purchase price was $ 70.2 million , which included the issuance of 1.8 million shares of common stock of adobe , valued at $ 68.4 million , and cash of $ 1.8 million .
+the following table summarizes the purchase price allocation: .
+
+Financial table:
+| Cash and cash equivalents | $9,117 |
+| --- | --- |
+| Accounts receivable, net | 11,906 |
+| Other current assets | 4,735 |
+| Purchased technology | 2,710 |
+| Goodwill | 77,009 |
+| In-process research and development | 410 |
+| Trademarks and other intangible assets | 1,029 |
+| Total assets acquired | 106,916 |
+| Current liabilities | (18,176) |
+| Liabilities recognized in connection with the business combination | (16,196) |
+| Deferred revenue | (2,360) |
+| Total liabilities assumed | (36,732) |
+| Net assets acquired | $70,184 |
+
+Context after table:
+we allocated $ 2.7 million to purchased technology and $ 0.4 million to in-process research and development .
+the amount allocated to purchased technology represented the fair market value of the technology for each of the existing products , as of the date of the acquisition .
+the purchased technology was assigned a useful life of three years and is being amortized to cost of product revenue .
+the amount allocated to in-process research and development was expensed at the time of acquisition due to the state of the development of certain products and the uncertainty of the technology .

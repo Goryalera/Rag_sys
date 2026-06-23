@@ -1,0 +1,24 @@
+Source: UPS/2013/page_56.pdf
+FinQA ID: UPS/2013/page_56.pdf-3
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+and subsidiaries management's discussion and analysis of financial condition and results of operations liquidity and capital resources operating activities the following is a summary of the significant sources ( uses ) of cash from operating activities ( amounts in millions ) : .
+
+Financial table:
+|  | 2013 | 2012 | 2011 |
+| --- | --- | --- | --- |
+| Net income | $4,372 | $807 | $3,804 |
+| Non-cash operating activities(a) | 3,318 | 7,313 | 4,578 |
+| Pension and postretirement plan contributions (UPS-sponsored plans) | (212) | (917) | (1,436) |
+| Income tax receivables and payables | (155) | 280 | 236 |
+| Changes in working capital and other noncurrent assets and liabilities | 121 | (148) | (12) |
+| Other operating activities | (140) | (119) | (97) |
+| Net cash from operating activities | $7,304 | $7,216 | $7,073 |
+
+Context after table:
+( a ) represents depreciation and amortization , gains and losses on derivative and foreign exchange transactions , deferred income taxes , provisions for uncollectible accounts , pension and postretirement benefit expense , stock compensation expense , impairment charges and other non-cash items .
+cash from operating activities remained strong throughout the 2011 to 2013 time period .
+operating cash flow was favorably impacted in 2013 , compared with 2012 , by lower contributions into our defined benefit pension and postretirement benefit plans ; however , this was partially offset by certain tnt express transaction-related charges , as well as changes in income tax receivables and payables .
+we paid a termination fee to tnt express of 20ac200 million ( $ 268 million ) under the agreement to terminate the merger protocol in the first quarter of 2013 .

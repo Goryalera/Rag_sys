@@ -1,0 +1,36 @@
+Source: C/2010/page_50.pdf
+FinQA ID: C/2010/page_50.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+approximately $ 129 billion of assets in lcl as of december 31 , 2010 consisted of u.s .
+mortgages in the company 2019s citimortgage and citifinancial operations .
+the north american assets consist of residential mortgage loans ( first and second mortgages ) , retail partner card loans , personal loans , commercial real estate ( cre ) , and other consumer loans and assets .
+in millions of dollars 2010 2009 2008 % ( % ) change 2010 vs .
+
+Financial table:
+| In millions of dollars | 2010 | 2009 | 2008 | % Change 2010 vs. 2009 | % Change 2009 vs. 2008 |
+| --- | --- | --- | --- | --- | --- |
+| Net interest revenue | $13,831 | $12,995 | $17,136 | 6% | (24)% |
+| Non-interest revenue | 1,995 | 4,770 | 6,362 | (58) | (25) |
+| Total revenues, net of interest expense | $15,826 | $17,765 | $23,498 | (11)% | (24)% |
+| Total operating expenses | $8,064 | $9,799 | $14,238 | (18)% | (31)% |
+| Net credit losses | $17,040 | $19,185 | $13,111 | (11)% | 46% |
+| Credit reserve build (release) | (1,771) | 5,799 | 8,573 | NM | (32) |
+| Provision for benefits and claims | 775 | 1,054 | 1,192 | (26) | (12) |
+| Provision for unfunded lending commitments | — | — | — | — | — |
+| Provisions for credit losses and for benefits and claims | $16,044 | $26,038 | $22,876 | (38)% | 14% |
+| (Loss) from continuing operations before taxes | $(8,282) | $(18,072) | $(13,616) | 54% | (33)% |
+| Benefits for income taxes | (3,289) | (7,656) | (5,259) | 57 | (46) |
+| (Loss) from continuing operations | $(4,993) | $(10,416) | $(8,357) | 52% | (25)% |
+| Net income attributable to noncontrolling interests | 8 | 33 | 12 | (76) | NM |
+| Net (loss) | $(5,001) | $(10,449) | $(8,369) | 52% | (25)% |
+| Average assets(in billions of dollars) | $324 | $351 | $420 | (8)% | (16) |
+| Net credit losses as a percentage of average loans | 6.20% | 6.38% | 3.80% |  |  |
+
+Context after table:
+2009 revenues , net of interest expense decreased 11% ( 11 % ) from the prior year .
+net interest revenue increased 6% ( 6 % ) due to the adoption of sfas 166/167 , partially offset by the impact of lower balances due to portfolio run-off and asset sales .
+non-interest revenue declined 58% ( 58 % ) , primarily due to the absence of the $ 1.1 billion gain on the sale of redecard in the first quarter of 2009 and a higher mortgage repurchase reserve charge .
+operating expenses decreased 18% ( 18 % ) , primarily due to the impact of divestitures , lower volumes , re-engineering actions and the absence of costs associated with the u.s .

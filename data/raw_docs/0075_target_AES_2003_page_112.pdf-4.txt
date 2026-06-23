@@ -1,0 +1,27 @@
+Source: AES/2003/page_112.pdf
+FinQA ID: AES/2003/page_112.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+songas owns the songo songo gas-to-electricity project in tanzania .
+in december 2002 , the company signed a sales purchase agreement to sell 100% ( 100 % ) of our ownership interest in songas .
+the sale of songas closed in april 2003 ( see note 4 for further discussion of the transaction ) .
+the following tables present summarized comparative financial information ( in millions ) of the entities in which the company has the ability to exercise significant influence but does not control and that are accounted for using the equity method. .
+
+Financial table:
+| AS OF AND FOR THE YEARS ENDED DECEMBER 31, | 2003 | 2002(1) | 2001(1) |
+| --- | --- | --- | --- |
+| Revenues | $2,758 | $2,832 | $6,147 |
+| Operating Income | 1,039 | 695 | 1,717 |
+| Net Income | 407 | 229 | 650 |
+| Current Assets | 1,347 | 1,097 | 3,700 |
+| Noncurrent Assets | 7,479 | 6,751 | 14,942 |
+| Current Liabilities | 1,434 | 1,418 | 3,510 |
+| Noncurrent Liabilities | 3,795 | 3,349 | 8,297 |
+| Stockholder's Equity | 3,597 | 3,081 | 6,835 |
+
+Context after table:
+( 1 ) includes information pertaining to eletropaulo and light prior to february 2002 .
+in 2002 and 2001 , the results of operations and the financial position of cemig were negatively impacted by the devaluation of the brazilian real and the impairment charge recorded in 2002 .
+the brazilian real devalued 32% ( 32 % ) and 19% ( 19 % ) for the years ended december 31 , 2002 and 2001 , respectively. .

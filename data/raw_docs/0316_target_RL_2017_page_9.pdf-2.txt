@@ -1,0 +1,25 @@
+Source: RL/2017/page_9.pdf
+FinQA ID: RL/2017/page_9.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, segments_geography
+
+Context before table:
+in asia , our wholesale products are distributed primarily through shop-within-shops at department stores .
+we also distribute our wholesale products to certain licensed stores operated by our partners in latin america , asia , europe , and the middle east .
+we sell the majority of our excess and out-of-season products through secondary distribution channels worldwide , including our retail factory stores .
+worldwide wholesale distribution channels the following table presents the number of wholesale doors by segment as of april 1 , 2017: .
+
+Financial table:
+|  | Doors |
+| --- | --- |
+| North America | 7,294 |
+| Europe | 5,690 |
+| Asia | 187 |
+| Other non-reportable segments | 166 |
+| Total | 13,337 |
+
+Context after table:
+we have three key wholesale customers that generate significant sales volume .
+during fiscal 2017 , sales to our largest wholesale customer , macy's , inc .
+( "macy's" ) , accounted for approximately 10% ( 10 % ) of our total net revenues .
+further , during fiscal 2017 , sales to our three largest wholesale customers , including macy's , accounted for approximately 21% ( 21 % ) of our total net revenues .

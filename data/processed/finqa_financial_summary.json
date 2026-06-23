@@ -1,0 +1,17 @@
+{
+  "source_items": 8281,
+  "eligible_with_table_and_text": 8256,
+  "target_documents": 320,
+  "distractor_documents": 80,
+  "raw_docs_total": 400,
+  "eval_questions_total": 120,
+  "eval_no_answer": 25,
+  "topic_counts": {
+    "revenue_sales": 265,
+    "profitability": 271,
+    "expenses_costs": 298,
+    "cash_flow_liquidity": 194,
+    "debt_liabilities": 249,
+    "segments_geography": 244
+  }
+}

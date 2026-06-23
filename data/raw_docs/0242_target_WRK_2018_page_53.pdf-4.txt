@@ -1,0 +1,23 @@
+Source: WRK/2018/page_53.pdf
+FinQA ID: WRK/2018/page_53.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we used a significant portion of the cash and cash equivalents on hand at september 30 , 2018 in connection with the closing of the kapstone acquisition .
+approximately 20% ( 20 % ) of the cash and cash equivalents at september 30 , 2018 were held outside of the u.s .
+at september 30 , 2018 , total debt was $ 6415.2 million , $ 740.7 million of which was current .
+at september 30 , 2017 , total debt was $ 6554.8 million , $ 608.7 million of which was current .
+
+Financial table:
+|  | Year Ended September 30, |  |  |
+| --- | --- | --- | --- |
+| (In millions) | 2018 | 2017 | 2016 |
+| Net cash provided by operating activities | $2,420.9 | $1,900.5 | $1,688.4 |
+| Net cash used for investing activities | $(1,298.9) | $(1,285.8) | $(1,351.4) |
+| Net cash used for financing activities | $(755.1) | $(655.4) | $(231.0) |
+
+Context after table:
+net cash provided by operating activities during fiscal 2018 increased $ 520.4 million from fiscal 2017 primarily due to higher cash earnings and lower cash taxes due to the impact of the tax act .
+net cash provided by operating activities during fiscal 2017 increased $ 212.1 million from fiscal 2016 primarily due to a $ 111.6 million net increase in cash flow from working capital changes plus higher after-tax cash proceeds from our land and development segment fffds accelerated monetization .
+the changes in working capital in fiscal 2018 , 2017 and 2016 included a .

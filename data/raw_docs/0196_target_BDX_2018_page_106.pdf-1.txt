@@ -1,0 +1,28 @@
+Source: BDX/2018/page_106.pdf
+FinQA ID: BDX/2018/page_106.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the change in lease classification resulted in a pre-tax charge to earnings in fiscal year 2017 of $ 748 million , which was recorded in other operating expense , net .
+beginning april 1 , 2017 , revenue associated with these modified contracts has been recognized on a straight-line basis over the remaining lease term , along with depreciation on the reinstated leased assets .
+the company's consolidated financial results in 2018 and 2017 were not materially impacted by the financing receivables remaining subsequent to the lease modification discussed above .
+note 18 2014 supplemental financial information other income ( expense ) , net .
+
+Financial table:
+| (Millions of dollars) | 2018 | 2017 | 2016 |
+| --- | --- | --- | --- |
+| Losses on debt extinguishment (a) | $(16) | $(73) | $— |
+| Vyaire Medical-related amounts (b) | 288 | (3) | — |
+| Other equity investment income | 8 | 3 | 8 |
+| Losses on undesignated foreign exchange derivatives, net | (14) | (11) | (3) |
+| Royalty income (c) | 51 | — | — |
+| Gains on previously held investments (d) | — | 24 | — |
+| Other | — | 3 | 7 |
+| Other income (expense), net | $318 | $(57) | $11 |
+
+Context after table:
+( a ) represents losses recognized upon our repurchase and extinguishment of certain senior notes , as further discussed in note 15 .
+( b ) represents amounts related to the company 2019s 2017 divestiture of a controlling interest in its former respiratory solutions business and the subsequent sale in 2018 of the remaining ownership interest .
+the amount in 2018 includes the gain on the sale of the remaining non-controlling interest and transition services agreement income , net of the company's share of equity investee results .
+the amount in 2017 represents the company 2019s share of equity investee results , net of transition services agreement income .

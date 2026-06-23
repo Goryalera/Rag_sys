@@ -1,0 +1,24 @@
+Source: AES/2003/page_93.pdf
+FinQA ID: AES/2003/page_93.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+as of december 31 , 2003 and 2002 , the company had recorded liabilities of approximately $ 29 million and $ 15 million , respectively , related to asset retirement obligations .
+there are no assets that are legally restricted for purposes of settling asset retirement obligations .
+143 , the company recorded an additional liability of approximately $ 13 million , a net asset of approximately $ 9 million , and a cumulative effect of a change in accounting principle of approximately $ 2 million , after income taxes .
+amounts recorded related to asset retirement obligations during the years ended december 31 , 2003 were as follows ( in millions ) : .
+
+Financial table:
+| Balance at December 31, 2002 | $15 |
+| --- | --- |
+| Additional liability recorded from cumulative effect of accounting change | 13 |
+| Accretion expense | 2 |
+| Change in the timing of estimated cash flows | (1) |
+| Balance at December 31, 2003 | $29 |
+
+Context after table:
+proforma net ( loss ) income and ( loss ) earnings per share have not been presented for the years ended december 31 , 2002 and 2001 because the proforma application of sfas no .
+143 to prior periods would result in proforma net ( loss ) income and ( loss ) earnings per share not materially different from the actual amounts reported for those periods in the accompanying consolidated statements of operations .
+had sfas 143 been applied during all periods presented the asset retirement obligation at january 1 , 2001 , december 31 , 2001 and december 31 , 2002 would have been approximately $ 21 million , $ 23 million and $ 28 million , respectively .
+included in other long-term liabilities is the accrual for the non-legal obligations for removal of assets in service at ipalco amounting to $ 361 million and $ 339 million at december 31 , 2003 and 2002 , respectively .

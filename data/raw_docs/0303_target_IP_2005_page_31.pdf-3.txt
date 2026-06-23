@@ -1,0 +1,22 @@
+Source: IP/2005/page_31.pdf
+FinQA ID: IP/2005/page_31.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+operating profits in 2005 were down substantially from both 2004 and 2003 .
+the decline in sales principally reflects declining contributions from businesses sold or closed .
+operating profits were also affected by higher energy and raw material costs in our chemical business .
+specialty businesses and other in millions 2005 2004 2003 .
+
+Financial table:
+| <i>In millions</i> | 2005 | 2004 | 2003 |
+| --- | --- | --- | --- |
+| Sales | $915 | $1,120 | $1,235 |
+| Operating Profit | $4 | $38 | $23 |
+
+Context after table:
+chemicals sales were $ 692 million in 2005 , com- pared with $ 672 million in 2004 and $ 625 million in 2003 .
+although demand was strong for most arizona chemical product lines , operating profits in 2005 were 84% ( 84 % ) and 83% ( 83 % ) lower than in 2004 and 2003 , re- spectively , due to higher energy costs in the u.s. , and higher prices and reduced availability for crude tall oil ( cto ) .
+in the united states , energy costs increased 41% ( 41 % ) compared to 2004 due to higher natural gas prices and supply interruption costs .
+cto prices increased 26% ( 26 % ) compared to 2004 , as certain energy users turned to cto as a substitute fuel for high-cost alternative energy sources such as natural gas and fuel oil .

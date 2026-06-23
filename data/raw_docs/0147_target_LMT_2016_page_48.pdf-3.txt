@@ -1,0 +1,24 @@
+Source: LMT/2016/page_48.pdf
+FinQA ID: LMT/2016/page_48.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the consolidated net adjustments for 2014 are inclusive of approximately $ 535 million in unfavorable items , which include reserves recorded on certain training and logistics solutions programs at rms and net warranty reserve adjustments for various programs ( including jassm and gmlrs ) at mfc as described in the respective business segment 2019s results of operations below .
+aeronautics our aeronautics business segment is engaged in the research , design , development , manufacture , integration , sustainment , support and upgrade of advanced military aircraft , including combat and air mobility aircraft , unmanned air vehicles and related technologies .
+aeronautics 2019 major programs include the f-35 lightning ii joint strike fighter , c-130 hercules , f-16 fighting falcon , c-5m super galaxy and f-22 raptor .
+aeronautics 2019 operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2016 | 2015 | 2014 |
+| --- | --- | --- | --- |
+| Net sales | $17,769 | $15,570 | $14,920 |
+| Operating profit | 1,887 | 1,681 | 1,649 |
+| Operating margin | 10.6% | 10.8% | 11.1% |
+| Backlog atyear-end | $34,200 | $31,800 | $27,600 |
+
+Context after table:
+2016 compared to 2015 aeronautics 2019 net sales in 2016 increased $ 2.2 billion , or 14% ( 14 % ) , compared to 2015 .
+the increase was attributable to higher net sales of approximately $ 1.7 billion for the f-35 program due to increased volume on aircraft production and sustainment activities , partially offset by lower volume on development activities ; and approximately $ 290 million for the c-130 program due to increased deliveries ( 24 aircraft delivered in 2016 compared to 21 in 2015 ) and increased sustainment activities ; and approximately $ 250 million for the f-16 program primarily due to higher volume on aircraft modernization programs .
+the increases were partially offset by lower net sales of approximately $ 55 million for the c-5 program due to decreased sustainment activities .
+aeronautics 2019 operating profit in 2016 increased $ 206 million , or 12% ( 12 % ) , compared to 2015 .

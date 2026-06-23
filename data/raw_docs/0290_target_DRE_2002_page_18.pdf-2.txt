@@ -1,0 +1,21 @@
+Source: DRE/2002/page_18.pdf
+FinQA ID: DRE/2002/page_18.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+debt maturities debt outstanding at december 31 , 2002 , totaled $ 2.1 billion with a weighted average interest rate of 6.25% ( 6.25 % ) maturing at various dates through 2028 .
+the company had $ 1.8 billion of unsecured debt and $ 299.1 million of secured debt outstanding at december 31 , 2002 .
+scheduled principal amortization of such debt totaled $ 10.9 million for the year ended december 31 , 2002 .
+following is a summary of the scheduled future amortization and maturities of the company 2019s indebtedness at december 31 , 2002 ( in thousands ) : .
+
+Financial table:
+|  | 2002 | 2001 | 2000 |
+| --- | --- | --- | --- |
+| Tenant improvements | $28,011 | $18,416 | $31,955 |
+| Leasing costs | 17,975 | 13,845 | 17,530 |
+| Building improvements | 13,373 | 10,873 | 6,804 |
+| Totals | $59,359 | $43,134 | $56,289 |
+
+Context after table:
+No relevant following text.

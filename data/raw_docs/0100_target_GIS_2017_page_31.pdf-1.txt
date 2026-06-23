@@ -1,0 +1,29 @@
+Source: GIS/2017/page_31.pdf
+FinQA ID: GIS/2017/page_31.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+our defined benefit plans in the united states are subject to the requirements of the pension protection act ( ppa ) .
+in the future , the ppa may require us to make additional contributions to our domestic plans .
+we do not expect to be required to make any contribu- tions in fiscal 2017 .
+the following table summarizes our future estimated cash payments under existing contractual obligations , including payments due by period: .
+
+Financial table:
+|  | Payments Due by Fiscal Year |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| In Millions | Total | 2018 | 2019 -20 | 2021 -22 | 2023 and Thereafter |
+| Long-term debt (a) | $8,290.6 | 604.2 | 2,647.7 | 1,559.3 | 3,479.4 |
+| Accrued interest | 83.8 | 83.8 | — | — | — |
+| Operating leases (b) | 500.7 | 118.8 | 182.4 | 110.4 | 89.1 |
+| Capital leases | 1.2 | 0.4 | 0.6 | 0.1 | 0.1 |
+| Purchase obligations (c) | 3,191.0 | 2,304.8 | 606.8 | 264.3 | 15.1 |
+| Total contractual obligations | 12,067.3 | 3,112.0 | 3,437.5 | 1,934.1 | 3,583.7 |
+| Other long-term obligations (d) | 1,372.7 | — | — | — | — |
+| Total long-term obligations | $13,440.0 | $3,112.0 | $3,437.5 | $1,934.1 | $3,583.7 |
+
+Context after table:
+total contractual obligations 12067.3 3112.0 3437.5 1934.1 3583.7 other long-term obligations ( d ) 1372.7 2014 2014 2014 2014 total long-term obligations $ 13440.0 $ 3112.0 $ 3437.5 $ 1934.1 $ 3583.7 ( a ) amounts represent the expected cash payments of our long-term debt and do not include $ 1.2 million for capital leases or $ 44.4 million for net unamortized debt issuance costs , premiums and discounts , and fair value adjustments .
+( b ) operating leases represents the minimum rental commitments under non-cancelable operating leases .
+( c ) the majority of the purchase obligations represent commitments for raw material and packaging to be utilized in the normal course of business and for consumer marketing spending commitments that support our brands .
+for purposes of this table , arrangements are considered purchase obliga- tions if a contract specifies all significant terms , including fixed or minimum quantities to be purchased , a pricing structure , and approximate timing of the transaction .

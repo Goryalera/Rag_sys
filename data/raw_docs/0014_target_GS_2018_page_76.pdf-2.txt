@@ -1,0 +1,27 @@
+Source: GS/2018/page_76.pdf
+FinQA ID: GS/2018/page_76.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we make investments , some of which are consolidated , including through our merchant banking business and our special situations group , in debt securities and loans , public and private equity securities , infrastructure and real estate entities .
+some of these investments are made indirectly through funds that we manage .
+we also make unsecured loans through our digital platform , marcus : by goldman sachs and secured loans through our digital platform , goldman sachs private bank select .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2018 | 2017 | 2016 |
+| Equity securities | $4,455 | $4,578 | $2,573 |
+| Debt securities and loans | 3,795 | 2,660 | 1,689 |
+| Total net revenues | 8,250 | 7,238 | 4,262 |
+| Provision for credit losses | 674 | 657 | 182 |
+| Operating expenses | 3,365 | 2,796 | 2,386 |
+| Pre-taxearnings | $4,211 | $3,785 | $1,694 |
+
+Context after table:
+during 2018 , our investments in private equities benefited from company-specific events , including sales , and strong corporate performance , while investments in public equities reflected losses , as global equity prices generally decreased .
+results for our investments in debt securities and loans reflected continued growth in loans receivables , resulting in higher net interest income .
+if macroeconomic concerns negatively affect corporate performance or the origination of loans , or if global equity prices continue to decline , net revenues in investing & lending would likely be negatively impacted .
+during 2017 , generally higher global equity prices and tighter credit spreads contributed to a favorable environment for our equity and debt investments .

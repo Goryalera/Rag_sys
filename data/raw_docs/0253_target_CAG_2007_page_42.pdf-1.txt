@@ -1,0 +1,25 @@
+Source: CAG/2007/page_42.pdf
+FinQA ID: CAG/2007/page_42.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the strengthening of foreign currencies relative to the u.s .
+dollar accounted for $ 24 million of the increase .
+overall volume growth was modest as the 10% ( 10 % ) volume growth from the top six international brands ( orville redenbacher 2019s ae , act ii ae , snack pack ae , chef boyardee ae , hunt 2019s ae , and pam ae ) , which account for 55% ( 55 % ) of total segment sales , was offset by sales declines related to the discontinuance of a number of low margin products .
+gross profit ( net sales less cost of goods sold ) ( $ in millions ) reporting segment fiscal 2006 gross profit fiscal 2005 gross profit % ( % ) increase/ ( decrease ) .
+
+Financial table:
+| Reporting Segment | Fiscal 2006 Gross Profit | Fiscal 2005 Gross Profit | % Increase/ (Decrease) |
+| --- | --- | --- | --- |
+| Consumer Foods | $1,842 | $1,890 | (3)% |
+| Food and Ingredients | 538 | 512 | 5% |
+| Trading and Merchandising | 278 | 282 | (1)% |
+| International Foods | 165 | 150 | 10% |
+| Total | $2,823 | $2,834 | —% |
+
+Context after table:
+the company 2019s gross profit for fiscal 2006 was $ 2.8 billion , a decrease of $ 11 million from the prior year , as improvements in the foods and ingredients and international foods segments were more than offset by declines in the consumer foods and trading and merchandising segments .
+gross profit includes $ 20 million of costs associated with the company 2019s restructuring plans in fiscal 2006 , and $ 17 million of costs incurred to implement the company 2019s operational efficiency initiatives in fiscal 2005 .
+consumer foods gross profit for fiscal 2006 was $ 1.8 billion , a decrease of $ 48 million from fiscal 2005 , driven principally by a 2% ( 2 % ) decline in sales volumes .
+fiscal 2006 gross profit includes $ 20 million of costs related to the company 2019s restructuring plan , and fiscal 2005 gross profit includes $ 16 million of costs related to implementing the company 2019s operational efficiency initiatives .

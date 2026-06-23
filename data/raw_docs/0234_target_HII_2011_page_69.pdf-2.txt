@@ -1,0 +1,29 @@
+Source: HII/2011/page_69.pdf
+FinQA ID: HII/2011/page_69.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+liquidity and capital resources we endeavor to ensure the most efficient conversion of operating results into cash for deployment in operating our businesses and maximizing stockholder value .
+we use various financial measures to assist in capital deployment decision making , including net cash provided by operating activities and free cash flow .
+we believe these measures are useful to investors in assessing our financial performance .
+the table below summarizes key components of cash flow provided by ( used in ) operating activities: .
+
+Financial table:
+|  | Year Ended December 31 |  |  |
+| --- | --- | --- | --- |
+| ($ in millions) | 2011 | 2010 | 2009 |
+| Net earnings (loss) | $(94) | $135 | $124 |
+| Goodwill impairment | 290 | 0 | 0 |
+| Deferred income taxes | 27 | (19) | (98) |
+| Depreciation and amortization | 190 | 183 | 186 |
+| Stock-based compensation | 42 | 0 | 0 |
+| Retiree benefit funding less than (in excess of) expense | 122 | 33 | (28) |
+| Trade working capital decrease (increase) | (49) | 27 | (272) |
+| Net cash provided by (used in) operating activities | $528 | $359 | $(88) |
+
+Context after table:
+cash flows we discuss below our major operating , investing and financing activities for each of the three years in the period ended december 31 , 2011 , as classified on our consolidated statements of cash flows .
+operating activities 2011 2014cash provided by operating activities was $ 528 million in 2011 compared with $ 359 million in 2010 .
+the increase of $ 169 million was due principally to increased earnings net of impairment charges and lower pension contributions , offset by an increase in trade working capital .
+net cash paid by northrop grumman on our behalf for u.s .

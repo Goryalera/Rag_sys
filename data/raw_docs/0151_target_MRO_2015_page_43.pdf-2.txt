@@ -1,0 +1,26 @@
+Source: MRO/2015/page_43.pdf
+FinQA ID: MRO/2015/page_43.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we intend to be flexible with respect to our capital allocation decisions in light of this challenged commodity pricing environment .
+with that in mind , we have engaged in an active program to divest of non-core assets , which together with our anticipated cash flows from operations , plus the savings embedded from the cost reductions we have put in place , should allow us to meet our current capital program , operating costs , debt service and dividends .
+the discipline undertaken as part of a real-time evaluation of our revenues , expenditures , and asset dispositions should allow us to live within our means .
+our capital program is broken down by reportable segment in the table below : ( in millions ) 2016 capital program percent of .
+
+Financial table:
+| (In millions) | 2016 Capital Program | Percent of Total |
+| --- | --- | --- |
+| North America E&P | $1,166 | 81% |
+| International E&P | 185 | 13% |
+| Oil Sands Mining | 41 | 3% |
+| Segment total | 1,392 | 97% |
+| Corporate and other | 40 | 3% |
+| Total Capital Program | $1,432 | 100% |
+
+Context after table:
+north america e&p 2013 approximately $ 1.2 billion of our capital program is allocated to our three core u.s .
+eagle ford - approximately $ 600 million is planned , we expect to average five rigs and bring 124-132 gross-operated wells to sales .
+included in eagle ford spending is approximately $ 520 million for drilling and completions .
+the 2016 drilling program will continue to focus on the co-development of the lower and upper eagle ford horizons as well as austin chalk in the core of the play .

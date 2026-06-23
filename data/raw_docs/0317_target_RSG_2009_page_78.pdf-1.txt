@@ -1,0 +1,21 @@
+Source: RSG/2009/page_78.pdf
+FinQA ID: RSG/2009/page_78.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+we do not guarantee any third-party debt .
+free cash flow we define free cash flow , which is not a measure determined in accordance with u.s .
+gaap , as cash provided by operating activities less purchases of property and equipment , plus proceeds from sales of property and equipment as presented in our consolidated statements of cash flows .
+our free cash flow for the years ended december 31 , 2009 , 2008 and 2007 is calculated as follows ( in millions ) : .
+
+Financial table:
+|  | 2009 | 2008 | 2007 |
+| --- | --- | --- | --- |
+| Cash provided by operating activities | $1,396.5 | $512.2 | $661.3 |
+| Purchases of property and equipment | (826.3) | (386.9) | (292.5) |
+| Proceeds from sales of property and equipment | 31.8 | 8.2 | 6.1 |
+| Free cash flow | $602.0 | $133.5 | $374.9 |
+
+Context after table:
+No relevant following text.

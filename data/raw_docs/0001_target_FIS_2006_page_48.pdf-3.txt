@@ -1,0 +1,26 @@
+Source: FIS/2006/page_48.pdf
+FinQA ID: FIS/2006/page_48.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+income tax expense income tax expense totaled $ 150.2 million , $ 116.1 million and $ 118.3 million for 2006 , 2005 and 2004 , respectively .
+this resulted in an effective tax rate of 37.2% ( 37.2 % ) , 37.2% ( 37.2 % ) and 37.6% ( 37.6 % ) for 2006 , 2005 and 2004 , respectively .
+net earnings net earnings totaled $ 259.1 million , $ 196.6 and $ 189.4 million for 2006 , 2005 and 2004 , respectively , or $ 1.37 , $ 1.53 and $ 1.48 per diluted share , respectively .
+segment results of operations transaction processing services ( in thousands ) .
+
+Financial table:
+|  | 2006 | 2005 | 2004 |
+| --- | --- | --- | --- |
+| Processing and services revenues | $2,458,777 | $1,208,430 | $892,033 |
+| Cost of revenues | 1,914,148 | 904,124 | 667,078 |
+| Gross profit | 544,629 | 304,306 | 224,955 |
+| Selling, general and administrative expenses | 171,106 | 94,889 | 99,581 |
+| Research and development costs | 70,879 | 85,702 | 54,038 |
+| Operating income | $302,644 | $123,715 | $71,336 |
+
+Context after table:
+revenues for the transaction processing services segment are derived from three main revenue channels ; enterprise solutions , integrated financial solutions and international .
+revenues from transaction processing services totaled $ 2458.8 million , $ 1208.4 and $ 892.0 million for 2006 , 2005 and 2004 , respectively .
+the overall segment increase of $ 1250.4 million during 2006 , as compared to 2005 was primarily attributable to the certegy merger which contributed $ 1067.2 million to the overall increase .
+the majority of the remaining 2006 growth is attributable to organic growth within the historically owned integrated financial solutions and international revenue channels , with international including $ 31.9 million related to the newly formed business process outsourcing operation in brazil .

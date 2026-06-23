@@ -1,0 +1,27 @@
+Source: HII/2015/page_120.pdf
+FinQA ID: HII/2015/page_120.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs
+
+Context before table:
+unrecognized compensation expense as of december 31 , 2015 , the company had less than $ 1 million of unrecognized compensation expense associated with rsrs granted in 2015 and 2014 , which will be recognized over a weighted average period of 1.0 year , and $ 25 million of unrecognized expense associated with rpsrs granted in 2015 , 2014 , and 2013 , which will be recognized over a weighted average period of 0.6 years .
+as of december 31 , 2015 , the company had no unrecognized compensation expense related to stock options .
+compensation expense for stock options was fully recognized as of december 31 , 2013 .
+unaudited selected quarterly data unaudited quarterly financial results for the years ended december 31 , 2015 and 2014 , are set forth in the following tables: .
+
+Financial table:
+|  | Year Ended December 31, 2015 |  |  |  |
+| --- | --- | --- | --- | --- |
+| ($ in millions, except per share amounts) | 1st Qtr | 2nd Qtr<sup>(1)</sup> | 3rd Qtr | 4th Qtr<sup>(2)</sup> |
+| Sales and service revenues | $1,570 | $1,745 | $1,800 | $1,905 |
+| Operating income (loss) | 156 | 269 | 200 | 144 |
+| Earnings (loss) before income taxes | 133 | 244 | 175 | 80 |
+| Net earnings (loss) | 87 | 156 | 111 | 50 |
+| Dividends declared per share | $0.40 | $0.40 | $0.40 | $0.50 |
+| Basic earnings (loss) per share | $1.80 | $3.22 | $2.31 | $1.07 |
+| Diluted earnings (loss) per share | $1.79 | $3.20 | $2.29 | $1.06 |
+
+Context after table:
+( 1 ) in the second quarter of 2015 , the company recorded a $ 59 million goodwill impairment charge .
+during the same period , the company recorded $ 136 million of operating income as a result of the aon settlement .
+( 2 ) in the fourth quarter of 2015 , the company recorded $ 16 million goodwill impairment and $ 27 million intangible asset impairment charges. .

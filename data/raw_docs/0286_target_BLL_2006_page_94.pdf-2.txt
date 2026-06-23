@@ -1,0 +1,23 @@
+Source: BLL/2006/page_94.pdf
+FinQA ID: BLL/2006/page_94.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the amount recognized in 2006 earnings related to terminated hedges was insignificant .
+the fair value of all non-derivative financial instruments approximates their carrying amounts with the exception of long-term debt .
+rates currently available to the company for loans with similar terms and maturities are used to estimate the fair value of long-term debt based on discounted cash flows .
+the fair value of derivatives generally reflects the estimated amounts that we would pay or receive upon termination of the contracts at december 31 , 2006 , taking into account any unrealized gains and losses on open contracts. .
+
+Financial table:
+|  | 2006 | 2005 |  |  |
+| --- | --- | --- | --- | --- |
+| ($ in millions) | CarryingAmount | FairValue | CarryingAmount | Fair Value |
+| Long-term debt, including current portion | $2,311.6 | $2,314.1 | $1,482.9 | $1,496.6 |
+| Unrealized gain (loss) on derivative contracts | – | 3.7 | – | (0.1) |
+
+Context after table:
+foreign currency exchange rate risk our objective in managing exposure to foreign currency fluctuations is to protect foreign cash flows and earnings from changes associated with foreign currency exchange rate changes through the use of cash flow hedges .
+in addition , we manage foreign earnings translation volatility through the use of foreign currency options .
+our foreign currency translation risk results from the european euro , british pound , canadian dollar , polish zloty , serbian dinar , brazilian real , argentine peso and chinese renminbi .
+we face currency exposures in our global operations as a result of purchasing raw materials in u.s .

@@ -1,0 +1,30 @@
+Source: C/2010/page_55.pdf
+FinQA ID: C/2010/page_55.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+corporate/other corporate/other includes global staff functions ( including finance , risk , human resources , legal and compliance ) and other corporate expense , global operations and technology , residual corporate treasury and corporate items .
+at december 31 , 2010 , this segment had approximately $ 272 billion of assets , consisting primarily of citi 2019s liquidity portfolio , including $ 87 billion of cash and deposits with banks. .
+
+Financial table:
+| In millions of dollars | 2010 | 2009 | 2008 |
+| --- | --- | --- | --- |
+| Net interest revenue | $1,059 | $(1,657) | $(2,671) |
+| Non-interest revenue | 695 | (8,898) | 413 |
+| Total revenues, net of interest expense | $1,754 | $(10,555) | $(2,258) |
+| Total operating expenses | $1,953 | $1,418 | $511 |
+| Provisions for loan losses and for benefits and claims | — | — | — |
+| (Loss) from continuing operations before taxes | $(199) | $(11,973) | $(2,769) |
+| Benefits for income taxes | (153) | (4,356) | (585) |
+| (Loss) from continuing operations | $(46) | $(7,617) | $(2,184) |
+| Income (loss) from discontinued operations, net of taxes | (68) | (445) | 4,002 |
+| Net income (loss) before attribution of noncontrolling interests | $(114) | $(8,062) | $1,818 |
+| Net (loss) attributable to noncontrolling interests | (48) | (2) | — |
+| Net income (loss) | $(66) | $(8,060) | $1,818 |
+
+Context after table:
+2009 revenues , net of interest expense increased primarily due to the absence of the loss on debt extinguishment related to the repayment of the $ 20 billion of tarp trust preferred securities and the exit from the loss-sharing agreement with the u.s .
+government , each in the fourth quarter of 2009 .
+revenues also increased due to gains on sales of afs securities , benefits from lower short- term interest rates and other improved treasury results during the current year .
+these increases were partially offset by the absence of the pretax gain related to citi 2019s public and private exchange offers in 2009 .

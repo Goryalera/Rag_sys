@@ -1,0 +1,28 @@
+Source: CAT/2018/page_38.pdf
+FinQA ID: CAT/2018/page_38.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+adjusted operating profit margin was 15.9 percent in 2018 , compared with 12.5 percent in 2017 .
+zz profit was $ 10.26 per share for 2018 , and excluding the items in the table below , adjusted profit per share was $ 11.22 .
+for 2017 profit was $ 1.26 per share , and excluding the items in the table below , adjusted profit per share was $ 6.88 .
+zz in order for our results to be more meaningful to our readers , we have separately quantified the impact of several significant items: .
+
+Financial table:
+|  | Full Year 2018 | Full Year 2017 |  |  |
+| --- | --- | --- | --- | --- |
+| (Millions of dollars) | Profit Before Taxes | ProfitPer Share | Profit Before Taxes | ProfitPer Share |
+| Profit | $7,822 | $10.26 | $4,082 | $1.26 |
+| Restructuring costs | 386 | 0.50 | 1,256 | 1.68 |
+| Mark-to-market losses | 495 | 0.64 | 301 | 0.26 |
+| Deferred tax valuation allowance adjustments | — | (0.01) | — | (0.18) |
+| U.S. tax reform impact | — | (0.17) | — | 3.95 |
+| Gain on sale of equity investment | — | — | (85) | (0.09) |
+| Adjusted profit | $8,703 | $11.22 | $5,554 | $6.88 |
+
+Context after table:
+zz machinery , energy & transportation ( me&t ) operating cash flow for 2018 was about $ 6.3 billion , more than sufficient to cover capital expenditures and dividends .
+me&t operating cash flow for 2017 was about $ 5.5 billion .
+restructuring costs in recent years , we have incurred substantial restructuring costs to achieve a flexible and competitive cost structure .
+during 2018 , we incurred $ 386 million of restructuring costs related to restructuring actions across the company .

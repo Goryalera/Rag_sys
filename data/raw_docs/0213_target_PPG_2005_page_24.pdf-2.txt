@@ -1,0 +1,24 @@
+Source: PPG/2005/page_24.pdf
+FinQA ID: PPG/2005/page_24.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the reduction in the rate for 2004 reflects the benefit of the subsidy offered pursuant to the medicare act not being subject to tax , the continued improvement in the geographical mix of non- u.s .
+earnings and the favorable resolution during 2004 of matters related to two open u.s .
+net income in 2004 totaled $ 683 million , an increase of $ 189 million over 2003 , and earnings per share 2013 diluted increased $ 1.06 to $ 3.95 per share .
+results of business segments net sales operating income ( millions ) 2004 2003 2004 2003 ( 1 ) coatings $ 5275 $ 4835 $ 777 $ 719 .
+
+Financial table:
+|  | <i>Net sales</i> | <i>Operating income</i> |  |  |
+| --- | --- | --- | --- | --- |
+| <i>(Millions)</i> | 2004 | 2003 | 2004 | 2003<sup>(1)</sup> |
+| Coatings<sup></sup> | $5,275 | $4,835 | $777 | $719 |
+| Glass | 2,204 | 2,150 | 169 | 71 |
+| Chemicals<sup></sup> | 2,034 | 1,771 | 291 | 228 |
+
+Context after table:
+chemicals 2034 1771 291 228 ( 1 ) operating income by segment for 2003 has been revised to reflect a change in the allocation method for certain pension and other postretirement benefit costs in 2004 ( see note 22 , 201cbusiness segment information 201d , under item 8 of this form 10-k ) .
+coatings sales increased $ 440 million or 9% ( 9 % ) in 2004 .
+sales increased 6% ( 6 % ) from improved volumes across all our coatings businesses and 4% ( 4 % ) due to the positive effects of foreign currency translation , primarily from our european operations .
+sales declined 1% ( 1 % ) due to lower selling prices , principally in our automotive business .

@@ -1,0 +1,28 @@
+Source: GS/2012/page_57.pdf
+FinQA ID: GS/2012/page_57.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+investing & lending investing & lending includes our investing activities and the origination of loans to provide financing to clients .
+these investments and loans are typically longer-term in nature .
+we make investments , directly and indirectly through funds that we manage , in debt securities and loans , public and private equity securities , real estate , consolidated investment entities and power generation facilities .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>in millions</i> | 2012 | 2011 | 2010 |
+| ICBC | $ 408 | $ (517) | $ 747 |
+| Equity securities (excluding ICBC) | 2,392 | 1,120 | 2,692 |
+| Debt securities and loans | 1,850 | 96 | 2,597 |
+| Other | 1,241 | 1,443 | 1,505 |
+| Total net revenues | 5,891 | 2,142 | 7,541 |
+| Operating expenses | 2,666 | 2,673 | 3,361 |
+| Pre-tax earnings/(loss) | $3,225 | $ (531) | $4,180 |
+
+Context after table:
+net revenues in investing & lending were $ 5.89 billion and $ 2.14 billion for 2012 and 2011 , respectively .
+during 2012 , investing & lending net revenues were positively impacted by tighter credit spreads and an increase in global equity prices .
+results for 2012 included a gain of $ 408 million from our investment in the ordinary shares of icbc , net gains of $ 2.39 billion from other investments in equities , primarily in private equities , net gains and net interest income of $ 1.85 billion from debt securities and loans , and other net revenues of $ 1.24 billion , principally related to our consolidated investment entities .
+if equity markets decline or credit spreads widen , net revenues in investing & lending would likely be negatively impacted .

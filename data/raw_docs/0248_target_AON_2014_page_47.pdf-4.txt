@@ -1,0 +1,23 @@
+Source: AON/2014/page_47.pdf
+FinQA ID: AON/2014/page_47.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+reinsurance commissions , fees and other revenue decreased 2% ( 2 % ) in 2014 reflecting a 1% ( 1 % ) unfavorable impact from foreign currency exchange rates and 1% ( 1 % ) decline in organic revenue growth due primarily to a significant unfavorable market impact in treaty , partially offset by net new business growth in treaty placements globally and growth in capital markets transactions and advisory business , as well as facultative placements .
+operating income operating income increased $ 108 million , or 7% ( 7 % ) , from 2013 to $ 1.6 billion in 2014 .
+in 2014 , operating income margins in this segment were 21.0% ( 21.0 % ) , an increase of 120 basis points from 19.8% ( 19.8 % ) in 2013 .
+operating margin improvement was driven by solid organic revenue growth , return on investments , expense discipline and savings related to the restructuring programs , partially offset by a $ 61 million unfavorable impact from foreign currency exchange rates .
+
+Financial table:
+| Years ended December 31 | 2014 | 2013 | 2012 |
+| --- | --- | --- | --- |
+| Revenue | $4,264 | $4,057 | $3,925 |
+| Operating income | 485 | 318 | 289 |
+| Operating margin | 11.4% | 7.8% | 7.4% |
+
+Context after table:
+our hr solutions segment generated approximately 35% ( 35 % ) of our consolidated total revenues in 2014 and provides a broad range of human capital services , as follows : 2022 retirement specializes in global actuarial services , defined contribution consulting , tax and erisa consulting , and pension administration .
+2022 compensation focuses on compensatory advisory/counsel including : compensation planning design , executive reward strategies , salary survey and benchmarking , market share studies and sales force effectiveness , with special expertise in the financial services and technology industries .
+2022 strategic human capital delivers advice to complex global organizations on talent , change and organizational effectiveness issues , including talent strategy and acquisition , executive on-boarding , performance management , leadership assessment and development , communication strategy , workforce training and change management .
+2022 investment consulting advises public and private companies , other institutions and trustees on developing and maintaining investment programs across a broad range of plan types , including defined benefit plans , defined contribution plans , endowments and foundations .

@@ -1,0 +1,30 @@
+Source: BLL/2007/page_78.pdf
+FinQA ID: BLL/2007/page_78.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+effective january 1 , 2007 , ball adopted fin no .
+48 , 201caccounting for uncertainty in income taxes . 201d as of the date of adoption , the accrual for uncertain tax position was $ 45.8 million , and the cumulative effect of the adoption was an increase in the reserve for uncertain tax positions of $ 2.1 million .
+the accrual includes an $ 11.4 million reduction in opening retained earnings and a $ 9.3 million reduction in goodwill .
+a reconciliation of the unrecognized tax benefits follows : ( $ in millions ) as adjusted for accounting change .
+
+Financial table:
+| ($ in millions) | As Adjusted for Accounting Change |
+| --- | --- |
+| Balance at January 1, 2007 | $45.8 |
+| Additions based on tax positions related to the current year | 3.9 |
+| Additions for tax positions of prior years | 7.6 |
+| Reductions for settlements | (18.4) |
+| Effect of foreign currency exchange rates | 2.2 |
+| Balance at December 31, 2007 | $41.1 |
+| Balance sheet classification: |  |
+| Income taxes payable | $4.2 |
+| Deferred taxes and other liabilities | 36.9 |
+| Total | $41.1 |
+
+Context after table:
+the amount of unrecognized tax benefits at december 31 , 2007 , that , if recognized , would reduce tax expense is $ 35.9 million .
+at this time there are no positions where the unrecognized tax benefit is expected to increase or decrease significantly within the next 12 months .
+federal and state income tax returns filed for the years 2000- 2006 are open for audit , with an effective settlement of the federal returns through 2004 .
+the income tax returns filed in europe for the years 2002 through 2006 are also open for audit .

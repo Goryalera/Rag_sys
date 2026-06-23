@@ -1,0 +1,23 @@
+Source: LMT/2015/page_56.pdf
+FinQA ID: LMT/2015/page_56.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+space systems is also responsible for various classified systems and services in support of vital national security systems .
+space systems 2019 major programs include the trident ii d5 fleet ballistic missile ( fbm ) , orion , space based infrared system ( sbirs ) , aehf , gps-iii , geostationary operational environmental satellite r-series ( goes-r ) , and muos .
+operating profit for our space systems business segment includes our share of earnings for our investment in ula , which provides expendable launch services to the u.s .
+space systems 2019 operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2015 | 2014 | 2013 |
+| --- | --- | --- | --- |
+| Net sales | $9,105 | $9,202 | $9,288 |
+| Operating profit | 1,171 | 1,187 | 1,198 |
+| Operating margins | 12.9% | 12.9% | 12.9% |
+| Backlog at year-end | $17,400 | $20,300 | $21,400 |
+
+Context after table:
+2015 compared to 2014 space systems 2019 net sales in 2015 decreased $ 97 million , or 1% ( 1 % ) , compared to 2014 .
+the decrease was attributable to approximately $ 335 million lower net sales for government satellite programs due to decreased volume ( primarily aehf ) and the wind-down or completion of mission solutions programs ; and approximately $ 55 million for strategic missile and defense systems due to lower volume .
+these decreases were partially offset by higher net sales of approximately $ 235 million for businesses acquired in 2014 ; and approximately $ 75 million for the orion program due to increased volume. .

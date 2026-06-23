@@ -1,0 +1,25 @@
+Source: ZBH/2003/page_42.pdf
+FinQA ID: ZBH/2003/page_42.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+z i m m e r h o l d i n g s , i n c .
+a n d s u b s i d i a r i e s 2 0 0 3 f o r m 1 0 - k contractual obligations the company has entered into contracts with various third parties in the normal course of business which will require future payments .
+the following table illustrates the company 2019s contractual obligations : than 1 - 3 4 - 5 after contractual obligations total 1 year years years 5 years .
+
+Financial table:
+| Contractual Obligations | Total | Less Than 1 Year | 1 - 3 Years | 4 - 5 Years | After 5 Years |
+| --- | --- | --- | --- | --- | --- |
+| Long-term debt | $1,103.0 | $100.0 | $655.3 | $347.7 | $– |
+| Capital leases | 6.1 | 1.3 | 3.7 | 1.1 | – |
+| Operating leases | 77.2 | 23.0 | 32.3 | 9.2 | 12.7 |
+| Purchase Obligations | 13.3 | 13.3 | – | – | – |
+| Other long-term liabilities | 352.6 | – | 139.9 | 42.0 | 170.7 |
+| Total contractual obligations | $1,552.2 | $137.6 | $831.2 | $400.0 | $183.4 |
+
+Context after table:
+critical accounting estimates the financial results of the company are affected by the income taxes 2013 the company estimates income selection and application of accounting policies and methods .
+tax expense and income tax liabilities and assets by taxable significant accounting policies which require management 2019s jurisdiction .
+realization of deferred tax assets in each taxable judgment are discussed below .
+jurisdiction is dependent on the company 2019s ability to generate future taxable income sufficient to realize the excess inventory and instruments 2013 the company benefits .

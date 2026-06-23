@@ -1,0 +1,25 @@
+Source: APTV/2014/page_46.pdf
+FinQA ID: APTV/2014/page_46.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+properties as of december 31 , 2014 , we owned or leased 129 major manufacturing sites and 15 major technical centers in 33 countries .
+a manufacturing site may include multiple plants and may be wholly or partially owned or leased .
+we also have many smaller manufacturing sites , sales offices , warehouses , engineering centers , joint ventures and other investments strategically located throughout the world .
+the following table shows the regional distribution of our major manufacturing sites by the operating segment that uses such facilities : north america europe , middle east & africa asia pacific south america total .
+
+Financial table:
+|  | North America | Europe,Middle East& Africa | Asia Pacific | South America | Total |
+| --- | --- | --- | --- | --- | --- |
+| Electrical/Electronic Architecture | 29 | 23 | 20 | 7 | 79 |
+| Powertrain Systems | 4 | 10 | 6 | 2 | 22 |
+| Electronics and Safety | 3 | 9 | 3 | 1 | 16 |
+| Thermal Systems | 3 | 3 | 5 | 1 | 12 |
+| Total | 39 | 45 | 34 | 11 | 129 |
+
+Context after table:
+in addition to these manufacturing sites , we had 15 major technical centers : five in north america ; five in europe , middle east and africa ; four in asia pacific ; and one in south america .
+of our 129 major manufacturing sites and 15 major technical centers , which include facilities owned or leased by our consolidated subsidiaries , 83 are primarily owned and 61 are primarily leased .
+we frequently review our real estate portfolio and develop footprint strategies to support our customers 2019 global plans , while at the same time supporting our technical needs and controlling operating expenses .
+we believe our evolving portfolio will meet current and anticipated future needs .

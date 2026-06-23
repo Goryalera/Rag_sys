@@ -1,0 +1,22 @@
+Source: AAL/2015/page_118.pdf
+FinQA ID: AAL/2015/page_118.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+in addition , the pro-forma results below reflect the impact of higher wage rates related to memorandums of understanding with us airways 2019 pilots that became effective upon closing of the merger , as well as the elimination of the company 2019s reorganization items , net and merger transition costs .
+however , the pro-forma results do not include any anticipated synergies or other expected benefits of the merger .
+accordingly , the unaudited pro-forma financial information below is not necessarily indicative of either future results of operations or results that might have been achieved had the acquisition been consummated as of january 1 , 2012 .
+december 31 , ( in millions ) .
+
+Financial table:
+|  | December 31, 2013  (In millions) |
+| --- | --- |
+| Revenue | $40,678 |
+| Net Income | 2,526 |
+
+Context after table:
+basis of presentation and summary of significant accounting policies ( a ) basis of presentation the consolidated financial statements for the full years of 2015 and 2014 and the period from december 9 , 2013 to december 31 , 2013 include the accounts of the company and its wholly-owned subsidiaries .
+for the periods prior to december 9 , 2013 , the consolidated financial statements do not include the accounts of us airways group .
+all significant intercompany transactions have been eliminated .
+the preparation of financial statements in accordance with accounting principles generally accepted in the united states ( gaap ) requires management to make certain estimates and assumptions that affect the reported amounts of assets and liabilities , revenues and expenses , and the disclosure of contingent assets and liabilities at the date of the financial statements .

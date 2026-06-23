@@ -1,0 +1,30 @@
+Source: AAPL/2007/page_117.pdf
+FinQA ID: AAPL/2007/page_117.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+security ownership of 5% ( 5 % ) holders , directors , nominees and executive officers shares of common stock percent of common stock name of beneficial owner beneficially owned ( 1 ) outstanding .
+
+Financial table:
+| Name of Beneficial Owner | Shares of Common Stock Beneficially Owned(1) |  | Percent of Common Stock Outstanding |
+| --- | --- | --- | --- |
+| Fidelity Investments | 56,583,870 | (2) | 6.49% |
+| Steven P. Jobs | 5,546,451 |  | * |
+| William V. Campbell | 112,900 | (3) | * |
+| Timothy D. Cook | 13,327 | (4) | * |
+| Millard S. Drexler | 230,000 | (5) | * |
+| Tony Fadell | 288,702 | (6) | * |
+| Albert A. Gore, Jr. | 70,000 | (7) | * |
+| Ronald B. Johnson | 1,450,620 | (8) | * |
+| Arthur D. Levinson | 365,015 | (9) | * |
+| Peter Oppenheimer | 14,873 | (10) | * |
+| Eric E. Schmidt | 12,284 | (11) | * |
+| Jerome B. York | 90,000 | (12) | * |
+| All current executive officers and directors as a group (14 persons) | 8,352,396 | (13) | 1.00% |
+
+Context after table:
+all current executive officers and directors as a group ( 14 persons ) 8352396 ( 13 ) 1.00% ( 1.00 % ) ( 1 ) represents shares of the company 2019s common stock held and options held by such individuals that were exercisable at the table date or within 60 days thereafter .
+this does not include options or restricted stock units that vest more than 60 days after the table date .
+( 2 ) based on a form 13g/a filed february 14 , 2007 by fmr corp .
+lists its address as 82 devonshire street , boston , ma 02109 , in such filing .

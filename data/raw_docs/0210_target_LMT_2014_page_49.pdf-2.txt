@@ -1,0 +1,23 @@
+Source: LMT/2014/page_49.pdf
+FinQA ID: LMT/2014/page_49.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+mission systems and training our mst business segment provides ship and submarine mission and combat systems ; mission systems and sensors for rotary and fixed-wing aircraft ; sea and land-based missile defense systems ; radar systems ; littoral combat ships ; simulation and training services ; and unmanned systems and technologies .
+mst 2019s major programs include aegis combat system ( aegis ) , littoral combat ship ( lcs ) , mh-60 , tpq-53 radar system and mk-41 vertical launching system .
+mst 2019s operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2014 | 2013 | 2012 |
+| --- | --- | --- | --- |
+| Net sales | $7,147 | $7,153 | $7,579 |
+| Operating profit | 843 | 905 | 737 |
+| Operating margins | 11.8% | 12.7% | 9.7% |
+| Backlog at year-end | $11,700 | $10,800 | $10,700 |
+
+Context after table:
+2014 compared to 2013 mst 2019s net sales for 2014 were comparable to 2013 .
+net sales decreased by approximately $ 85 million for undersea systems programs due to decreased volume and deliveries ; and about $ 55 million related to the settlements of contract cost matters on certain programs ( including a portion of the terminated presidential helicopter program ) in 2013 that were not repeated in 2014 .
+the decreases were offset by higher net sales of approximately $ 80 million for integrated warfare systems and sensors programs due to increased volume ( primarily space fence ) ; and approximately $ 40 million for training and logistics solutions programs due to increased deliveries ( primarily close combat tactical trainer ) .
+mst 2019s operating profit for 2014 decreased $ 62 million , or 7% ( 7 % ) , compared to 2013 .

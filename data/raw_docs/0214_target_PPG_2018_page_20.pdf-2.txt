@@ -1,0 +1,19 @@
+Source: PPG/2018/page_20.pdf
+FinQA ID: PPG/2018/page_20.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+18 2018 ppg annual report and 10-k research and development .
+
+Financial table:
+| ($ in millions) | 2018 | 2017 | 2016 |
+| --- | --- | --- | --- |
+| Research and development costs, including depreciation of research facilities<sup>(a)</sup> | $464 | $472 | $473 |
+| % of annual net sales | 3.0% | 3.2% | 3.3% |
+
+Context after table:
+( a ) prior year amounts have been recast for the adoption of accounting standards update no .
+2017-07 , "improving the presentation of net periodic pension cost and net periodic postretirement benefit cost . 201d see note 1 within item 8 of this form 10-k for additional information .
+technology innovation has been a hallmark of ppg 2019s success throughout its history .
+the company seeks to optimize its investment in research and development to create new products to drive profitable growth .

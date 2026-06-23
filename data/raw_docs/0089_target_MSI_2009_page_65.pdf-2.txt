@@ -1,0 +1,23 @@
+Source: MSI/2009/page_65.pdf
+FinQA ID: MSI/2009/page_65.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+segment information the following commentary should be read in conjunction with the financial results of each operating business segment as detailed in note 12 , 2018 2018information by segment and geographic region , 2019 2019 to the company 2019s consolidated financial statements .
+net sales and operating results for the company 2019s three operating business segments for 2009 , 2008 and 2007 are presented below .
+mobile devices segment the mobile devices segment designs , manufactures , sells and services wireless handsets , including smartphones , with integrated software and accessory products , and licenses intellectual property .
+in 2009 , the segment 2019s net sales represented 32% ( 32 % ) of the company 2019s consolidated net sales , compared to 40% ( 40 % ) in 2008 and 52% ( 52 % ) in 2007. .
+
+Financial table:
+|  | Years Ended December 31 | Percent Change |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (Dollars in millions) | 2009 | 2008 | 2007 | 2009—2008 | 2008—2007 |
+| Segment net sales | $7,146 | $12,099 | $18,988 | (41)% | (36)% |
+| Operating earnings (loss) | (1,077) | (2,199) | (1,201) | (51)% | 83% |
+
+Context after table:
+segment results 20142009 compared to 2008 in 2009 , the segment 2019s net sales were $ 7.1 billion , a decrease of 41% ( 41 % ) compared to net sales of $ 12.1 billion in 2008 .
+the 41% ( 41 % ) decrease in net sales was primarily driven by a 45% ( 45 % ) decrease in unit shipments , partially offset by an 8% ( 8 % ) increase in average selling price ( 2018 2018asp 2019 2019 ) .
+the segment 2019s net sales were negatively impacted by reduced product offerings in large market segments , particularly 3g products , including smartphones , and the segment 2019s limited product offerings in very low-tier products .
+on a product technology basis , net sales decreased substantially for gsm , cdma and 3g technologies , partially offset by an increase in net sales for iden technology .

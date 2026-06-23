@@ -1,0 +1,28 @@
+Source: WMT/2018/page_46.pdf
+FinQA ID: WMT/2018/page_46.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the reconciliation from the u.s .
+statutory rate to the effective income tax rates for fiscal 2018 , 2017 and 2016 is presented in note 9 in the "notes to consolidated financial statements" and describes the impact of the enactment of the tax cuts and jobs act of 2017 ( the "tax act" ) to the fiscal 2018 effective income tax rate .
+as a result of the factors discussed above , we reported $ 10.5 billion and $ 14.3 billion of consolidated net income for fiscal 2018 and 2017 , respectively , which represents a decrease of $ 3.8 billion and $ 0.8 billion for fiscal 2018 and 2017 , respectively , when compared to the previous fiscal year .
+diluted net income per common share attributable to walmart ( "eps" ) was $ 3.28 and $ 4.38 for fiscal 2018 and 2017 , respectively .
+
+Financial table:
+|  | Fiscal Years Ended January 31, |  |  |
+| --- | --- | --- | --- |
+| (Amounts in millions, except unit counts) | 2018 | 2017 | 2016 |
+| Net sales | $318,477 | $307,833 | $298,378 |
+| Percentage change from comparable period | 3.5% | 3.2% | 3.6% |
+| Calendar comparable sales increase | 2.1% | 1.6% | 1.0% |
+| Operating income | $17,869 | $17,745 | $19,087 |
+| Operating income as a percentage of net sales | 5.6% | 5.8% | 6.4% |
+| Unit counts at period end | 4,761 | 4,672 | 4,574 |
+| Retail square feet at period end | 705 | 699 | 690 |
+
+Context after table:
+net sales for the walmart u.s .
+segment increased $ 10.6 billion or 3.5% ( 3.5 % ) and $ 9.5 billion or 3.2% ( 3.2 % ) for fiscal 2018 and 2017 , respectively , when compared to the previous fiscal year .
+the increases in net sales were primarily due to increases in comparable store sales of 2.1% ( 2.1 % ) and 1.6% ( 1.6 % ) for fiscal 2018 and 2017 , respectively , and year-over-year growth in retail square feet of 0.7% ( 0.7 % ) and 1.4% ( 1.4 % ) for fiscal 2018 and 2017 , respectively .
+additionally , for fiscal 2018 , sales generated from ecommerce acquisitions further contributed to the year-over-year increase .

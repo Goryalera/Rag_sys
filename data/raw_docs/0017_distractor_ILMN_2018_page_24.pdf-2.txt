@@ -1,0 +1,26 @@
+Source: ILMN/2018/page_24.pdf
+FinQA ID: ILMN/2018/page_24.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+the above factors may have the effect of deterring hostile takeovers or otherwise delaying or preventing changes in the control or management of illumina , including transactions in which our stockholders might otherwise receive a premium over the fair market value of our common stock .
+the following table summarizes the facilities we leased as of december 30 , 2018 , including the location and size of each principal facility , and their designated use .
+we believe our facilities are adequate for our current and near-term needs , and we will be able to locate additional facilities , as needed .
+location approximate square feet operation expiration dates .
+
+Financial table:
+| Location | Approximate Square Feet | Operation | LeaseExpiration Dates |
+| --- | --- | --- | --- |
+| San Diego, CA | 1,195,000 | R&D, Manufacturing, Warehouse, Distribution, and Administrative | 2019 – 2031 |
+| San Francisco Bay Area, CA | 501,000 | R&D, Manufacturing, Warehouse, and Administrative | 2020 – 2033 |
+| Singapore | 395,000 | R&D, Manufacturing, Warehouse, Distribution, and Administrative | 2020 – 2025 |
+| Cambridge, United Kingdom | 263,000 | R&D, Manufacturing, and Administrative | 2019 – 2039 |
+| Madison, WI | 205,000 | R&D, Manufacturing, Warehouse, Distribution, and Administrative | 2019 – 2033 |
+| Eindhoven, the Netherlands | 42,000 | Distribution and Administrative | 2020 |
+| Other* | 86,000 | Administrative | 2019 – 2023 |
+
+Context after table:
+________________ *excludes approximately 48000 square feet for which the leases do not commence until 2019 and beyond .
+see discussion of legal proceedings in note 201c7 .
+legal proceedings 201d in part ii , item 8 of this report , which is incorporated by reference herein .

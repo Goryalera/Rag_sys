@@ -1,0 +1,24 @@
+Source: HUM/2005/page_80.pdf
+FinQA ID: HUM/2005/page_80.pdf-4
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we financed the transaction with $ 294.0 million of borrowings under our credit agreement and $ 150.9 million of cash on hand .
+the purchase price is subject to a balance sheet settlement process with a nine month claims run-out period .
+this settlement , which will be reflected as an adjustment to goodwill , is not expected to be material .
+the fair value of the acquired tangible assets ( assumed liabilities ) consisted of the following: .
+
+Financial table:
+|  | (in thousands) |
+| --- | --- |
+| Cash and cash equivalents | $92,116 |
+| Premiums receivable and other current assets | 6,510 |
+| Property and equipment and other assets | 21,315 |
+| Medical and other expenses payable | (37,375) |
+| Other current liabilities | (23,359) |
+| Other liabilities | (5,915) |
+| Net tangible assets acquired | $53,292 |
+
+Context after table:
+No relevant following text.

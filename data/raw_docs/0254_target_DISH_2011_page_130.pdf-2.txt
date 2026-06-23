@@ -1,0 +1,32 @@
+Source: DISH/2011/page_130.pdf
+FinQA ID: DISH/2011/page_130.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+we have leased 100% ( 100 % ) of the capacity on ciel ii for an initial 10 year term .
+as of december 31 , 2011 and 2010 , we had $ 500 million capitalized for the estimated fair value of satellites acquired under capital leases included in 201cproperty and equipment , net , 201d with related accumulated depreciation of $ 151 million and $ 109 million , respectively .
+in our consolidated statements of operations and comprehensive income ( loss ) , we recognized $ 43 million , $ 43 million and $ 40 million in depreciation expense on satellites acquired under capital lease agreements during the years ended december 31 , 2011 , 2010 and 2009 , respectively .
+future minimum lease payments under the capital lease obligation , together with the present value of the net minimum lease payments as of december 31 , 2011 are as follows ( in thousands ) : for the years ended december 31 .
+
+Financial table:
+| 2012 | $84,715 |
+| --- | --- |
+| 2013 | 77,893 |
+| 2014 | 76,296 |
+| 2015 | 75,970 |
+| 2016 | 75,970 |
+| Thereafter | 314,269 |
+| Total minimum lease payments | 705,113 |
+| Less: Amount representing lease of the orbital location and estimated executory costs (primarily insurance and maintenance) including profit thereon, included in total minimum lease payments | (323,382) |
+| Net minimum lease payments | 381,731 |
+| Less: Amount representing interest | (109,823) |
+| Present value of net minimum lease payments | 271,908 |
+| Less: Current portion | (29,202) |
+| Long-term portion of capital lease obligations | $242,706 |
+
+Context after table:
+the summary of future maturities of our outstanding long-term debt as of december 31 , 2011 is included in the commitments table in note 16 .
+income taxes and accounting for uncertainty in income taxes income taxes our income tax policy is to record the estimated future tax effects of temporary differences between the tax bases of assets and liabilities and amounts reported on our consolidated balance sheets , as well as probable operating loss , tax credit and other carryforwards .
+deferred tax assets are offset by valuation allowances when we believe it is more likely than not that net deferred tax assets will not be realized .
+we periodically evaluate our need for a valuation allowance .

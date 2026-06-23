@@ -1,0 +1,24 @@
+Source: GS/2012/page_58.pdf
+FinQA ID: GS/2012/page_58.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+assets under management and other client assets typically generate fees as a percentage of net asset value , which vary by asset class and are affected by investment performance as well as asset inflows and redemptions .
+in certain circumstances , we are also entitled to receive incentive fees based on a percentage of a fund 2019s return or when the return exceeds a specified benchmark or other performance targets .
+incentive fees are recognized only when all material contingencies are resolved .
+the table below presents the operating results of our investment management segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>in millions</i> | 2012 | 2011 | 2010 |
+| Management and other fees | $4,105 | $4,188 | $3,956 |
+| Incentive fees | 701 | 323 | 527 |
+| Transaction revenues | 416 | 523 | 531 |
+| Total net revenues | 5,222 | 5,034 | 5,014 |
+| Operating expenses | 4,294 | 4,020 | 4,082 |
+| Pre-tax earnings | $ 928 | $1,014 | $ 932 |
+
+Context after table:
+56 goldman sachs 2012 annual report .

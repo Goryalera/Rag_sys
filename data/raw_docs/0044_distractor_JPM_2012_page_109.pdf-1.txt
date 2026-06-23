@@ -1,0 +1,25 @@
+Source: JPM/2012/page_109.pdf
+FinQA ID: JPM/2012/page_109.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+the firm estimates that its tier 1 common ratio under basel iii rules would be 8.7% ( 8.7 % ) as of december 31 , 2012 .
+the tier 1 common ratio under both basel i and basel iii are non- gaap financial measures .
+however , such measures are used by bank regulators , investors and analysts as a key measure to assess the firm 2019s capital position and to compare the firm 2019s capital to that of other financial services companies .
+december 31 , 2012 ( in millions , except ratios ) .
+
+Financial table:
+| Tier 1 common under Basel I rules | $140,342 |
+| --- | --- |
+| Adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans | 4,077 |
+| All other adjustments | (453) |
+| Estimated Tier 1 common under Basel III rules | $143,966 |
+| Estimated risk-weighted assets under Basel III rules<sup>(a)</sup> | $1,647,903 |
+| Estimated Tier 1 common ratio under Basel III rules<sup>(b)</sup> | 8.7% |
+
+Context after table:
+estimated risk-weighted assets under basel iii rules ( a ) $ 1647903 estimated tier 1 common ratio under basel iii rules ( b ) 8.7% ( 8.7 % ) ( a ) key differences in the calculation of risk-weighted assets between basel i and basel iii include : ( 1 ) basel iii credit risk rwa is based on risk-sensitive approaches which largely rely on the use of internal credit models and parameters , whereas basel i rwa is based on fixed supervisory risk weightings which vary only by counterparty type and asset class ; ( 2 ) basel iii market risk rwa reflects the new capital requirements related to trading assets and securitizations , which include incremental capital requirements for stress var , correlation trading , and re-securitization positions ; and ( 3 ) basel iii includes rwa for operational risk , whereas basel i does not .
+the actual impact on the firm 2019s capital ratios upon implementation could differ depending on final implementation guidance from the regulators , as well as regulatory approval of certain of the firm 2019s internal risk models .
+( b ) the tier 1 common ratio is tier 1 common divided by rwa .
+the firm 2019s estimate of its tier 1 common ratio under basel iii reflects its current understanding of the basel iii rules based on information currently published by the basel committee and u.s .

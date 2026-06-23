@@ -1,0 +1,22 @@
+Source: UNP/2009/page_65.pdf
+FinQA ID: UNP/2009/page_65.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+pursuant to the above plans 33559150 ; 36961123 ; and 38601728 shares of our common stock were authorized and available for grant at december 31 , 2009 , 2008 , and 2007 , respectively .
+stock options 2013 we estimate the fair value of our stock option awards using the black-scholes option pricing model .
+groups of employees and non-employee directors that have similar historical and expected exercise behavior are considered separately for valuation purposes .
+the table below shows the annual weighted-average assumptions used for valuation purposes : weighted-average assumptions 2009 2008 2007 .
+
+Financial table:
+| <i>Weighted-Average Assumptions</i> | 2009 | 2008 | 2007 |
+| --- | --- | --- | --- |
+| Risk-free interest rate | 1.9% | 2.8% | 4.9% |
+| Dividend yield | 2.3% | 1.4% | 1.4% |
+| Expected life (years) | 5.1 | 5.3 | 4.7 |
+| Volatility | 31.3% | 22.2% | 20.9% |
+| Weighted-average grant-date fair value of options granted | $11.33 | $13.35 | $11.19 |
+
+Context after table:
+No relevant following text.

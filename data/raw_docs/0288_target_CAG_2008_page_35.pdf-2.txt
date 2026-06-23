@@ -1,0 +1,23 @@
+Source: CAG/2008/page_35.pdf
+FinQA ID: CAG/2008/page_35.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the strengthening of foreign currencies relative to the u.s .
+dollar accounted for approximately $ 36 million of this increase .
+the segment achieved a 5% ( 5 % ) increase in sales volume in fiscal 2008 , primarily reflecting increased unit sales in canada and mexico , and modest increases in net pricing .
+gross profit ( net sales less cost of goods sold ) ( $ in millions ) reporting segment fiscal 2008 gross profit fiscal 2007 gross profit % ( % ) increase/ ( decrease ) .
+
+Financial table:
+| Reporting Segment | Fiscal 2008 Gross Profit | Fiscal 2007 Gross Profit | % Increase/ (Decrease) |
+| --- | --- | --- | --- |
+| Consumer Foods | $1,802 | $1,923 | (6)% |
+| Food and Ingredients | 724 | 590 | 23% |
+| International Foods | 190 | 180 | 6% |
+| Total | $2,716 | $2,693 | 1% |
+
+Context after table:
+the company 2019s gross profit for fiscal 2008 was $ 2.7 billion , an increase of $ 23 million , or 1% ( 1 % ) , over the prior year .
+the increase in gross profit was largely driven by results in the food and ingredients segment , reflecting higher margins in the company 2019s milling and specialty potato operations , largely offset by reduced gross profits in the consumer foods segment .
+costs of implementing the company 2019s restructuring plans reduced gross profit by $ 4 million and $ 46 million in fiscal 2008 and fiscal 2007 , respectively. .

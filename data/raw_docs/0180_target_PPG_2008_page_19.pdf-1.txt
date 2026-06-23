@@ -1,0 +1,23 @@
+Source: PPG/2008/page_19.pdf
+FinQA ID: PPG/2008/page_19.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+management 2019s discussion and analysis results of reportable business segments net sales segment income ( millions ) 2008 2007 2008 2007 .
+
+Financial table:
+| <i>(Millions)</i> | Net sales  2008 | 2007 | Segment income  2008 | 2007 |
+| --- | --- | --- | --- | --- |
+| Performance Coatings | $4,716 | $3,811 | $582 | $563 |
+| Industrial Coatings | 3,999 | 3,646 | 212 | 370 |
+| Architectural Coatings – EMEA | 2,249 | — | 141 | — |
+| Optical and Specialty Materials | 1,134 | 1,029 | 244 | 235 |
+| Commodity Chemicals | 1,837 | 1,539 | 340 | 243 |
+| Glass | 1,914 | 2,195 | 70 | 138 |
+
+Context after table:
+performance coatings sales increased $ 905 million or 24% ( 24 % ) in 2008 .
+sales increased 21% ( 21 % ) due to acquisitions , largely due to the impact of the sigmakalon protective and marine coatings business .
+sales also grew by 3% ( 3 % ) due to higher selling prices and 2% ( 2 % ) due to the positive impact of foreign currency translation .
+sales volumes declined 2% ( 2 % ) as reduced volumes in architectural coatings 2013 americas and asia pacific and automotive refinish were not fully offset by improved volumes in the aerospace and protective and marine businesses .

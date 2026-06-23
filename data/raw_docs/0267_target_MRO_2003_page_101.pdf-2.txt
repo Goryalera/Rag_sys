@@ -1,0 +1,26 @@
+Source: MRO/2003/page_101.pdf
+FinQA ID: MRO/2003/page_101.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+143 was a net favorable effect of $ 4 million , net of tax of $ 4 million .
+at the time of adoption , total assets increased $ 120 million , and total liabilities increased $ 116 million .
+the amounts recognized upon adoption are based upon numerous estimates and assumptions , including future retirement costs , future recoverable quantities of oil and gas , future inflation rates and the credit-adjusted risk-free interest rate .
+changes in asset retirement obligations during the year were : ( in millions ) 2003 pro forma 2002 ( a ) .
+
+Financial table:
+| <i>(In millions)</i> | 2003 | Pro forma2002<sup>(a)</sup> |
+| --- | --- | --- |
+| Asset retirement obligations as of January 1 | $339 | $316 |
+| Liabilities incurred during 2003<sup>(b)</sup> | 32 | – |
+| Liabilities settled during 2003<sup>(c)</sup> | (42) | – |
+| Accretion expense (included in depreciation, depletion and amortization) | 20 | 23 |
+| Revisions of previous estimates | 41 | – |
+| Asset retirement obligations as of December 31 | $390 | $339 |
+
+Context after table:
+( a ) pro forma data as if sfas no .
+143 had been adopted on january 1 , 2002 .
+if adopted , income before cumulative effect of changes in accounting principles for 2002 would have been increased by $ 1 million and there would have been no impact on earnings per share .
+( b ) includes $ 12 million related to the acquisition of khanty mansiysk oil corporation in 2003 .

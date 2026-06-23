@@ -1,0 +1,22 @@
+Source: ZBH/2018/page_61.pdf
+FinQA ID: ZBH/2018/page_61.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+unrealized gains and losses on cash flow hedges are reclassified to net earnings when the hedged item affects net earnings .
+amounts related to defined benefit plans that are in aoci are reclassified over the service periods of employees in the plan .
+see note 14 for more information on our defined benefit plans .
+the following table shows the changes in the components of aoci , net of tax ( in millions ) : foreign currency translation hedges defined benefit plan items .
+
+Financial table:
+|  | Foreign Currency Translation | Cash Flow Hedges | Defined Benefit Plan Items | Total AOCI |
+| --- | --- | --- | --- | --- |
+| Balance December 31, 2017 | $121.5 | $(66.5) | $(138.2) | $(83.2) |
+| AOCI before reclassifications | (135.4) | 68.2 | (29.7) | (96.9) |
+| Reclassifications to retained earnings (Note 2) | (17.4) | (4.4) | (21.1) | (42.9) |
+| Reclassifications | - | 23.6 | 12.0 | 35.6 |
+| Balance December 31, 2018 | $(31.3) | $20.9 | $(177.0) | $(187.4) |
+
+Context after table:
+No relevant following text.

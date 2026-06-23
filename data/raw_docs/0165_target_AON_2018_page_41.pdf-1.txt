@@ -1,0 +1,23 @@
+Source: AON/2018/page_41.pdf
+FinQA ID: AON/2018/page_41.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+this supplemental information related to free cash flow represents a measure not in accordance with u.s .
+gaap and should be viewed in addition to , not instead of , our financial statements .
+the use of this non-gaap measure does not imply or represent the residual cash flow for discretionary expenditures .
+a reconciliation of this non-gaap measure to cash flow provided by operations is as follows ( in millions ) : .
+
+Financial table:
+| Years Ended December 31 | 2018 | 2017 | 2016 |
+| --- | --- | --- | --- |
+| Cash Provided by Continuing Operating Activities | $1,686 | $669 | $1,829 |
+| Capital Expenditures Used for Continuing Operations | (240) | (183) | (156) |
+| Free Cash Flow Provided By Continuing Operations | $1,446 | $486 | $1,673 |
+
+Context after table:
+impact of foreign currency exchange rate fluctuations we conduct business in more than 120 countries and sovereignties and , because of this , foreign currency exchange rate fluctuations have a significant impact on our business .
+foreign currency exchange rate movements may be significant and may distort true period-to-period comparisons of changes in revenue or pretax income .
+therefore , to give financial statement users meaningful information about our operations , we have provided an illustration of the impact of foreign currency exchange rate fluctuations on our financial results .
+the methodology used to calculate this impact isolates the impact of the change in currencies between periods by translating the prior year 2019s revenue , expenses , and net income using the current year 2019s foreign currency exchange rates .

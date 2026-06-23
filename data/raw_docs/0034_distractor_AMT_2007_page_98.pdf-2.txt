@@ -1,0 +1,25 @@
+Source: AMT/2007/page_98.pdf
+FinQA ID: AMT/2007/page_98.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+total stockholders 2019 equity will be increased by $ 74.9 million if and when any such excess tax benefits are ultimately realized .
+basis step-up from corporate restructuring represents the tax effects of increasing the basis for tax purposes of certain of the company 2019s assets in conjunction with its spin-off from american radio systems corporation , its former parent company .
+at december 31 , 2007 , the company had net federal and state operating loss carryforwards available to reduce future federal and state taxable income of approximately $ 1.6 billion and $ 2.1 billion , respectively .
+if not utilized , the company 2019s net operating loss carryforwards expire as follows ( in thousands ) : .
+
+Financial table:
+| Years ended December 31, | Federal | State |
+| --- | --- | --- |
+| 2008 to 2012 |  | $294,358 |
+| 2013 to 2017 |  | 561,608 |
+| 2018 to 2022 | $466,747 | 803,201 |
+| 2023 to 2027 | 1,134,060 | 451,874 |
+| Total | $1,600,807 | $2,111,041 |
+
+Context after table:
+as described in note 1 , the company adopted the provisions of fin 48 on january 1 , 2007 .
+as of january 1 , 2007 , the total amount of unrecognized tax benefits was $ 183.9 million of which $ 34.3 million would affect the effective tax rate , if recognized .
+as of december 31 , 2007 , the total amount of unrecognized tax benefits was $ 59.2 million , $ 23.0 million of which would affect the effective tax rate , if recognized .
+the company expects the unrecognized tax benefits to change over the next 12 months if certain tax matters ultimately settle with the applicable taxing jurisdiction during this timeframe .

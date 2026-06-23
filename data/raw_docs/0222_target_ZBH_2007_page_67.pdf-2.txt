@@ -1,0 +1,28 @@
+Source: ZBH/2007/page_67.pdf
+FinQA ID: ZBH/2007/page_67.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+december 31 , 2007 , 2006 and 2005 , included ( in millions ) : .
+
+Financial table:
+|  | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| (Gain)/loss on disposition or impairment of acquired assets and obligations | $(1.2) | $(19.2) | $3.2 |
+| Consulting and professional fees | 1.0 | 8.8 | 5.6 |
+| Employee severance and retention | 1.6 | 3.3 | 13.3 |
+| Information technology integration | 2.6 | 3.0 | 6.9 |
+| In-process research & development | 6.5 | 2.9 | – |
+| Integration personnel | – | 2.5 | 3.1 |
+| Facility and employee relocation | – | 1.0 | 6.2 |
+| Distributor acquisitions | 4.1 | – | – |
+| Sales agent and lease contract terminations | 5.4 | 0.2 | 12.7 |
+| Other | 5.2 | 3.6 | 5.6 |
+| Acquisition, integration and other | $25.2 | $6.1 | $56.6 |
+
+Context after table:
+in-process research and development charges for 2007 are related to the acquisitions of endius and orthosoft .
+included in the gain/loss on disposition or impairment of acquired assets and obligations for 2006 is the sale of the former centerpulse austin land and facilities for a gain of $ 5.1 million and the favorable settlement of two pre- acquisition contingent liabilities .
+these gains were offset by a $ 13.4 million impairment charge for certain centerpulse tradename and trademark intangibles based principally in our europe operating segment .
+cash and equivalents 2013 we consider all highly liquid investments with an original maturity of three months or less to be cash equivalents .

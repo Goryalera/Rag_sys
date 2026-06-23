@@ -1,0 +1,28 @@
+Source: HWM/2015/page_87.pdf
+FinQA ID: HWM/2015/page_87.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+segment information for all prior periods presented was updated to reflect the new segment structure .
+atoi for all reportable segments totaled $ 1906 in 2015 , $ 1968 in 2014 , and $ 1267 in 2013 .
+the following information provides shipments , sales , and atoi data for each reportable segment , as well as certain production , realized price , and average cost data , for each of the three years in the period ended december 31 , 2015 .
+see note q to the consolidated financial statements in part ii item 8 of this form 10-k for additional information .
+
+Financial table:
+|  | 2015 | 2014 | 2013 |
+| --- | --- | --- | --- |
+| Alumina production (kmt) | 15,720 | 16,606 | 16,618 |
+| Third-party alumina shipments (kmt) | 10,755 | 10,652 | 9,966 |
+| Alcoa’s average realized price per metric ton of alumina | $317 | $324 | $328 |
+| Alcoa’s average cost per metric ton of alumina* | $237 | $282 | $295 |
+| Third-party sales | $3,455 | $3,509 | $3,326 |
+| Intersegment sales | 1,687 | 1,941 | 2,235 |
+| Total sales | $5,142 | $5,450 | $5,561 |
+| ATOI | $746 | $370 | $259 |
+
+Context after table:
+* includes all production-related costs , including raw materials consumed ; conversion costs , such as labor , materials , and utilities ; depreciation , depletion , and amortization ; and plant administrative expenses .
+this segment represents a portion of alcoa 2019s upstream operations and consists of the company 2019s worldwide refining system .
+alumina mines bauxite , from which alumina is produced and then sold directly to external smelter customers , as well as to the primary metals segment ( see primary metals below ) , or to customers who process it into industrial chemical products .
+more than half of alumina 2019s production is sold under supply contracts to third parties worldwide , while the remainder is used internally by the primary metals segment .

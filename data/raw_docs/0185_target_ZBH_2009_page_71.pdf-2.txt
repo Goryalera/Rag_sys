@@ -1,0 +1,30 @@
+Source: ZBH/2009/page_71.pdf
+FinQA ID: ZBH/2009/page_71.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+realignment and other 201d expenses .
+acquisition , integration , realignment and other expenses for the years ended december 31 , 2009 , 2008 and 2007 , included ( in millions ) : .
+
+Financial table:
+|  | 2009 | 2008 | 2007 |
+| --- | --- | --- | --- |
+| Adjustment or impairment of acquired assets and obligations, net | $(1.5) | $(10.4) | $(1.2) |
+| Consulting and professional fees | 11.7 | 13.2 | 1.0 |
+| Employee severance and retention, including share-based compensation acceleration | 19.0 | 0.2 | 1.6 |
+| Information technology integration | 1.1 | 0.7 | 2.6 |
+| In-process research & development | – | 38.5 | 6.5 |
+| Vacated facilities | 1.4 | – | – |
+| Facility and employee relocation | 5.4 | 7.5 | – |
+| Distributor acquisitions | 1.1 | 6.9 | 4.1 |
+| Certain litigation matters | 23.4 | – | – |
+| Contract terminations | 9.4 | 5.7 | 5.4 |
+| Other | 4.3 | 6.2 | 5.2 |
+| Acquisition, integration, realignment and other | $75.3 | $68.5 | $25.2 |
+
+Context after table:
+adjustment or impairment of acquired assets and obligations relates to impairment on assets that were acquired in business combinations or adjustments to certain liabilities of acquired companies due to changes in circumstances surrounding those liabilities subsequent to the related measurement period .
+consulting and professional fees relate to third-party integration consulting performed in a variety of areas such as tax , compliance , logistics and human resources and include third-party fees related to severance and termination benefits matters .
+these fees also include legal fees related to litigation matters involving acquired businesses that existed prior to our acquisition or resulted from our acquisition .
+during 2009 , we commenced a global realignment initiative to focus on business opportunities that best support our strategic priorities .

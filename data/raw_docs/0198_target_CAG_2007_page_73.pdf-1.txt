@@ -1,0 +1,27 @@
+Source: CAG/2007/page_73.pdf
+FinQA ID: CAG/2007/page_73.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+culturelle business during the first quarter of fiscal 2007 , the company completed its divestiture of its nutritional supplement business for proceeds of approximately $ 8.2 million , resulting in a pre-tax gain of approximately $ 6.2 million ( $ 3.5 million after tax ) .
+the company reflects this gain within discontinued operations .
+the results of the aforementioned businesses which have been divested are included within discontinued operations .
+the summary comparative financial results of discontinued operations were as follows: .
+
+Financial table:
+|  | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| Net sales | $727.6 | $2,690.0 | $4,131.7 |
+| Long-lived asset impairment charge | (21.1) | (240.9) | (59.4) |
+| Income from operations of discontinued operations before income taxes | 92.5 | 179.7 | 157.7 |
+| Net gain from disposal of businesses | 64.3 | 115.5 | 26.3 |
+| Income before income taxes | 135.7 | 54.3 | 124.6 |
+| Income tax expense | (54.9) | (109.8) | (41.8) |
+| Income (loss) from discontinued operations, net of tax | $80.8 | $(55.5) | $82.8 |
+
+Context after table:
+the effective tax rate for discontinued operations is significantly higher than the statutory rate due to the nondeductibility of certain goodwill of divested businesses .
+other assets held for sale during the third quarter of fiscal 2006 , the company initiated a plan to dispose of a refrigerated pizza business with annual revenues of less than $ 70 million .
+during the second quarter of fiscal 2007 , the company disposed of this business for proceeds of approximately $ 22.0 million , resulting in no significant gain or loss .
+due to the company 2019s expected significant continuing cash flows associated with this business , the results of operations of this business are included in continuing operations for all periods presented .

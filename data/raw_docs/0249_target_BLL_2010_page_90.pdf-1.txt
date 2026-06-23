@@ -1,0 +1,25 @@
+Source: BLL/2010/page_90.pdf
+FinQA ID: BLL/2010/page_90.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+page 77 of 100 ball corporation and subsidiaries notes to consolidated financial statements 18 .
+financial instruments and risk management ( continued ) the following table provides the effects of derivative instruments in the consolidated statement of earnings and on accumulated other comprehensive earnings ( loss ) for the year ended december 31: .
+
+Financial table:
+|  | 2010 | 2009 |  |  |
+| --- | --- | --- | --- | --- |
+| ($ in millions) | Cash Flow Hedge – Reclassified Amount From Other Comprehensive Earnings (Loss) – Gain (Loss) | Gain (Loss) on Derivatives Not Designated As Hedge Instruments | Cash Flow Hedge – Reclassified Amount From Other Comprehensive Earnings (Loss) – Gain (Loss) | Gain (Loss) on Derivatives Not Designated As Hedge Instruments |
+| Commodity contracts(a) | $(6.4) | $(0.3) | $(96.4) | $(5.1) |
+| Interest rate contracts(b) | (4.9) | − | (8.1) | − |
+| Inflation option contracts(c) | – | (0.9) | – | (0.1) |
+| Foreign exchange contracts(d) | (2.3) | 0.7 | 0.7 | 6.5 |
+| Equity contracts(e) | – | – | – | 3.2 |
+| Total | $(13.6) | $(0.5) | $(103.8) | $4.5 |
+
+Context after table:
+( a ) gains and losses on commodity contracts are recorded in sales and cost of sales in the statement of earnings .
+virtually all these expenses were passed through to our customers , resulting in no significant impact to earnings .
+( b ) losses on interest contracts are recorded in interest expense in the statement of earnings .
+( c ) gains and losses on inflation options are recorded in cost of sales in the statement of earnings .

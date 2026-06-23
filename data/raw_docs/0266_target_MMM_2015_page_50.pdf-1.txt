@@ -1,0 +1,24 @@
+Source: MMM/2015/page_50.pdf
+FinQA ID: MMM/2015/page_50.pdf-1
+Document role: target
+Topics: expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+a summary of the company 2019s significant contractual obligations as of december 31 , 2015 , follows : contractual obligations .
+
+Financial table:
+|  |  | Payments due by year |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (Millions) | Total | 2016 | 2017 | 2018 | 2019 | 2020 | After 2020 |
+| Long-term debt, including current portion (Note 10) | $9,878 | $1,125 | $744 | $993 | $622 | $1,203 | $5,191 |
+| Interest on long-term debt | 2,244 | 174 | 157 | 153 | 149 | 146 | 1,465 |
+| Operating leases (Note 14) | 943 | 234 | 191 | 134 | 86 | 72 | 226 |
+| Capital leases (Note 14) | 59 | 11 | 6 | 4 | 3 | 3 | 32 |
+| Unconditional purchase obligations and other | 1,631 | 1,228 | 160 | 102 | 54 | 56 | 31 |
+| Total contractual cash obligations | $14,755 | $2,772 | $1,258 | $1,386 | $914 | $1,480 | $6,945 |
+
+Context after table:
+long-term debt payments due in 2016 and 2017 include floating rate notes totaling $ 126 million ( classified as current portion of long-term debt ) , and $ 96 million ( included as a separate floating rate note in the long-term debt table ) , respectively , as a result of put provisions associated with these debt instruments .
+interest projections on both floating and fixed rate long-term debt , including the effects of interest rate swaps , are based on effective interest rates as of december 31 , 2015 .
+unconditional purchase obligations are defined as an agreement to purchase goods or services that is enforceable and legally binding on the company .
+included in the unconditional purchase obligations category above are certain obligations related to take or pay contracts , capital commitments , service agreements and utilities .

@@ -1,0 +1,28 @@
+Source: LMT/2005/page_76.pdf
+FinQA ID: LMT/2005/page_76.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+roic is not a measure of financial performance under gaap , and may not be defined and calculated by other companies in the same manner .
+roic should not be considered in isola- tion or as an alternative to net earnings as an indicator of performance .
+the following calculations of roic reflect the revision to the calculation discussed above for all periods presented .
+( in millions ) 2005 2004 2003 2002 2001 .
+
+Financial table:
+| <i>(In millions)</i> | 2005 | 2004 | 2003 | 2002 | 2001 |
+| --- | --- | --- | --- | --- | --- |
+| Net earnings | $1,825 | $1,266 | $1,053 | $500 | $(1,046) |
+| Interest expense (multiplied by 65%)<sup>1</sup> | 241 | 276 | 317 | 378 | 455 |
+| Return | $2,066 | $1,542 | $1,370 | $878 | $(591) |
+| Average debt<sup>2, 5</sup> | $5,077 | $5,932 | $6,612 | $7,491 | $8,782 |
+| Average equity<sup>3, 5</sup> | 7,590 | 7,015 | 6,170 | 6,853 | 7,221 |
+| Average minimum pension liability<sup>3, 4, 5</sup> | 1,545 | 1,296 | 1,504 | 341 | 6 |
+| Average invested capital | $14,212 | $14,243 | $14,286 | $14,685 | $16,009 |
+| Return on invested capital | 14.5% | 10.8% | 9.6% | 6.0% | (3.7)% |
+
+Context after table:
+1 represents after-tax interest expense utilizing the federal statutory rate of 35% ( 35 % ) .
+2 debt consists of long-term debt , including current maturities , and short-term borrowings ( if any ) .
+3 equity includes non-cash adjustments for other comprehensive losses , primarily for the additional minimum pension liability .
+4 minimum pension liability values reflect the cumulative value of entries identified in our statement of stockholders equity under the caption 201cminimum pension liability . 201d the annual minimum pension liability adjustments to equity were : 2001 = ( $ 33 million ) ; 2002 = ( $ 1537 million ) ; 2003 = $ 331 million ; 2004 = ( $ 285 million ) ; 2005 = ( $ 105 million ) .

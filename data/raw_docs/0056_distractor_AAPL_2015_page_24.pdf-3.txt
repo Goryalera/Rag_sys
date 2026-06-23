@@ -1,0 +1,21 @@
+Source: AAPL/2015/page_24.pdf
+FinQA ID: AAPL/2015/page_24.pdf-3
+Document role: distractor
+Topics: distractor
+
+Context before table:
+data points are the last day of each fiscal year for the company 2019scommon stock and september 30th for indexes .
+copyright a9 2015 s&p , a division of mcgraw hill financial .
+copyright a9 2015 dow jones & co .
+september september september september september september .
+
+Financial table:
+|  | September 2010 | September 2011 | September 2012 | September 2013 | September 2014 | September 2015 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Apple Inc. | $100 | $138 | $229 | $170 | $254 | $294 |
+| S&P 500 Index | $100 | $101 | $132 | $157 | $188 | $187 |
+| S&P Information Technology Index | $100 | $104 | $137 | $147 | $190 | $194 |
+| Dow Jones U.S. Technology Supersector Index | $100 | $103 | $134 | $141 | $183 | $183 |
+
+Context after table:
+No relevant following text.

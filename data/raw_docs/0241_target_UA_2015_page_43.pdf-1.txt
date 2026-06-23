@@ -1,0 +1,24 @@
+Source: UA/2015/page_43.pdf
+FinQA ID: UA/2015/page_43.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+segment results of operations the net revenues and operating income ( loss ) associated with our segments are summarized in the following tables .
+the majority of corporate expenses within north america have not been allocated to international or connected fitness ; however , certain costs and revenues included within north america in the prior period have been allocated to connected fitness in the current period .
+prior period segment data has been recast by an immaterial amount within the tables to conform to the current period presentation .
+year ended december 31 , 2015 compared to year ended december 31 , 2014 net revenues by segment are summarized below: .
+
+Financial table:
+|  | Year Ended December 31, |  |  |  |
+| --- | --- | --- | --- | --- |
+| (In thousands) | 2015 | 2014 | $ Change | % Change |
+| North America | $3,455,737 | $2,796,374 | $659,363 | 23.6% |
+| International | 454,161 | 268,771 | 185,390 | 69.0 |
+| Connected Fitness | 53,415 | 19,225 | 34,190 | 177.8 |
+| Total net revenues | $3,963,313 | $3,084,370 | $878,943 | 28.5% |
+
+Context after table:
+net revenues in our north america operating segment increased $ 659.3 million to $ 3455.7 million in 2015 from $ 2796.4 million in 2014 primarily due to the items discussed above in the consolidated results of operations .
+net revenues in international increased $ 185.4 million to $ 454.2 million in 2015 from $ 268.8 million in 2014 primarily due to unit sales growth in our emea and asia-pacific operating segments .
+net revenues in our connected fitness operating segment increased $ 34.2 million to $ 53.4 million in 2015 from $ 19.2 million in 2014 primarily due to revenues generated from our two connected fitness acquisitions in 2015 and growth in our existing connected fitness business. .

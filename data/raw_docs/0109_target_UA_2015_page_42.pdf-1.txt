@@ -1,0 +1,28 @@
+Source: UA/2015/page_42.pdf
+FinQA ID: UA/2015/page_42.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+our effective tax rate was 39.9% ( 39.9 % ) in 2015 compared to 39.2% ( 39.2 % ) in 2014 .
+our effective tax rate for 2015 was higher than the effective tax rate for 2014 primarily due to increased non-deductible costs incurred in connection with our connected fitness acquisitions in 2015 .
+year ended december 31 , 2014 compared to year ended december 31 , 2013 net revenues increased $ 752.3 million , or 32.3% ( 32.3 % ) , to $ 3084.4 million in 2014 from $ 2332.1 million in 2013 .
+net revenues by product category are summarized below: .
+
+Financial table:
+|  | Year Ended December 31, |  |  |  |
+| --- | --- | --- | --- | --- |
+| (In thousands) | 2014 | 2013 | $ Change | % Change |
+| Apparel | $2,291,520 | $1,762,150 | $529,370 | 30.0% |
+| Footwear | 430,987 | 298,825 | 132,162 | 44.2 |
+| Accessories | 275,409 | 216,098 | 59,311 | 27.4 |
+| Total net sales | 2,997,916 | 2,277,073 | 720,843 | 31.7 |
+| License revenues | 67,229 | 53,910 | 13,319 | 24.7 |
+| Connected Fitness | 19,225 | 1,068 | 18,157 | 1,700.1 |
+| Total net revenues | $3,084,370 | $2,332,051 | $752,319 | 32.3% |
+
+Context after table:
+the increase in net sales were driven primarily by : 2022 apparel unit sales growth and new offerings in multiple lines led by training , hunt and golf ; and 2022 footwear unit sales growth , led by running and basketball .
+license revenues increased $ 13.3 million , or 24.7% ( 24.7 % ) , to $ 67.2 million in 2014 from $ 53.9 million in 2013 .
+this increase in license revenues was primarily a result of increased distribution and continued unit volume growth by our licensees .
+connected fitness revenue increased $ 18.1 million to $ 19.2 million in 2014 from $ 1.1 million in 2013 primarily due to a full year of revenue from our connected fitness business in 2014 compared to one month in gross profit increased $ 375.5 million to $ 1512.2 million in 2014 from $ 1136.7 million in 2013 .

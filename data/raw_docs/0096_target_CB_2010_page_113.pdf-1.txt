@@ -1,0 +1,28 @@
+Source: CB/2010/page_113.pdf
+FinQA ID: CB/2010/page_113.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+ace entities may incur overdraft balances as a means to address short-term timing mismatches , and any overdraft balances incurred under this program by an ace entity would be guaranteed by ace limited ( up to $ 150 million in the aggregate ) .
+our revolving credit facility allows for same day drawings to fund a net pool overdraft should participating ace entities withdraw contributed funds from the pool .
+capital resources capital resources consist of funds deployed or available to be deployed to support our business operations .
+the following table summarizes the components of our capital resources at december 31 , 2010 , and 2009. .
+
+Financial table:
+| (in millions of U.S. dollars, except for percentages) | 2010 | 2009 |
+| --- | --- | --- |
+| Short-term debt | $1,300 | $161 |
+| Long-term debt | 3,358 | 3,158 |
+| Total debt | 4,658 | 3,319 |
+| Trust preferred securities | 309 | 309 |
+| Total shareholders’ equity | 22,974 | 19,667 |
+| Total capitalization | $27,941 | $23,295 |
+| Ratio of debt to total capitalization | 16.7% | 14.2% |
+| Ratio of debt plus trust preferred securities to total capitalization | 17.8% | 15.6% |
+
+Context after table:
+our ratios of debt to total capitalization and debt plus trust preferred securities to total capitalization have increased temporarily due to the increase in short-term debt , as discussed below .
+we expect that these ratios will decline over the next six to nine months as we repay the short-term debt .
+we believe our financial strength provides us with the flexibility and capacity to obtain available funds externally through debt or equity financing on both a short-term and long-term basis .
+our ability to access the capital markets is dependent on , among other things , market conditions and our perceived financial strength .

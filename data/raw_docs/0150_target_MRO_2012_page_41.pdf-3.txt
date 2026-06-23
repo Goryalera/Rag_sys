@@ -1,0 +1,27 @@
+Source: MRO/2012/page_41.pdf
+FinQA ID: MRO/2012/page_41.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+and e.g. , partially offset by higher earnings in libya .
+also , in 2011 we were not in an excess foreign tax credit position for the entire year as we were in 2012 .
+the effective income tax rate for continuing operations was 74 percent in 2012 compared to 61 percent in 2011 .
+revenues are summarized in the following table: .
+
+Financial table:
+| (In millions) | 2012 | 2011 |
+| --- | --- | --- |
+| E&P | $14,084 | $13,029 |
+| OSM | 1,552 | 1,588 |
+| IG | — | 93 |
+| Segment revenues | 15,636 | 14,710 |
+| Elimination of intersegment revenues | — | (47) |
+| Unrealized gain on crude oil derivative instruments | 52 | — |
+| Total revenues | $15,688 | $14,663 |
+
+Context after table:
+e&p segment revenues increased $ 1055 million from 2011 to 2012 , primarily due to higher average liquid hydrocarbon sales volumes .
+e&p segment revenues included a net realized gain on crude oil derivative instruments of $ 15 million in 2012 while the impact of derivatives was not significant in 2011 .
+financial statements and supplementary data 2013 note 16 to the consolidated financial statement for more information about our crude oil derivative instruments .
+included in our e&p segment are supply optimization activities which include the purchase of commodities from third parties for resale .

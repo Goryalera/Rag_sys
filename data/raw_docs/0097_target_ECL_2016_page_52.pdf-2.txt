@@ -1,0 +1,28 @@
+Source: ECL/2016/page_52.pdf
+FinQA ID: ECL/2016/page_52.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+should this occur , we could seek additional sources of funding , including issuing additional term notes or bonds .
+in addition , we have the ability , at our option , to draw upon our $ 2.0 billion of committed credit facility prior to termination .
+we are in compliance with our debt covenants and other requirements of our credit agreements and indentures .
+a schedule of our obligations as of december 31 , 2016 under various notes payable , long-term debt agreements , operating leases with noncancelable terms in excess of one year and interest obligations are summarized in the following table: .
+
+Financial table:
+|  |  | Payments Due by Period |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (millions) | Total | Less Than 1 Year | 2-3 Years | 4-5 Years | More Than 5 Years |
+| Notes payable | $30 | $30 | $ - | $ - | $ - |
+| Commercial paper | - | - | - | - | - |
+| Long-term debt | 6,652 | 510 | 967 | 1,567 | 3,608 |
+| Capital lease obligations | 5 | 1 | 1 | 1 | 2 |
+| Operating leases | 431 | 102 | 153 | 105 | 71 |
+| Interest* | 2,261 | 218 | 396 | 360 | 1,287 |
+| Total | $9,379 | $861 | $1,517 | $2,033 | $4,968 |
+
+Context after table:
+* interest on variable rate debt was calculated using the interest rate at year-end 2016 .
+as of december 31 , 2016 , our gross liability for uncertain tax positions was $ 76 million .
+we are not able to reasonably estimate the amount by which the liability will increase or decrease over an extended period of time or whether a cash settlement of the liability will be required .
+therefore , these amounts have been excluded from the schedule of contractual obligations. .

@@ -1,0 +1,29 @@
+Source: CME/2010/page_42.pdf
+FinQA ID: CME/2010/page_42.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+we also lease global office space around the world and have also partnered with major global telecommunications carriers in connection with our telecommunications hubs whereby we place data cabinets within the carriers 2019 existing secured data centers .
+we believe our facilities are adequate for our current operations and that additional space can be obtained if needed .
+legal proceedings see 201clegal matters 201d in note 18 .
+contingencies to the consolidated financial statements beginning on page 96 for cme group 2019s litigation disclosure which is incorporated herein by reference. .
+
+Financial table:
+| Location | Primary Use | Owned/Leased | Lease Expiration | Approximate Size (in squarefeet)<sup>(</sup><sup>1</sup><sup>)</sup> |
+| --- | --- | --- | --- | --- |
+| 20South Wacker Drive, Chicago,Illinois | Global headquarters and office space | Leased | 2022<sup>(</sup><sup>2</sup><sup>)</sup> | 490,000 |
+| 141West JacksonChicago, Illinois | Chicago trading floor and office space | Owned | N/A | 1,500,000<sup>(3)</sup> |
+| 550West WashingtonChicago, Illinois | Office space | Leased | 2023 | 225,000 |
+| OneNorth EndNew York, New York | New York trading floor and office space | Mixed<sup>(</sup><sup>4</sup><sup>)</sup> | 2069 | 500,000<sup>(5)</sup> |
+| 33Cannon Street, London | Office space | Leased | 2019 | 14,000<sup>(6)</sup> |
+| OneNew Change, London | Office space | Leased | 2026 | 40,000<sup>(7)</sup> |
+| AnnexData CenterChicagoland area | Business continuity | Leased | 2014 | 100,000 |
+| RemoteData CenterChicagoland area | Business continuity | Leased | 2017 | 50,000 |
+| DataCenter 3Chicagoland area | Business continuity and co-location | Owned | N/A | 430,000 |
+
+Context after table:
+directors in advance for their review .
+in the event the cbot directors determine in their sole discretion that a proposed rule change will materially impair the business of cbot or the business opportunities of the holders of the cbot memberships , such change must be submitted to a committee comprised of three cbot directors and two cme directors ( as defined in our bylaws ) .
+in connection with these rights , our ability to take certain actions that we may deem to be in the best interests of the company and its shareholders , including actions relating to the operation of our open outcry trading facilities and certain pricing decisions , may be limited by the rights of our members .
+item 1b.unresolved staff comments not applicable .

@@ -1,0 +1,28 @@
+Source: MS/2017/page_75.pdf
+FinQA ID: MS/2017/page_75.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+amounts exclude unrecognized tax benefits , as the timing and amount of future cash payments are not determinable at this time ( see note 20 to the financial state- ments for further information ) .
+purchase obligations for goods and services include payments for , among other things , consulting , outsourcing , computer and telecommunications maintenance agreements , and certain transmission , transportation and storage contracts related to the commodities business .
+purchase obligations at december 31 , 2017 reflect the minimum contractual obliga- tion under legally enforceable contracts with contract terms that are both fixed and determinable .
+these amounts exclude obligations for goods and services that already have been incurred and are reflected in the balance sheets .
+
+Financial table:
+|  | At December 31, 2017 Payments Due in: |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| <i>$ in millions</i> | 2018 | 2019-2020 | 2021-2022 | Thereafter | Total |
+| Borrowings<sup>1</sup> | $23,870 | $ 45,963 | $ 36,649 | $ 84,581 | $191,063 |
+| Other securedfinancings<sup>1</sup> | 4,992 | 3,142 | 153 | 398 | 8,685 |
+| Contractual interest payments<sup>2</sup> | 4,903 | 7,930 | 5,680 | 17,031 | 35,544 |
+| Timedeposits<sup>3</sup> | 12,300 | 2,481 | 108 | 129 | 15,018 |
+| Operating leases—premises<sup>4</sup> | 664 | 1,183 | 938 | 2,639 | 5,424 |
+| Purchase obligations | 598 | 607 | 217 | 197 | 1,619 |
+| Total<sup>5</sup> | $47,327 | $ 61,306 | $ 43,745 | $ 104,975 | $257,353 |
+
+Context after table:
+management 2019s discussion and analysis expected replacement of london interbank offered rate central banks around the world , including the federal reserve , have commissioned working groups of market participants and others with the goal of finding suitable replacements for libor based on observable market transac- tions .
+it is expected that a transition away from the wide- spread use of libor to alternative rates will occur over the course of the next few years .
+effects of inflation and changes in interest and foreign exchange rates to the extent that an increased inflation outlook results in rising interest rates or has negative impacts on the valuation of financial instruments that exceed the impact on the value of our liabilities , it may adversely affect our financial position and profitability .
+rising inflation may also result in increases in our non-interest expenses that may not be readily recover- able in higher prices of services offered .

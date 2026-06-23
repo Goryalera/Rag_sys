@@ -1,0 +1,22 @@
+Source: MAR/2004/page_45.pdf
+FinQA ID: MAR/2004/page_45.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+16 fa i r va lu e o f f i na n c i a l i n s t ru m e n t s we believe that the fair values of current assets and current liabilities approximate their reported carrying amounts .
+the fair values of noncurrent financial assets , liabilities and derivatives are shown below. .
+
+Financial table:
+|  | 2004 | 2003 |  |  |
+| --- | --- | --- | --- | --- |
+| <i>($ in millions)</i> | Carrying Amount | Fair Value | Carrying Amount | Fair Value |
+| Notes and other long-term assets | $1,702 | $1,770 | $1,740 | $1,778 |
+| Long-term debt and other long-term liabilities | $848 | $875 | $1,373 | $1,487 |
+| Derivative instruments | $— | $— | $(1) | $(1) |
+
+Context after table:
+we value notes and other receivables based on the expected future cash flows dis- counted at risk-adjusted rates .
+we determine valuations for long-term debt and other long-term liabilities based on quoted market prices or expected future payments dis- counted at risk-adjusted rates .
+17 d e r i vat i v e i n s t ru m e n t s during the year ended january 2 , 2004 , we entered into an interest rate swap agreement under which we receive a floating rate of interest and pay a fixed rate of interest .
+the swap modifies our interest rate exposure by effectively converting a note receivable with a fixed rate to a floating rate .

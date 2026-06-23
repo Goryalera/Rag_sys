@@ -1,0 +1,24 @@
+Source: UNP/2011/page_35.pdf
+FinQA ID: UNP/2011/page_35.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+at december 31 , 2011 and 2010 , we had a working capital surplus .
+this reflects a strong cash position , which provides enhanced liquidity in an uncertain economic environment .
+in addition , we believe we have adequate access to capital markets to meet cash requirements , and we have sufficient financial capacity to satisfy our current liabilities .
+cash flows millions 2011 2010 2009 .
+
+Financial table:
+| <i>Cash Flows</i><i>Millions</i> | <i>2011</i> | <i>2010</i> | <i>2009</i> |
+| --- | --- | --- | --- |
+| Cash provided by operating activities | $5,873 | $4,105 | $3,204 |
+| Cash used in investing activities | (3,119) | (2,488) | (2,145) |
+| Cash used in financing activities | (2,623) | (2,381) | (458) |
+| Net change in cash and cashequivalents | $131 | $(764) | $601 |
+
+Context after table:
+operating activities higher net income and lower cash income tax payments in 2011 increased cash provided by operating activities compared to 2010 .
+the tax relief , unemployment insurance reauthorization , and job creation act of 2010 , enacted in december 2010 , provided for 100% ( 100 % ) bonus depreciation for qualified investments made during 2011 , and 50% ( 50 % ) bonus depreciation for qualified investments made during 2012 .
+as a result of the act , the company deferred a substantial portion of its 2011 income tax expense .
+this deferral decreased 2011 income tax payments , thereby contributing to the positive operating cash flow .

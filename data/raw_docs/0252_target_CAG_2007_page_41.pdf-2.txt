@@ -1,0 +1,24 @@
+Source: CAG/2007/page_41.pdf
+FinQA ID: CAG/2007/page_41.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the company has reached a settlement with the plaintiffs in these actions subject to court approval .
+the settlement includes a $ 4 million payment , most of which will be paid by an insurer .
+the company has also agreed to make certain prospective changes to its benefit plans as part of the settlement .
+2005 net sales ( $ in millions ) reporting segment fiscal 2006 net sales fiscal 2005 net sales % ( % ) increase/ ( decrease ) .
+
+Financial table:
+| Reporting Segment | Fiscal 2006 Net Sales | Fiscal 2005 Net Sales | % Increase/ (Decrease) |
+| --- | --- | --- | --- |
+| Consumer Foods | $6,504 | $6,598 | (1)% |
+| Food and Ingredients | 3,189 | 2,986 | 7% |
+| Trading and Merchandising | 1,186 | 1,224 | (3)% |
+| International Foods | 603 | 576 | 5% |
+| Total | $11,482 | $11,384 | 1% |
+
+Context after table:
+overall , company net sales increased $ 98 million to $ 11.5 billion in fiscal 2006 , primarily reflecting favorable results in the food and ingredients and international foods segments .
+price increases driven by higher input costs for potatoes , wheat milling and dehydrated vegetables within the food and ingredients segment , coupled with the strength of foreign currencies within the international foods segment enhanced net sales .
+these increases were partially offset by volume declines in the consumer foods segment , principally related to certain shelf stable brands and declines in the trading and merchandising segment related to decreased volumes and certain divestitures and closures. .

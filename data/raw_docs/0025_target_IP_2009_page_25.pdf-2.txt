@@ -1,0 +1,28 @@
+Source: IP/2009/page_25.pdf
+FinQA ID: IP/2009/page_25.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+industry segment operating profits are defined as earnings before taxes , equity earnings , noncontrolling interests , interest expense , corporate items and corporate special items .
+industry segment operating profits are defined by the securities and exchange commission as a non-gaap financial measure , and are not gaap alternatives to net income or any other operating measure prescribed by accounting principles gen- erally accepted in the united states .
+international paper operates in six segments : industrial packaging , printing papers , consumer packaging , distribution , forest products , and spe- cialty businesses and other .
+the following table shows the components of net earnings ( loss ) attributable to international paper company for each of the last three years : in millions 2009 2008 2007 .
+
+Financial table:
+| <i>In millions</i> | 2009 | 2008 | 2007 |
+| --- | --- | --- | --- |
+| Industry segment operating profits | $2,360 | $1,393 | $1,897 |
+| Corporate items, net | (181) | (103) | (206) |
+| Corporate special items* | (334) | (1,949) | 241 |
+| Interest expense, net | (669) | (492) | (297) |
+| Noncontrolling interests | 5 | (5) | (5) |
+| Income tax provision | (469) | (162) | (415) |
+| Equity (loss) earnings | (49) | 49 | – |
+| Discontinued operations | – | (13) | (47) |
+| Net earnings (loss) attributable to International Paper Company | $663 | $(1,282) | $1,168 |
+
+Context after table:
+net earnings ( loss ) attributable to international paper company $ 663 $ ( 1282 ) $ 1168 * corporate special items include restructuring and other charg- es , goodwill impairment charges , gains on transformation plan forestland sales and net losses ( gains ) on sales and impairments of businesses .
+industry segment operating profits of $ 2.4 billion were $ 967 million higher in 2009 than in 2008 .
+oper- ating profits benefited from lower energy and raw material costs ( $ 447 million ) , lower distribution costs ( $ 142 million ) , favorable manufacturing operating costs ( $ 481 million ) , incremental earnings from the cbpr business acquired in the third quarter of 2008 ( $ 202 million ) , and other items ( $ 35 million ) , offset by lower average sales price realizations ( $ 444 million ) , lower sales volumes and increased lack-of-order downtime ( $ 684 million ) , unfavorable .

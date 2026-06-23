@@ -1,0 +1,29 @@
+Source: PNC/2007/page_83.pdf
+FinQA ID: PNC/2007/page_83.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+it also required changes in the timing of expense recognition for awards granted to retirement-eligible employees and clarified the accounting for the tax effects of stock awards .
+the adoption of sfas 123r did not have a significant impact on our consolidated financial statements .
+the following table shows the effect on 2005 net income and earnings per share if we had applied the fair value recognition provisions of sfas 123 , as amended , to all outstanding and unvested awards .
+pro forma net income and earnings per share ( a ) .
+
+Financial table:
+| In millions, except for per share data | 2005 |
+| --- | --- |
+| Net income | $1,325 |
+| Add: Stock-based employee compensation expense included in reported net income, net of related tax effects | 54 |
+| Deduct: Total stock-based employee compensation expense determined under the fair value method for all awards, net of related taxeffects | (60) |
+| Pro forma net income | $1,319 |
+| Earnings per share |  |
+| Basic-as reported | $4.63 |
+| Basic-pro forma | 4.60 |
+| Diluted-as reported | $4.55 |
+| Diluted-pro forma | 4.52 |
+
+Context after table:
+( a ) there were no differences between the gaap basis and pro forma basis of reporting 2006 net income and related per share amounts .
+see note 18 stock-based compensation plans for additional information .
+recent accounting pronouncements in december 2007 , the fasb issued sfas 141 ( r ) , 201cbusiness combinations . 201d this statement will require all businesses acquired to be measured at the fair value of the consideration paid as opposed to the cost-based provisions of sfas 141 .
+it will require an entity to recognize the assets acquired , the liabilities assumed , and any noncontrolling interest in the acquiree at the acquisition date , measured at their fair values as of that date .

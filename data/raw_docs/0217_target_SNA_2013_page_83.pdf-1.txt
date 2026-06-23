@@ -1,0 +1,28 @@
+Source: SNA/2013/page_83.pdf
+FinQA ID: SNA/2013/page_83.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+for finance and contract receivables , customer bankruptcies are generally charged-off upon notification that the associated debt is not being reaffirmed or , in any event , no later than 180 days past due .
+snap-on does not believe that its trade accounts , finance or contract receivables represent significant concentrations of credit risk because of the diversified portfolio of individual customers and geographical areas .
+see note 3 for further information on receivables and allowances for doubtful accounts .
+other accrued liabilities : supplemental balance sheet information for 201cother accrued liabilities 201d as of 2013 and 2012 year end is as follows : ( amounts in millions ) 2013 2012 .
+
+Financial table:
+| <i>(Amounts in millions)</i> | 2013 | 2012 |
+| --- | --- | --- |
+| Income taxes | $7.7 | $19.6 |
+| Accrued restructuring | 4.0 | 7.2 |
+| Accrued warranty | 17.0 | 18.9 |
+| Deferred subscription revenue | 26.6 | 24.8 |
+| Accrued property, payroll and other taxes | 31.3 | 32.9 |
+| Accrued selling and promotion expense | 24.5 | 26.6 |
+| Other | 132.6 | 117.9 |
+| Total other accrued liabilities | $243.7 | $247.9 |
+
+Context after table:
+inventories : snap-on values its inventory at the lower of cost or market and adjusts for the value of inventory that is estimated to be excess , obsolete or otherwise unmarketable .
+snap-on records allowances for excess and obsolete inventory based on historical and estimated future demand and market conditions .
+allowances for raw materials are largely based on an analysis of raw material age and actual physical inspection of raw material for fitness for use .
+as part of evaluating the adequacy of allowances for work-in-progress and finished goods , management reviews individual product stock-keeping units ( skus ) by product category and product life cycle .

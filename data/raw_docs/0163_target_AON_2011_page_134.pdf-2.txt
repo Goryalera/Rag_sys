@@ -1,0 +1,23 @@
+Source: AON/2011/page_134.pdf
+FinQA ID: AON/2011/page_134.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the company does not present net assets by segment as this information is not reviewed by the codm .
+risk solutions acts as an advisor and insurance and reinsurance broker , helping clients manage their risks , via consultation , as well as negotiation and placement of insurance risk with insurance carriers through aon 2019s global distribution network .
+hr solutions partners with organizations to solve their most complex benefits , talent and related financial challenges , and improve business performance by designing , implementing , communicating and administering a wide range of human capital , retirement , investment management , health care , compensation and talent management strategies .
+aon 2019s total revenue is as follows ( in millions ) : .
+
+Financial table:
+| Years ended December 31 | 2011 | 2010 | 2009 |
+| --- | --- | --- | --- |
+| Risk Solutions | $6,817 | $6,423 | $6,305 |
+| HR Solutions | 4,501 | 2,111 | 1,267 |
+| Intersegment elimination | (31) | (22) | (26) |
+| Total operating segments | 11,287 | 8,512 | 7,546 |
+| Unallocated | — | — | 49 |
+| Total revenue | $11,287 | $8,512 | $7,595 |
+
+Context after table:
+No relevant following text.

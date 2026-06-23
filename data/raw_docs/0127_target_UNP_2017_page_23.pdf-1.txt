@@ -1,0 +1,24 @@
+Source: UNP/2017/page_23.pdf
+FinQA ID: UNP/2017/page_23.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+free cash flow is not considered a financial measure under gaap by sec regulation g and item 10 of sec regulation s-k and may not be defined and calculated by other companies in the same manner .
+we believe free cash flow is important to management and investors in evaluating our financial performance and measures our ability to generate cash without additional external financings .
+free cash flow should be considered in addition to , rather than as a substitute for , cash provided by operating activities .
+the following table reconciles cash provided by operating activities ( gaap measure ) to free cash flow ( non-gaap measure ) : .
+
+Financial table:
+| Millions | 2017 | 2016 | 2015 |
+| --- | --- | --- | --- |
+| Cash provided by operating activities | $7,230 | $7,525 | $7,344 |
+| Cash used in investing activities | (3,086) | (3,393) | (4,476) |
+| Dividends paid | (1,982) | (1,879) | (2,344) |
+| Free cash flow | $2,162 | $2,253 | $524 |
+
+Context after table:
+2018 outlook f0b7 safety 2013 operating a safe railroad benefits all our constituents : our employees , customers , shareholders and the communities we serve .
+we will continue using a multi-faceted approach to safety , utilizing technology , risk assessment , training and employee engagement , quality control , and targeted capital investments .
+we will continue using and expanding the deployment of total safety culture and courage to care throughout our operations , which allows us to identify and implement best practices for employee and operational safety .
+we will continue our efforts to increase detection of rail defects ; improve or close crossings ; and educate the public and law enforcement agencies about crossing safety through a combination of our own programs ( including risk assessment strategies ) , industry programs and local community activities across our network .

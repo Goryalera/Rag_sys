@@ -1,0 +1,22 @@
+Source: IP/2007/page_34.pdf
+FinQA ID: IP/2007/page_34.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+specialty businesses and other the specialty businesses and other segment princi- pally includes the operating results of the arizona chemical business as well as certain smaller busi- nesses .
+the arizona chemical business was sold in february 2007 .
+thus , operating results in 2007 reflect only two months of activity .
+specialty businesses and other in millions 2007 2006 2005 .
+
+Financial table:
+| <i>In millions</i> | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| Sales | $135 | $935 | $915 |
+| Operating Profit | $6 | $61 | $4 |
+
+Context after table:
+liquidity and capital resources overview a major factor in international paper 2019s liquidity and capital resource planning is its generation of operat- ing cash flow , which is highly sensitive to changes in the pricing and demand for our major products .
+while changes in key cash operating costs , such as energy , raw material and transportation costs , do have an effect on operating cash generation , we believe that our strong focus on cost controls has improved our cash flow generation over an operat- ing cycle .
+as part of our continuing focus on improving our return on investment , we have focused our capital spending on improving our key paper and packaging businesses both globally and in north america .
+financing activities in 2007 continued the focus on the transformation plan objectives of returning value to shareholders through additional repurchases of common stock and strengthening the balance sheet through further reductions of management believes it is important for interna- tional paper to maintain an investment-grade credit rating to facilitate access to capital markets on favorable terms .

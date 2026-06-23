@@ -1,0 +1,21 @@
+Source: AES/2017/page_175.pdf
+FinQA ID: AES/2017/page_175.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+these offtakers are also required to hold a nominal ownership interest in such businesses .
+in chile , we provide capacity and energy under contractual arrangements to our investment which is accounted for under the equity method of accounting .
+additionally , the company provides certain support and management services to several of its affiliates under various agreements .
+the company's consolidated statements of operations included the following transactions with related parties for the periods indicated ( in millions ) : .
+
+Financial table:
+| Years Ended December 31, | 2017 | 2016 | 2015 |
+| --- | --- | --- | --- |
+| Revenue—Non-Regulated | $1,297 | $1,100 | $1,099 |
+| Cost of Sales—Non-Regulated | 220 | 210 | 330 |
+| Interest income | 8 | 4 | 25 |
+| Interest expense | 36 | 39 | 33 |
+
+Context after table:
+No relevant following text.

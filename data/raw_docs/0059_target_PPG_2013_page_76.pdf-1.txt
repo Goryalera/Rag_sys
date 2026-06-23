@@ -1,0 +1,25 @@
+Source: PPG/2013/page_76.pdf
+FinQA ID: PPG/2013/page_76.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+in prior periods presented , the results of operations and cash flows of ppg's former commodity chemicals business have been reclassified from continuing operations and presented as results from discontinued operations .
+ppg will provide axiall with certain transition services for up to 24 months following the closing date of the transaction .
+these services include logistics , purchasing , finance , information technology , human resources , tax and payroll processing .
+the net sales and income before income taxes of the commodity chemicals business that have been reclassified and reported as discontinued operations are presented in the table below: .
+
+Financial table:
+|  | Year-ended |  |  |
+| --- | --- | --- | --- |
+| Millions | 2013 | 2012 | 2011 |
+| Net sales | $108 | $1,688 | $1,732 |
+| Income from operations, before income tax | $— | $345 | $376 |
+| Net gain from separation and merger of commodity chemicals business | 2,192 | — | — |
+| Income tax expense | (5) | 117 | 126 |
+| Income from discontinued operations, net of tax | $2,197 | $228 | $250 |
+| Less: Net income attributable to non-controlling interests, discontinued operations | $— | $(13) | $(13) |
+| Net income from discontinued operations (attributable to PPG) | $2,197 | $215 | $237 |
+
+Context after table:
+income from discontinued operations , net of tax $ 2197 $ 228 $ 250 less : net income attributable to non- controlling interests , discontinued operations $ 2014 $ ( 13 ) $ ( 13 ) net income from discontinued operations ( attributable to ppg ) $ 2197 $ 215 $ 237 during 2012 , $ 21 million of business separation costs are included within "income from discontinued operations , net." notes to the consolidated financial statements .

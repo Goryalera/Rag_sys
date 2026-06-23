@@ -1,0 +1,26 @@
+Source: GS/2017/page_74.pdf
+FinQA ID: GS/2017/page_74.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we make investments , some of which are consolidated , including through our merchant banking business and our special situations group , in debt securities and loans , public and private equity securities , infrastructure and real estate entities .
+some of these investments are made indirectly through funds that we manage .
+we also make unsecured and secured loans to retail clients through our digital platforms , marcus and goldman sachs private bank select ( gs select ) , respectively .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2017 | 2016 | 2015 |
+| Equity securities | $4,578 | $2,573 | $3,781 |
+| Debt securities and loans | 2,003 | 1,507 | 1,655 |
+| Total net revenues | 6,581 | 4,080 | 5,436 |
+| Operating expenses | 2,796 | 2,386 | 2,402 |
+| Pre-taxearnings | $3,785 | $1,694 | $3,034 |
+
+Context after table:
+during 2017 , generally higher global equity prices and tighter credit spreads contributed to a favorable environment for our equity and debt investments .
+results also reflected net gains from company- specific events , including sales , and corporate performance .
+this environment contrasts with 2016 , where , in the first quarter of 2016 , market conditions were difficult and corporate performance , particularly in the energy sector , was impacted by a challenging macroeconomic environment .
+however , market conditions improved during the rest of 2016 as macroeconomic concerns moderated .

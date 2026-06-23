@@ -1,0 +1,27 @@
+Source: JKHY/2009/page_28.pdf
+FinQA ID: JKHY/2009/page_28.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+liquidity and capital resources we have historically generated positive cash flow from operations and have generally used funds generated from operations and short-term borrowings on our revolving credit facility to meet capital requirements .
+we expect this trend to continue in the future .
+the company 2019s cash and cash equivalents increased to $ 118251 at june 30 , 2009 from $ 65565 at june 30 , 2008 .
+the following table summarizes net cash from operating activities in the statement of cash flows : 2009 2008 2007 .
+
+Financial table:
+|  | Year ended June 30, 2009 |  |  |
+| --- | --- | --- | --- |
+| 2008 | 2007 |  |  |
+| Net income | $103,102 | $104,222 | $104,681 |
+| Non-cash expenses | 74,397 | 70,420 | 56,348 |
+| Change in receivables | 21,214 | (2,913) | (28,853) |
+| Change in deferred revenue | 21,943 | 5,100 | 24,576 |
+| Change in other assets and liabilities | (14,068) | 4,172 | 17,495 |
+| Net cash from operating activities | $206,588 | $181,001 | $174,247 |
+
+Context after table:
+year ended june 30 , cash provided by operations increased $ 25587 to $ 206588 for the fiscal year ended june 30 , 2009 as compared to $ 181001 for the fiscal year ended june 30 , 2008 .
+this increase is primarily attributable to a decrease in receivables compared to the same period a year ago of $ 21214 .
+this decrease is largely the result of fiscal 2010 annual software maintenance billings being provided to customers earlier than in the prior year , which allowed more cash to be collected before the end of the fiscal year than in previous years .
+further , we collected more cash overall related to revenues that will be recognized in subsequent periods in the current year than in fiscal 2008 .

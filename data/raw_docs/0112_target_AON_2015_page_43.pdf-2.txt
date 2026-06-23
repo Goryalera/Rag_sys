@@ -1,0 +1,28 @@
+Source: AON/2015/page_43.pdf
+FinQA ID: AON/2015/page_43.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+each of these facilities is intended to support our commercial paper obligations and our general working capital needs .
+in addition , each of these facilities includes customary representations , warranties and covenants , including financial covenants that require us to maintain specified ratios of adjusted consolidated ebitda to consolidated interest expense and consolidated debt to adjusted consolidated ebitda , tested quarterly .
+at december 31 , 2015 , we did not have borrowings under either the 2017 facility or the 2020 facility , and we were in compliance with the financial covenants and all other covenants contained therein during the twelve months ended december 31 , 2015 .
+effective february 2 , 2016 , the 2020 facility terms were extended for 1 year and will expire in february 2021 our total debt-to-ebitda ratio at december 31 , 2015 and 2014 , is calculated as follows: .
+
+Financial table:
+| Years Ended December 31, | 2015 | 2014 |
+| --- | --- | --- |
+| Net income | 1,422 | 1,431 |
+| Interest expense | 273 | 255 |
+| Income taxes | 267 | 334 |
+| Depreciation of fixed assets | 229 | 242 |
+| Amortization of intangible assets | 314 | 352 |
+| Total EBITDA | 2,505 | 2,614 |
+| Total Debt | 5,737 | 5,582 |
+| Total debt-to-EBITDA ratio | 2.3 | 2.1 |
+
+Context after table:
+we use ebitda , as defined by our financial covenants , as a non-gaap measure .
+this supplemental information related to ebitda represents a measure not in accordance with u.s .
+gaap and should be viewed in addition to , not instead of , our consolidated financial statements and notes thereto .
+shelf registration statement on september 3 , 2015 , we filed a shelf registration statement with the sec , registering the offer and sale from time to time of an indeterminate amount of , among other securities , debt securities , preference shares , class a ordinary shares and convertible securities .

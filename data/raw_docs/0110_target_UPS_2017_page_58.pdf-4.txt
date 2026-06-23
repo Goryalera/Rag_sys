@@ -1,0 +1,28 @@
+Source: UPS/2017/page_58.pdf
+FinQA ID: UPS/2017/page_58.pdf-4
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we believe that our current cash position , access to the long-term debt capital markets and cash flow generated from operations should be adequate not only for operating requirements but also to enable us to complete our capital expenditure programs and to fund dividend payments , share repurchases and long-term debt payments through the next several years .
+in addition , we have funds available from our commercial paper program and the ability to obtain alternative sources of financing .
+we regularly evaluate opportunities to optimize our capital structure , including through issuances of debt to refinance existing debt and to fund ongoing cash needs .
+cash flows from operating activities the following is a summary of the significant sources ( uses ) of cash from operating activities ( amounts in millions ) : .
+
+Financial table:
+|  | 2017 | 2016 | 2015 |
+| --- | --- | --- | --- |
+| Net Income | $4,910 | $3,431 | $4,844 |
+| Non-cash operating activities<sup>(1)</sup> | 5,776 | 6,444 | 4,122 |
+| Pension and postretirement plan contributions (UPS-sponsored plans) | (7,794) | (2,668) | (1,229) |
+| Hedge margin receivables and payables | (732) | (142) | 170 |
+| Income tax receivables and payables | (550) | (505) | (6) |
+| Changes in working capital and other non-current assets and liabilities | (178) | (62) | (418) |
+| Other operating activities | 47 | (25) | (53) |
+| Net cash from operating activities | $1,479 | $6,473 | $7,430 |
+
+Context after table:
+( 1 ) represents depreciation and amortization , gains and losses on derivative transactions and foreign exchange , deferred income taxes , provisions for uncollectible accounts , pension and postretirement benefit expense , stock compensation expense and other non-cash items .
+cash from operating activities remained strong throughout 2015 to 2017 .
+most of the variability in operating cash flows during the 2015 to 2017 time period relates to the funding of our company-sponsored pension and postretirement benefit plans ( and related cash tax deductions ) .
+except for discretionary or accelerated fundings of our plans , contributions to our company- sponsored pension plans have largely varied based on whether any minimum funding requirements are present for individual pension plans .

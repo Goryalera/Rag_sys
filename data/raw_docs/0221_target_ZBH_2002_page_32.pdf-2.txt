@@ -1,0 +1,23 @@
+Source: ZBH/2002/page_32.pdf
+FinQA ID: ZBH/2002/page_32.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+z i m m e r h o l d i n g s , i n c .
+a n d s u b s i d i a r i e s 2 0 0 2 f o r m 1 0 - k contractual obligations the company has entered into contracts with various third parties in the normal course of business which will require future payments .
+the following table illustrates the company 2019s contractual obligations : than 1 1 - 3 4 - 5 after 5 contractual obligations total year years years years .
+
+Financial table:
+| Contractual Obligations | Total | Less Than 1 Year | 1 - 3 Years | 4 - 5 Years | After 5 Years |
+| --- | --- | --- | --- | --- | --- |
+| Short-term debt | $156.7 | $156.7 | $– | $– | $– |
+| Operating leases | 36.9 | 8.3 | 12.7 | 7.3 | 8.6 |
+| Minimum purchase commitments | 25.0 | 25.0 | – | – | – |
+| Total contractual obligations | $218.6 | $190.0 | $12.7 | $7.3 | $8.6 |
+
+Context after table:
+critical accounting policies equipment based on historical patterns of use and physical and technological characteristics of assets , as the financial results of the company are affected by the appropriate .
+in accordance with statement of financial selection and application of accounting policies and methods .
+accounting standards ( 2018 2018sfas 2019 2019 ) no .
+144 , 2018 2018accounting for significant accounting policies which , in some cases , require the impairment or disposal of long-lived assets , 2019 2019 the management 2019s judgment are discussed below .

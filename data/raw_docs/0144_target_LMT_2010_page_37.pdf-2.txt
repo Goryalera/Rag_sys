@@ -1,0 +1,24 @@
+Source: LMT/2010/page_37.pdf
+FinQA ID: LMT/2010/page_37.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the segment 2019s three lines of business are mission systems & sensors ( ms2 ) , missiles & fire control ( m&fc ) , and global training & logistics ( gt&l ) .
+with such a broad portfolio of programs to provide products and services , many of its activities involve a combination of both development and production contracts with varying delivery schedules .
+some of its more significant programs , including the thaad system , the aegis weapon system , and the littoral combat ship program , demonstrate the diverse products and services electronic systems provides .
+electronic systems 2019 operating results included the following : ( in millions ) 2010 2009 2008 .
+
+Financial table:
+| <i>(In millions)</i> | 2010 | 2009 | <i>2008</i> |
+| --- | --- | --- | --- |
+| Net sales | $14,363 | $13,532 | $12,803 |
+| Operating profit | 1,712 | 1,660 | 1,583 |
+| Operating margin | 11.9% | 12.3% | 12.4% |
+| Backlog at year-end | 23,200 | 23,100 | 23,500 |
+
+Context after table:
+net sales for electronic systems increased by 6% ( 6 % ) in 2010 compared to 2009 .
+sales increased in all three lines of business during the year .
+the $ 421 million increase at gt&l primarily was due to growth on readiness and stability operations , which partially was offset by lower volume on simulation & training programs .
+the $ 316 million increase at m&fc primarily was due to higher volume on tactical missile and air defense programs , which partially was offset by a decline in volume on fire control systems .

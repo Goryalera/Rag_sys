@@ -1,0 +1,24 @@
+Source: LMT/2012/page_46.pdf
+FinQA ID: LMT/2012/page_46.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+operating profit and margin are expected to be comparable with 2012 results .
+mission systems and training our mst business segment provides surface ship and submarine combat systems ; sea and land-based missile defense systems ; radar systems ; mission systems and sensors for rotary and fixed-wing aircraft ; littoral combat ships ; simulation and training services ; unmanned technologies and platforms ; ship systems integration ; and military and commercial training systems .
+mst 2019s major programs include aegis , mk-41 vertical launching system ( vls ) , tpq-53 radar system , mh-60 , lcs , and ptds .
+mst 2019s operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2012 | 2011 | 2010 |
+| --- | --- | --- | --- |
+| Net sales | $7,579 | $7,132 | $7,443 |
+| Operating profit | 737 | 645 | 713 |
+| Operating margins | 9.7% | 9.0% | 9.6% |
+| Backlog at year-end | 10,700 | 10,500 | 10,600 |
+
+Context after table:
+2012 compared to 2011 mst 2019s net sales for 2012 increased $ 447 million , or 6% ( 6 % ) , compared to 2011 .
+the increase in net sales for 2012 was attributable to higher volume and risk retirements of approximately $ 395 million from ship and aviation system programs ( primarily ptds ; lcs ; vls ; and mh-60 ) ; about $ 115 million for training and logistics solutions programs primarily due to net sales from sim industries , which was acquired in the fourth quarter of 2011 ; and approximately $ 30 million as a result of increased volume on integrated warfare systems and sensors programs ( primarily aegis ) .
+partially offsetting the increases were lower net sales of approximately $ 70 million from undersea systems programs due to lower volume on an international combat system program and towed array systems ; and about $ 25 million due to lower volume on various other programs .
+mst 2019s operating profit for 2012 increased $ 92 million , or 14% ( 14 % ) , compared to 2011 .

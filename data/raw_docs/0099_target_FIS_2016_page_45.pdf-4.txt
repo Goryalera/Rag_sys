@@ -1,0 +1,24 @@
+Source: FIS/2016/page_45.pdf
+FinQA ID: FIS/2016/page_45.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+financing for information regarding the company's long-term debt and financing activity , see note 10 of the notes to consolidated financial statements .
+contractual obligations fis 2019 long-term contractual obligations generally include its long-term debt , interest on long-term debt , lease payments on certain of its property and equipment and payments for data processing and maintenance .
+for information regarding the company's long-term aa debt , see note 10 of the notes to consolidated financial statements .
+the following table summarizes fis 2019 significant contractual obligations and commitments as of december 31 , 2016 ( in millions ) : .
+
+Financial table:
+|  |  | Payments Due in |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Type of Obligations | Total | Less than 1 Year | 1-3 Years | 3-5 Years | More than 5 Years |
+| Long-term debt (1) | $10,591 | $332 | $1,573 | $2,536 | $6,150 |
+| Interest (2) | 2,829 | 381 | 706 | 595 | 1,147 |
+| Operating leases | 401 | 96 | 158 | 82 | 65 |
+| Data processing and maintenance | 557 | 242 | 258 | 35 | 22 |
+| Other contractual obligations (3) | 51 | 17 | 17 | 16 | 1 |
+| Total | $14,429 | $1,068 | $2,712 | $3,264 | $7,385 |
+
+Context after table:
+No relevant following text.

@@ -1,0 +1,25 @@
+Source: IP/2013/page_70.pdf
+FinQA ID: IP/2013/page_70.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the majority of international paper 2019s debt is accessed through global public capital markets where we have a wide base of investors .
+maintaining an investment grade credit rating is an important element of international paper 2019s financing strategy .
+at december 31 , 2013 , the company held long-term credit ratings of bbb ( stable outlook ) and baa3 ( stable outlook ) by s&p and moody 2019s , respectively .
+contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2013 , were as follows: .
+
+Financial table:
+| In millions | 2014 | 2015 | 2016 | 2017 | 2018 | Thereafter |
+| --- | --- | --- | --- | --- | --- | --- |
+| Maturities of long-term debt (a) | $661 | $498 | $571 | $285 | $1,837 | $5,636 |
+| Debt obligations with right of offset (b) | — | — | 5,185 | — | — | — |
+| Lease obligations | 171 | 133 | 97 | 74 | 59 | 162 |
+| Purchase obligations (c) | 3,170 | 770 | 642 | 529 | 453 | 2,404 |
+| Total (d) | $4,002 | $1,401 | $6,495 | $888 | $2,349 | $8,202 |
+
+Context after table:
+( a ) total debt includes scheduled principal payments only .
+( b ) represents debt obligations borrowed from non-consolidated variable interest entities for which international paper has , and intends to effect , a legal right to offset these obligations with investments held in the entities .
+accordingly , in its consolidated balance sheet at december 31 , 2013 , international paper has offset approximately $ 5.2 billion of interests in the entities against this $ 5.2 billion of debt obligations held by the entities ( see note 12 variable interest entities and preferred securities of subsidiaries on pages 72 through 75 in item 8 .
+financial statements and supplementary data ) .

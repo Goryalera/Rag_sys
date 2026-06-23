@@ -1,0 +1,27 @@
+Source: EOG/2018/page_89.pdf
+FinQA ID: EOG/2018/page_89.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+during 2017 , proved oil and gas properties with a carrying amount of $ 370 million were written down to their fair value of $ 146 million , resulting in pretax impairment charges of $ 224 million .
+impairments in 2018 , 2017 and 2016 included domestic legacy natural gas assets .
+amortization and impairments of unproved oil and gas property costs , including amortization of capitalized interest , were $ 173 million , $ 211 million and $ 291 million during 2018 , 2017 and 2016 , respectively .
+asset retirement obligations the following table presents the reconciliation of the beginning and ending aggregate carrying amounts of short-term and long-term legal obligations associated with the retirement of property , plant and equipment for the years ended december 31 , 2018 and 2017 ( in thousands ) : .
+
+Financial table:
+|  | 2018 | 2017 |
+| --- | --- | --- |
+| Carrying Amount at Beginning of Period | $946,848 | $912,926 |
+| Liabilities Incurred | 79,057 | 54,764 |
+| Liabilities Settled<sup>(1)</sup> | (70,829) | (61,871) |
+| Accretion | 36,622 | 34,708 |
+| Revisions | (38,932) | (9,818) |
+| Foreign Currency Translations | 1,611 | 16,139 |
+| Carrying Amount at End of Period | $954,377 | $946,848 |
+| Current Portion | $26,214 | $19,259 |
+| Noncurrent Portion | $928,163 | $927,589 |
+
+Context after table:
+( 1 ) includes settlements related to asset sales .
+the current and noncurrent portions of eog's asset retirement obligations are included in current liabilities - other and other liabilities , respectively , on the consolidated balance sheets. .

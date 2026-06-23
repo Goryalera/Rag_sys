@@ -1,0 +1,28 @@
+Source: FIS/2007/page_33.pdf
+FinQA ID: FIS/2007/page_33.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+you should carefully consider the possibility that actual results may differ materially from our forward-looking statements .
+our corporate headquarters are located in jacksonville , florida , in an owned facility .
+fnf occupies and pays us rent for approximately 86000 square feet in this facility .
+we lease office space as follows : number of locations ( 1 ) .
+
+Financial table:
+| State | Number of   Locations(1) |
+| --- | --- |
+| California | 44 |
+| Texas | 21 |
+| Florida | 18 |
+| Georgia, New York | 10 |
+| New Jersey | 8 |
+| Illinois, Massachusetts | 7 |
+| Alabama, Arizona, Minnesota, North Carolina | 6 |
+| Other | 64 |
+
+Context after table:
+( 1 ) represents the number of locations in each state listed .
+we also lease approximately 72 locations outside the united states .
+we believe our properties are adequate for our business as presently conducted .
+in the ordinary course of business , the company is involved in various pending and threatened litigation matters related to operations , some of which include claims for punitive or exemplary damages .

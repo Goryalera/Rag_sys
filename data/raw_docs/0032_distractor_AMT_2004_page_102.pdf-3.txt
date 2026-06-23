@@ -1,0 +1,25 @@
+Source: AMT/2004/page_102.pdf
+FinQA ID: AMT/2004/page_102.pdf-3
+Document role: distractor
+Topics: distractor
+
+Context before table:
+148 , and has presented such disclosure in note 1 .
+the 201cfair value 201d of each option grant is estimated on the date of grant using the black-scholes option pricing model .
+the weighted average fair values of the company 2019s options granted during 2004 , 2003 and 2002 were $ 7.05 , $ 6.32 , and $ 2.23 per share , respectively .
+key assumptions used to apply this pricing model are as follows: .
+
+Financial table:
+|  | 2004 | 2003 | 2002 |
+| --- | --- | --- | --- |
+| Approximate risk-free interest rate | 4.23% | 4.00% | 4.53% |
+| Expected life of option grants | 4 years | 4 years | 5 years |
+| Expected volatility of underlying stock (the Company Plan) | 80.6% | 86.6% | 92.3% |
+| Expected volatility of underlying stock (ATC Mexico and ATC South America Plans) | N/A | N/A | N/A |
+| Expected dividends | N/A | N/A | N/A |
+
+Context after table:
+voluntary option exchanges 2014in february 2004 , the company issued to eligible employees 1032717 options with an exercise price of $ 11.19 per share , the fair market value of the class a common stock on the date of grant .
+these options were issued in connection with a voluntary option exchange program entered into by the company in august 2003 , where the company accepted for surrender and cancelled options ( having an exercise price of $ 10.25 or greater ) to purchase 1831981 shares of its class a common stock .
+the program , which was offered to both full and part-time employees , excluding the company 2019s executive officers and its directors , called for the grant ( at least six months and one day from the surrender date to employees still employed on that date ) of new options exercisable for two shares of class a common stock for every three shares of class a common stock issuable upon exercise of a surrendered option .
+no options were granted to any employees who participated in the exchange offer between the cancellation date and the new grant date .

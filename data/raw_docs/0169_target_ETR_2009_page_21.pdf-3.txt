@@ -1,0 +1,25 @@
+Source: ETR/2009/page_21.pdf
+FinQA ID: ETR/2009/page_21.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+the establishment of the storm damage rider and the energy efficiency rider results in an increase in rider revenue and a corresponding increase in other operation and maintenance expense with no impact on net income .
+the retail electric price variance was partially offset by : the absence of interim storm recoveries through the formula rate plans at entergy louisiana and entergy gulf states louisiana which ceased upon the act 55 financing of storm costs in the third quarter 2008 ; and a credit passed on to customers as a result of the act 55 storm cost financings .
+refer to "liquidity and capital resources - hurricane katrina and hurricane rita" below and note 2 to the financial statements for a discussion of the interim recovery of storm costs and the act 55 storm cost financings .
+non-utility nuclear following is an analysis of the change in net revenue comparing 2008 to 2007 .
+
+Financial table:
+|  | Amount (In Millions) |
+| --- | --- |
+| 2007 net revenue | $1,839 |
+| Realized price changes | 309 |
+| Palisades acquisition | 98 |
+| Volume variance (other than Palisades) | 73 |
+| Fuel expenses (other than Palisades) | (19) |
+| Other | 34 |
+| 2008 net revenue | $2,334 |
+
+Context after table:
+as shown in the table above , net revenue for non-utility nuclear increased by $ 495 million , or 27% ( 27 % ) , in 2008 compared to 2007 primarily due to higher pricing in its contracts to sell power , additional production available from the acquisition of palisades in april 2007 , and fewer outage days .
+in addition to the refueling outages shown in the .

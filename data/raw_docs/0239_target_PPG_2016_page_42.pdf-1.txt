@@ -1,0 +1,23 @@
+Source: PPG/2016/page_42.pdf
+FinQA ID: PPG/2016/page_42.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+selling , general and administrative costs amounts presented as 201cselling , general and administrative 201d in the accompanying consolidated statement of income are comprised of selling , customer service , distribution and advertising costs , as well as the costs of providing corporate- wide functional support in such areas as finance , law , human resources and planning .
+distribution costs pertain to the movement and storage of finished goods inventory at company- owned and leased warehouses and other distribution facilities .
+advertising costs advertising costs are expensed as incurred and totaled $ 322 million , $ 324 million and $ 297 million in 2016 , 2015 and 2014 , respectively .
+research and development research and development costs , which consist primarily of employee related costs , are charged to expense as incurred. .
+
+Financial table:
+| ($ in millions) | 2016 | 2015 | 2014 |
+| --- | --- | --- | --- |
+| Research and development – total | $487 | $494 | $499 |
+| Less depreciation on research facilities | 21 | 18 | 16 |
+| Research and development, net | $466 | $476 | $483 |
+
+Context after table:
+legal costs legal costs , primarily include costs associated with acquisition and divestiture transactions , general litigation , environmental regulation compliance , patent and trademark protection and other general corporate purposes , are charged to expense as incurred .
+foreign currency translation the functional currency of most significant non-u.s .
+operations is their local currency .
+assets and liabilities of those operations are translated into u.s .

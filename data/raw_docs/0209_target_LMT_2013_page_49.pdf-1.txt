@@ -1,0 +1,23 @@
+Source: LMT/2013/page_49.pdf
+FinQA ID: LMT/2013/page_49.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+frequency ( aehf ) system , orion , global positioning satellite ( gps ) iii system , geostationary operational environmental satellite r-series ( goes-r ) , and mobile user objective system ( muos ) .
+operating profit for our space systems business segment includes our share of earnings for our investment in united launch alliance ( ula ) , which provides expendable launch services to the u.s .
+space systems 2019 operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2013 | 2012 | 2011 |
+| --- | --- | --- | --- |
+| Net sales | $7,958 | $8,347 | $8,161 |
+| Operating profit | 1,045 | 1,083 | 1,063 |
+| Operating margins | 13.1% | 13.0% | 13.0% |
+| Backlog at year-end | 20,500 | 18,100 | 16,000 |
+
+Context after table:
+2013 compared to 2012 space systems 2019 net sales for 2013 decreased $ 389 million , or 5% ( 5 % ) , compared to 2012 .
+the decrease was primarily attributable to lower net sales of approximately $ 305 million for commercial satellite programs due to fewer deliveries ( zero delivered during 2013 compared to two for 2012 ) ; and about $ 290 million for the orion program due to lower volume .
+the decreases were partially offset by higher net sales of approximately $ 130 million for government satellite programs due to net increased volume ; and about $ 65 million for strategic and defensive missile programs ( primarily fbm ) due to increased volume and risk retirements .
+the increase for government satellite programs was primarily attributable to higher volume on aehf and other programs , partially offset by lower volume on goes-r , muos , and sbirs programs .

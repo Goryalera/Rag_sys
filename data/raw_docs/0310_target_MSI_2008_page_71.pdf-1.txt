@@ -1,0 +1,23 @@
+Source: MSI/2008/page_71.pdf
+FinQA ID: MSI/2008/page_71.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the largest of these international markets were brazil , china and mexico .
+home and networks mobility segment the home and networks mobility segment designs , manufactures , sells , installs and services : ( i ) digital video , internet protocol video and broadcast network interactive set-tops , end-to-end video delivery systems , broadband access infrastructure platforms , and associated data and voice customer premise equipment to cable television and telecom service providers ( collectively , referred to as the 201chome business 201d ) , and ( ii ) wireless access systems , including cellular infrastructure systems and wireless broadband systems , to wireless service providers ( collectively , referred to as the 201cnetwork business 201d ) .
+in 2008 , the segment 2019s net sales represented 33% ( 33 % ) of the company 2019s consolidated net sales , compared to 27% ( 27 % ) in 2007 and 21% ( 21 % ) in 2006 .
+( dollars in millions ) 2008 2007 2006 2008 20142007 2007 20142006 years ended december 31 percent change .
+
+Financial table:
+|  | <i>Years Ended December 31</i> | <i>Percent Change</i> |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| <i>(Dollars in millions)</i> | <i>2008</i> | <i>2007</i> | <i>2006</i> | <i>2008—2007</i> | <i>2007—2006</i> |
+| Segment net sales | $10,086 | $10,014 | $9,164 | 1% | 9% |
+| Operating earnings | 918 | 709 | 787 | 29% | (10)% |
+
+Context after table:
+segment results 20142008 compared to 2007 in 2008 , the segment 2019s net sales increased 1% ( 1 % ) to $ 10.1 billion , compared to $ 10.0 billion in 2007 .
+the 1% ( 1 % ) increase in net sales primarily reflects a 16% ( 16 % ) increase in net sales in the home business , partially offset by an 11% ( 11 % ) decrease in net sales in the networks business .
+the 16% ( 16 % ) increase in net sales in the home business is primarily driven by a 17% ( 17 % ) increase in net sales of digital entertainment devices , reflecting a 19% ( 19 % ) increase in unit shipments to 18.0 million units , partially offset by lower asp due to product mix shift and pricing pressure .
+the 11% ( 11 % ) decrease in net sales in the networks business was primarily driven by : ( i ) the absence of net sales by the embedded communication computing group ( 201cecc 201d ) that was divested at the end of 2007 , and ( ii ) lower net sales of iden , gsm and cdma infrastructure equipment , partially offset by higher net sales of umts infrastructure equipment .

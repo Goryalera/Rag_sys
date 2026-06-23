@@ -1,0 +1,26 @@
+Source: MRO/2014/page_55.pdf
+FinQA ID: MRO/2014/page_55.pdf-3
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+additions to property , plant and equipment are our most significant use of cash and cash equivalents .
+the following table shows capital expenditures related to continuing operations by segment and reconciles to additions to property , plant and equipment as presented in the consolidated statements of cash flows for 2014 , 2013 and 2012: .
+
+Financial table:
+|  | Year Ended December 31, |  |  |
+| --- | --- | --- | --- |
+| (In millions) | 2014 | 2013 | 2012 |
+| North America E&P | $4,698 | $3,649 | $3,988 |
+| International E&P | 534 | 456 | 235 |
+| Oil Sands Mining | 212 | 286 | 188 |
+| Corporate | 51 | 58 | 115 |
+| Total capital expenditures | 5,495 | 4,449 | 4,526 |
+| Change in capital expenditure accrual | (335) | (6) | (165) |
+| Additions to property, plant and equipment | $5,160 | $4,443 | $4,361 |
+
+Context after table:
+as of december 31 , 2014 , we had repurchased a total of 121 million common shares at a cost of $ 4.7 billion , including 29 million shares at a cost of $ 1 billion in the first six months of 2014 and 14 million shares at a cost of $ 500 million in the third quarter of 2013 .
+financial statements and supplementary data 2013 note 22 to the consolidated financial statements for discussion of purchases of common stock .
+liquidity and capital resources our main sources of liquidity are cash and cash equivalents , internally generated cash flow from operations , continued access to capital markets , our committed revolving credit facility and sales of non-strategic assets .
+our working capital requirements are supported by these sources and we may issue commercial paper backed by our $ 2.5 billion revolving credit facility to meet short-term cash requirements .

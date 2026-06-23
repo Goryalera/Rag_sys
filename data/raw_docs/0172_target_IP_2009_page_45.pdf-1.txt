@@ -1,0 +1,25 @@
+Source: IP/2009/page_45.pdf
+FinQA ID: IP/2009/page_45.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+following this sale , the installment notes were contributed to third-party entities that used them as collateral for borrowings from a third-party lender .
+the related loan agree- ments require that if the credit rating of any bank issuing letters of credit is downgraded below a specified level , these letters of credit must be replaced within 60 days by letters of credit from another qualifying institution .
+the company expects that the issuer of installment notes will complete this replacement within the required 60-day period .
+contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2009 , were as follows : in millions 2010 2011 2012 2013 2014 thereafter maturities of long-term debt ( a ) $ 304 $ 574 $ 199 $ 131 $ 562 $ 7263 debt obligations with right of offset ( b ) 519 28 2013 2013 2013 5108 .
+
+Financial table:
+| <i>In millions</i> | 2010 | 2011 | 2012 | 2013 | 2014 | Thereafter |
+| --- | --- | --- | --- | --- | --- | --- |
+| Maturities of long-term debt (a) | $304 | $574 | $199 | $131 | $562 | $7,263 |
+| Debt obligations with right of offset (b) | 519 | 28 | – | – | – | 5,108 |
+| Lease obligations | 177 | 148 | 124 | 96 | 79 | 184 |
+| Purchase obligations (c) | 2,262 | 657 | 623 | 556 | 532 | 3,729 |
+| Total (d) | $3,262 | $1,407 | $946 | $783 | $1,173 | $16,284 |
+
+Context after table:
+( a ) total debt includes scheduled principal payments only .
+the 2010 debt maturities reflect the reclassification of $ 450 million of notes payable and current maturities of long-term debt to long-term debt based on international paper 2019s intent and abil- ity to renew or convert these obligations , as evidenced by the company 2019s available bank credit agreements .
+( b ) represents debt obligations borrowed from non-consolidated variable interest entities for which international paper has , and intends to affect , a legal right to offset these obligations with investments held in the entities .
+accordingly , in its con- solidated balance sheet at december 31 , 2009 , international paper has offset approximately $ 5.7 billion of interests in the entities against this $ 5.7 billion of debt obligations held by the entities ( see note 12 of the notes to consolidated financial statements in item 8 .

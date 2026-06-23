@@ -1,0 +1,25 @@
+Source: FIS/2012/page_46.pdf
+FinQA ID: FIS/2012/page_46.pdf-3
+Document role: target
+Topics: profitability, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+contractual obligations fis 2019 long-term contractual obligations generally include its long-term debt , interest on long-term debt , lease payments on certain of its property and equipment and payments for data processing and maintenance .
+for more descriptive information regarding the company's long-term debt , see note 13 in the notes to consolidated financial statements .
+the following table summarizes fis 2019 significant contractual obligations and commitments as of december 31 , 2012 ( in millions ) : less than 1-3 3-5 more than total 1 year years years 5 years .
+
+Financial table:
+|  | Total | Less than 1 Year | 1-3 Years | 3-5 Years | More than 5 Years |
+| --- | --- | --- | --- | --- | --- |
+| Long-term debt | $4,385.5 | $153.9 | $757.1 | $2,274.5 | $1,200.0 |
+| Interest(1) | 1,137.6 | 200.4 | 372.9 | 288.8 | 275.5 |
+| Operating leases | 226.6 | 55.0 | 96.2 | 46.4 | 29.0 |
+| Data processing and maintenance | 246.7 | 131.7 | 78.9 | 28.4 | 7.7 |
+| Other contractual obligations (2) | 100.7 | 18.8 | 52.0 | 10.6 | 19.3 |
+| Total | $6,097.1 | $559.8 | $1,357.1 | $2,648.7 | $1,531.5 |
+
+Context after table:
+( 1 ) these calculations assume that : ( a ) applicable margins remain constant ; ( b ) all variable rate debt is priced at the one-month libor rate in effect as of december 31 , 2012 ; ( c ) no new hedging transactions are effected ; ( d ) only mandatory debt repayments are made ; and ( e ) no refinancing occurs at debt maturity .
+( 2 ) amount includes the payment for labor claims related to fis' former item processing and remittance operations in brazil ( see note 3 to the consolidated financial statements ) and amounts due to the brazilian venture partner .
+fis believes that its existing cash balances , cash flows from operations and borrowing programs will provide adequate sources of liquidity and capital resources to meet fis 2019 expected short-term liquidity needs and its long-term needs for the operations of its business , expected capital spending for the next 12 months and the foreseeable future and the satisfaction of these obligations and commitments .
+off-balance sheet arrangements fis does not have any off-balance sheet arrangements .

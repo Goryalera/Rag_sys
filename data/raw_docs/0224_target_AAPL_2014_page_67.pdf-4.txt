@@ -1,0 +1,25 @@
+Source: AAPL/2014/page_67.pdf
+FinQA ID: AAPL/2014/page_67.pdf-4
+Document role: target
+Topics: profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+a reconciliation of the provision for income taxes , with the amount computed by applying the statutory federal income tax rate ( 35% ( 35 % ) in 2014 , 2013 and 2012 ) to income before provision for income taxes for 2014 , 2013 and 2012 , is as follows ( dollars in millions ) : the company 2019s income taxes payable have been reduced by the tax benefits from employee stock plan awards .
+for stock options , the company receives an income tax benefit calculated as the tax effect of the difference between the fair market value of the stock issued at the time of the exercise and the exercise price .
+for rsus , the company receives an income tax benefit upon the award 2019s vesting equal to the tax effect of the underlying stock 2019s fair market value .
+the company had net excess tax benefits from equity awards of $ 706 million , $ 643 million and $ 1.4 billion in 2014 , 2013 and 2012 , respectively , which were reflected as increases to common stock .
+
+Financial table:
+|  | 2014 | 2013 | 2012 |
+| --- | --- | --- | --- |
+| Computed expected tax | $18,719 | $17,554 | $19,517 |
+| State taxes, net of federal effect | 469 | 508 | 677 |
+| Indefinitely invested earnings of foreign subsidiaries | (4,744) | (4,614) | (5,895) |
+| Research and development credit, net | (88) | (287) | (103) |
+| Domestic production activities deduction | (495) | (308) | (328) |
+| Other | 112 | 265 | 162 |
+| Provision for income taxes | $13,973 | $13,118 | $14,030 |
+| Effective tax rate | 26.1% | 26.2% | 25.2% |
+
+Context after table:
+No relevant following text.

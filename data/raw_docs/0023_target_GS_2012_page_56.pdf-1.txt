@@ -1,0 +1,26 @@
+Source: GS/2012/page_56.pdf
+FinQA ID: GS/2012/page_56.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+management 2019s discussion and analysis the table below presents the operating results of our institutional client services segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>in millions</i> | 2012 | 2011 | 2010 |
+| Fixed Income, Currency and Commodities Client Execution | $ 9,914 | $ 9,018 | $13,707 |
+| Equities client execution<sup>1</sup> | 3,171 | 3,031 | 3,231 |
+| Commissions and fees | 3,053 | 3,633 | 3,426 |
+| Securities services | 1,986 | 1,598 | 1,432 |
+| Total Equities | 8,210 | 8,262 | 8,089 |
+| Total net revenues | 18,124 | 17,280 | 21,796 |
+| Operating expenses | 12,480 | 12,837 | 14,994 |
+| Pre-tax earnings | $ 5,644 | $ 4,443 | $ 6,802 |
+
+Context after table:
+includes net revenues related to reinsurance of $ 1.08 billion , $ 880 million and $ 827 million for the years ended december 2012 , december 2011 and december 2010 , respectively .
+net revenues in institutional client services were $ 18.12 billion for 2012 , 5% ( 5 % ) higher than 2011 .
+net revenues in fixed income , currency and commodities client execution were $ 9.91 billion for 2012 , 10% ( 10 % ) higher than 2011 .
+these results reflected strong net revenues in mortgages , which were significantly higher compared with 2011 .

@@ -1,0 +1,25 @@
+Source: CAT/2017/page_69.pdf
+FinQA ID: CAT/2017/page_69.pdf-3
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+pension plans had an actual rate of return of 7.8 percent compared to an expected rate of return of 6.9 percent ) .
+2022 2015 net mark-to-market loss of $ 179 million - primarily due to the difference between the actual return on plan assets compared to the expected return on plan assets ( u.s .
+pension plans had an actual rate of return of ( 2.0 ) percent compared to an expected rate of return of 7.4 percent ) which was partially offset by higher discount rates at the end of 2015 compared to 2014 .
+the net mark-to-market losses were in the following results of operations line items: .
+
+Financial table:
+|  | Years ended December 31, |  |  |
+| --- | --- | --- | --- |
+| (Millions of dollars) | 2017 | 2016 | 2015 |
+| Cost of goods sold | $(29) | $476 | $122 |
+| Selling, general and administrative expenses | 244 | 382 | 18 |
+| Research and development expenses | 86 | 127 | 39 |
+| Total | $301 | $985 | $179 |
+
+Context after table:
+effective january 1 , 2018 , we adopted new accounting guidance issued by the fasb related to the presentation of net periodic pension and opeb costs .
+this guidance requires that an employer disaggregate the service cost component from the other components of net benefit cost .
+service cost is required to be reported in the same line item or items as other compensation costs arising from services rendered by the pertinent employees during the period .
+the other components of net benefit cost are required to be reported outside the subtotal for income from operations .

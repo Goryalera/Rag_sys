@@ -1,0 +1,25 @@
+Source: AAPL/2005/page_39.pdf
+FinQA ID: AAPL/2005/page_39.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+gross margin declined in 2004 to 27.3% ( 27.3 % ) of net sales from 27.5% ( 27.5 % ) of net sales in 2003 .
+the company 2019s gross margin during 2004 declined due to an increase in mix towards lower margin ipod and ibook sales , pricing actions on certain power macintosh g5 models that were transitioned during the beginning of 2004 , higher warranty costs on certain portable macintosh products , and higher freight and duty costs during 2004 .
+these unfavorable factors were partially offset by an increase in direct sales and a 39% ( 39 % ) year-over-year increase in higher margin software sales .
+operating expenses operating expenses for each of the last three fiscal years are as follows ( in millions , except for percentages ) : september 24 , september 25 , september 27 , 2005 2004 2003 .
+
+Financial table:
+|  | September 24,  2005 | September 25,  2004 | September 27,  2003 |
+| --- | --- | --- | --- |
+| Research and development | $534 | $489 | $471 |
+| Percentage of net sales | 4% | 6% | 8% |
+| Selling, general, and administrative expenses | $1,859 | $1,421 | $1,212 |
+| Percentage of net sales | 13% | 17% | 20% |
+| Restructuring costs | $— | $23 | $26 |
+
+Context after table:
+research and development ( r&d ) the company recognizes that focused investments in r&d are critical to its future growth and competitive position in the marketplace and are directly related to timely development of new and enhanced products that are central to the company 2019s core business strategy .
+the company has historically relied upon innovation to remain competitive .
+r&d expense amounted to approximately 4% ( 4 % ) of total net sales during 2005 down from 6% ( 6 % ) and 8% ( 8 % ) of total net sales in 2004 and 2003 , respectively .
+this decrease is due to the significant increase of 68% ( 68 % ) in total net sales of the company for 2005 .

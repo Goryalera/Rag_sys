@@ -1,0 +1,26 @@
+Source: GIS/2019/page_37.pdf
+FinQA ID: GIS/2019/page_37.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the following table summarizes our future estimated cash payments under existing contractual obligations , including payments due by period: .
+
+Financial table:
+|  | Payments Due by Fiscal Year |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| In Millions | Total | 2020 | 2021 -22 | 2023 -24 | 2025 and Thereafter |
+| Long-term debt (a) | $13,093.0 | $1,396.3 | $3,338.4 | $2,810.2 | $5,548.1 |
+| Accrued interest | 92.6 | 92.6 | - | - | - |
+| Operating leases (b) | 482.6 | 120.0 | 186.7 | 112.9 | 63.0 |
+| Capital leases | 0.3 | 0.2 | 0.1 | - | - |
+| Purchase obligations (c) | 2,961.8 | 2,605.1 | 321.9 | 27.6 | 7.2 |
+| Total contractual obligations | 16,630.3 | 4,214.2 | 3,847.1 | 2,950.7 | 5,618.3 |
+| Other long-term obligations (d) | 1,302.4 | - | - | - | - |
+| Total long-term obligations | $17,932.7 | $4,214.2 | $3,847.1 | $2,950.7 | $5,618.3 |
+
+Context after table:
+( a ) amounts represent the expected cash payments of our long-term debt and do not include $ 0.3 million for capital leases or $ 72.0 million for net unamortized debt issuance costs , premiums and discounts , and fair value adjustments .
+( b ) operating leases represents the minimum rental commitments under non-cancelable operating leases .
+( c ) the majority of the purchase obligations represent commitments for raw material and packaging to be utilized in the normal course of business and for consumer marketing spending commitments that support our brands .
+for purposes of this table , arrangements are considered purchase obligations if a contract specifies all significant terms , including fixed or minimum quantities to be purchased , a pricing structure , and approximate timing of the transaction .

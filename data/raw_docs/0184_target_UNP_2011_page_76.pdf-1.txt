@@ -1,0 +1,29 @@
+Source: UNP/2011/page_76.pdf
+FinQA ID: UNP/2011/page_76.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+total expense for repairs and maintenance incurred was $ 2.2 billion for 2011 , $ 2.0 billion for 2010 , and $ 1.9 billion for 2009 .
+assets held under capital leases are recorded at the lower of the net present value of the minimum lease payments or the fair value of the leased asset at the inception of the lease .
+amortization expense is computed using the straight-line method over the shorter of the estimated useful lives of the assets or the period of the related lease .
+accounts payable and other current liabilities dec .
+
+Financial table:
+| <i>Millions</i> | <i>Dec. 31, 2011</i> | <i>Dec. 31, 2010</i> |
+| --- | --- | --- |
+| Accounts payable | $819 | $677 |
+| Income and other taxes | 482 | 337 |
+| Accrued wages and vacation | 363 | 357 |
+| Dividends payable | 284 | 183 |
+| Accrued casualty costs | 249 | 325 |
+| Interest payable | 197 | 200 |
+| Equipment rents payable | 90 | 86 |
+| Other | 624 | 548 |
+| Total accounts payable and othercurrent liabilities | $3,108 | $2,713 |
+
+Context after table:
+financial instruments strategy and risk 2013 we may use derivative financial instruments in limited instances for other than trading purposes to assist in managing our overall exposure to fluctuations in interest rates and fuel prices .
+we are not a party to leveraged derivatives and , by policy , do not use derivative financial instruments for speculative purposes .
+derivative financial instruments qualifying for hedge accounting must maintain a specified level of effectiveness between the hedging instrument and the item being hedged , both at inception and throughout the hedged period .
+we formally document the nature and relationships between the hedging instruments and hedged items at inception , as well as our risk- management objectives , strategies for undertaking the various hedge transactions , and method of assessing hedge effectiveness .

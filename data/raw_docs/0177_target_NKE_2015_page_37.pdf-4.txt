@@ -1,0 +1,28 @@
+Source: NKE/2015/page_37.pdf
+FinQA ID: NKE/2015/page_37.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+off-balance sheet arrangements in connection with various contracts and agreements , we routinely provide indemnification relating to the enforceability of intellectual property rights , coverage for legal issues that arise and other items where we are acting as the guarantor .
+currently , we have several such agreements in place .
+however , based on our historical experience and the estimated probability of future loss , we have determined that the fair value of such indemnification is not material to our financial position or results of operations .
+contractual obligations our significant long-term contractual obligations as of may 31 , 2015 and significant endorsement contracts , including related marketing commitments , entered into through the date of this report are as follows: .
+
+Financial table:
+| Description of Commitment | Cash Payments Due During the Year Ending May 31, |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (In millions) | 2016 | 2017 | 2018 | 2019 | 2020 | Thereafter | Total |
+| Operating Leases | $447 | $423 | $371 | $311 | $268 | $1,154 | $2,974 |
+| Capital Leases | 2 | 2 | 1 | — | — | — | 5 |
+| Long-term Debt<sup>(1)</sup> | 142 | 77 | 55 | 36 | 36 | 1,451 | 1,797 |
+| Endorsement Contracts<sup>(2)</sup> | 1,009 | 919 | 882 | 706 | 533 | 2,143 | 6,192 |
+| Product Purchase Obligations<sup>(3)</sup> | 3,735 | — | — | — | — | — | 3,735 |
+| Other<sup>(4)</sup> | 343 | 152 | 75 | 72 | 36 | 92 | 770 |
+| TOTAL | $5,678 | $1,573 | $1,384 | $1,125 | $873 | $4,840 | $15,473 |
+
+Context after table:
+( 1 ) the cash payments due for long-term debt include estimated interest payments .
+estimates of interest payments are based on outstanding principal amounts , applicable fixed interest rates or currently effective interest rates as of may 31 , 2015 ( if variable ) , timing of scheduled payments and the term of the debt obligations .
+( 2 ) the amounts listed for endorsement contracts represent approximate amounts of base compensation and minimum guaranteed royalty fees we are obligated to pay athlete , sport team and league endorsers of our products .
+actual payments under some contracts may be higher than the amounts listed as these contracts provide for bonuses to be paid to the endorsers based upon athletic achievements and/or royalties on product sales in future periods .

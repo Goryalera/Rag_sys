@@ -1,0 +1,24 @@
+Source: AAPL/2004/page_36.pdf
+FinQA ID: AAPL/2004/page_36.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+as of september 25 , 2004 , the retail segment had approximately 2100 employees and had outstanding operating lease commitments associated with retail store space and related facilities of approximately $ 436 million .
+the company would incur substantial costs should it choose to terminate its retail segment or close individual stores .
+such costs could adversely affect the company 2019s results of operations and financial condition .
+gross margin gross margin for the three fiscal years ended september 25 , 2004 are as follows ( in millions , except gross margin percentages ) : .
+
+Financial table:
+|  | 2004 | 2003 | 2002 |
+| --- | --- | --- | --- |
+| Net sales | $8,279 | $6,207 | $5,742 |
+| Cost of sales | 6,020 | 4,499 | 4,139 |
+| Gross margin | $2,259 | $1,708 | $1,603 |
+| Gross margin percentage | 27.3% | 27.5% | 27.9% |
+
+Context after table:
+gross margin declined in fiscal 2004 to 27.3% ( 27.3 % ) of net sales from 27.5% ( 27.5 % ) of net sales in 2003 .
+the company 2019s gross margin during fiscal 2004 declined due to an increase in mix towards lower margin ipod and ibook sales , pricing actions on certain power macintosh g5 models that were transitioned during the beginning of 2004 , higher warranty costs on certain portable macintosh products , and higher freight and duty costs during fiscal 2004 .
+these unfavorable factors were partially offset by an increase in direct sales and a 39% ( 39 % ) year-over-year increase in higher margin software sales .
+the company anticipates that its gross margin and the gross margin of the overall personal computer and consumer electronics industries will remain under pressure throughout fiscal 2005 in light of price competition , especially for the ipod product line .

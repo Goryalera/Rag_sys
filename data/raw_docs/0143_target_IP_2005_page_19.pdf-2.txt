@@ -1,0 +1,29 @@
+Source: IP/2005/page_19.pdf
+FinQA ID: IP/2005/page_19.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+in- dustry segment operating profits are defined as earnings before taxes and minority interest , interest expense , corporate items and corporate special items .
+industry segment operating profits are defined by the securities and exchange commission as a non-gaap financial measure , and are not gaap alternatives to net income or any other operating measure prescribed by accounting principles generally accepted in the united states .
+international paper operates in six segments : print- ing papers , industrial packaging , consumer packaging , distribution , forest products , and specialty businesses and other .
+the following table shows the components of net earnings ( loss ) for each of the last three years : in millions 2005 2004 2003 .
+
+Financial table:
+| <i>In millions</i> | 2005 | 2004 | 2003 |
+| --- | --- | --- | --- |
+| Industry segment operating profits | $1,923 | $2,040 | $1,734 |
+| Corporate items | (597) | (469) | (466) |
+| Corporate special items* | (147) | (142) | (281) |
+| Interest expense, net | (593) | (710) | (705) |
+| Minority interest | (12) | (21) | (80) |
+| Income tax benefit (provision) | 285 | (242) | 56 |
+| Discontinued operations | 241 | (491) | 57 |
+| Accounting changes | – | – | (13) |
+| Net earnings (loss) | $1,100 | $(35) | $302 |
+
+Context after table:
+* special items include restructuring and other charges , net losses on sales and impair- ments of businesses held for sale , insurance recoveries and reversals of reserves no lon- ger required .
+industry segment operating profits were $ 117 mil- lion lower in 2005 due principally to the impact of higher energy and raw material costs ( $ 586 million ) , lower sales volume ( $ 251 million ) , and unfavorable for- eign currency translation rates ( $ 27 million ) which more than offset the benefits from higher average prices ( $ 478 million ) , cost reduction initiatives , improved operating performance and a more favorable product mix ( $ 235 million ) , and higher earnings from land sales ( $ 158 million ) .
+the impact of divestitures ( $ 32 million ) , principally the fine papers and industrial pa- pers businesses , and other items ( $ 36 million ) also had a negative impact in 2005 .
+segment operating profit ( in millions ) .

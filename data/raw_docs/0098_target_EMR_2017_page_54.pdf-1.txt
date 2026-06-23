@@ -1,0 +1,25 @@
+Source: EMR/2017/page_54.pdf
+FinQA ID: EMR/2017/page_54.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the company routinely repatriates a portion of its non-u.s .
+cash from earnings each year , or otherwise when it can be accomplished tax efficiently , and provides for u.s .
+the company has been able to readily meet all its funding requirements and currently believes that sufficient funds will be available to meet the company 2019s needs in the foreseeable future through operating cash flow , existing resources , short- and long-term debt capacity or backup credit lines .
+contractual obligations at september 30 , 2017 , the company 2019s contractual obligations , including estimated payments , are as follows : amounts due by period less more than 1 2013 3 3 2013 5 than ( dollars in millions ) total 1 year years years 5 years long-term debt ( including interest ) $ 5342 428 1434 966 2514 .
+
+Financial table:
+|  | Amounts Due By Period |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (dollars in millions) | Total | Less Than 1 Year | 1 - 3Years | 3 - 5Years | More Than5 Years |
+| Long-term Debt (including Interest) | $5,342 | 428 | 1,434 | 966 | 2,514 |
+| Operating Leases | 536 | 171 | 206 | 80 | 79 |
+| Purchase Obligations | 746 | 655 | 71 | 14 | 6 |
+| Total | $6,624 | 1,254 | 1,711 | 1,060 | 2,599 |
+
+Context after table:
+purchase obligations consist primarily of inventory purchases made in the normal course of business to meet operational requirements .
+the table above does not include $ 2.0 billion of other noncurrent liabilities recorded in the balance sheet and summarized in note 19 , which consist primarily of pension and postretirement plan liabilities , deferred income taxes and unrecognized tax benefits , because it is not certain when these amounts will become due .
+see notes 11 and 12 for estimated future benefit payments and note 14 for additional information on deferred income taxes .
+financial instruments the company is exposed to market risk related to changes in interest rates , foreign currency exchange rates and commodity prices , and selectively uses derivative financial instruments , including forwards , swaps and purchased options to manage these risks .

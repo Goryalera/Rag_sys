@@ -1,0 +1,5843 @@
+[
+  {
+    "path": "data/raw_docs/0001_target_FIS_2006_page_48.pdf-3.txt",
+    "id": "FIS/2006/page_48.pdf-3",
+    "filename": "FIS/2006/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 73,
+    "question": "what is the gross profit margin for 2006?",
+    "answer": "22.2%"
+  },
+  {
+    "path": "data/raw_docs/0002_target_LMT_2018_page_86.pdf-3.txt",
+    "id": "LMT/2018/page_86.pdf-3",
+    "filename": "LMT/2018/page_86.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 68,
+    "question": "what is the gross profit margin?",
+    "answer": "12.8%"
+  },
+  {
+    "path": "data/raw_docs/0003_target_C_2010_page_55.pdf-2.txt",
+    "id": "C/2010/page_55.pdf-2",
+    "filename": "C/2010/page_55.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 67,
+    "question": "what percent of total revenues net of interest expense was net interest revenue in 2010?",
+    "answer": "60%"
+  },
+  {
+    "path": "data/raw_docs/0004_target_HII_2011_page_52.pdf-2.txt",
+    "id": "HII/2011/page_52.pdf-2",
+    "filename": "HII/2011/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 67,
+    "question": "what was the increase in free cash flow achieved during 2011?",
+    "answer": "97%"
+  },
+  {
+    "path": "data/raw_docs/0005_target_HII_2017_page_47.pdf-1.txt",
+    "id": "HII/2017/page_47.pdf-1",
+    "filename": "HII/2017/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 66,
+    "question": "what was the return on total assets during 2013?",
+    "answer": "4.2%"
+  },
+  {
+    "path": "data/raw_docs/0006_target_C_2009_page_48.pdf-1.txt",
+    "id": "C/2009/page_48.pdf-1",
+    "filename": "C/2009/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 65,
+    "question": "what was the percentage change in total operating expenses between 2008 and 2009?",
+    "answer": "178%"
+  },
+  {
+    "path": "data/raw_docs/0007_target_GS_2013_page_54.pdf-3.txt",
+    "id": "GS/2013/page_54.pdf-3",
+    "filename": "GS/2013/page_54.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 64,
+    "question": "operating expenses for 2012 , were what percent of pre- tax earnings?",
+    "answer": "221%"
+  },
+  {
+    "path": "data/raw_docs/0008_target_GS_2014_page_47.pdf-3.txt",
+    "id": "GS/2014/page_47.pdf-3",
+    "filename": "GS/2014/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 64,
+    "question": "in 2013 what percentage of total net revenues for the investing & lending segment were due to debt securities and loans?",
+    "answer": "28%"
+  },
+  {
+    "path": "data/raw_docs/0009_target_C_2018_page_53.pdf-1.txt",
+    "id": "C/2018/page_53.pdf-1",
+    "filename": "C/2018/page_53.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 63,
+    "question": "what was the percentage change in total revenues net of interest expense between 2016 and 2018?",
+    "answer": "-60%"
+  },
+  {
+    "path": "data/raw_docs/0010_target_GS_2016_page_77.pdf-3.txt",
+    "id": "GS/2016/page_77.pdf-3",
+    "filename": "GS/2016/page_77.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 63,
+    "question": "operating expenses were what multiple of pre-tax earnings in 2015?",
+    "answer": "11.52"
+  },
+  {
+    "path": "data/raw_docs/0011_target_HII_2012_page_47.pdf-2.txt",
+    "id": "HII/2012/page_47.pdf-2",
+    "filename": "HII/2012/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 63,
+    "question": "during 2010 , what was the return on assets?",
+    "answer": "2.5%"
+  },
+  {
+    "path": "data/raw_docs/0012_target_GS_2012_page_57.pdf-2.txt",
+    "id": "GS/2012/page_57.pdf-2",
+    "filename": "GS/2012/page_57.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 61,
+    "question": "what percentage of total net revenues in 2011 where due to equity securities ( excluding icbc ) revenues?",
+    "answer": "52%"
+  },
+  {
+    "path": "data/raw_docs/0013_target_GS_2015_page_76.pdf-4.txt",
+    "id": "GS/2015/page_76.pdf-4",
+    "filename": "GS/2015/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 61,
+    "question": "what percentage of total net revenues in the investing & lending segment is attributable to equity securities in 2014?",
+    "answer": "67%"
+  },
+  {
+    "path": "data/raw_docs/0014_target_GS_2018_page_76.pdf-2.txt",
+    "id": "GS/2018/page_76.pdf-2",
+    "filename": "GS/2018/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 60,
+    "question": "for the lending segment , in millions , for 2018 , 2017 , and 2016 , what was the largest earnings from equity securities?",
+    "answer": "4578"
+  },
+  {
+    "path": "data/raw_docs/0015_target_IPG_2017_page_38.pdf-1.txt",
+    "id": "IPG/2017/page_38.pdf-1",
+    "filename": "IPG/2017/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 60,
+    "question": "what was the total amount of corporate and other expenses from 2015-2017?",
+    "answer": "415.6"
+  },
+  {
+    "path": "data/raw_docs/0016_target_C_2009_page_41.pdf-1.txt",
+    "id": "C/2009/page_41.pdf-1",
+    "filename": "C/2009/page_41.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 59,
+    "question": "as a percent of total revenues net of interest expense what was non-interest revenue in 2009?",
+    "answer": "97%"
+  },
+  {
+    "path": "data/raw_docs/0017_target_C_2009_page_42.pdf-2.txt",
+    "id": "C/2009/page_42.pdf-2",
+    "filename": "C/2009/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 59,
+    "question": "what percent of total revenues net of interest expense was non-interest revenue in 2008?",
+    "answer": "27%"
+  },
+  {
+    "path": "data/raw_docs/0018_target_C_2010_page_50.pdf-2.txt",
+    "id": "C/2010/page_50.pdf-2",
+    "filename": "C/2010/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 59,
+    "question": "what percentage of total revenues net of interest expense where net interest revenues in 2010?",
+    "answer": "87%"
+  },
+  {
+    "path": "data/raw_docs/0019_target_GS_2013_page_52.pdf-2.txt",
+    "id": "GS/2013/page_52.pdf-2",
+    "filename": "GS/2013/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 59,
+    "question": "for 2013 , operating expenses were what percent of pre-tax earnings?",
+    "answer": "299%"
+  },
+  {
+    "path": "data/raw_docs/0020_target_GS_2017_page_74.pdf-1.txt",
+    "id": "GS/2017/page_74.pdf-1",
+    "filename": "GS/2017/page_74.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 59,
+    "question": "net revenues in equity securities were what in billions for 2017 when including net gains from private equities?",
+    "answer": "8.4"
+  },
+  {
+    "path": "data/raw_docs/0021_target_AAPL_2005_page_39.pdf-2.txt",
+    "id": "AAPL/2005/page_39.pdf-2",
+    "filename": "AAPL/2005/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 58,
+    "question": "research and development were what percent of\\\\nselling general and administrative expenses in 2005?",
+    "answer": "28.7%"
+  },
+  {
+    "path": "data/raw_docs/0022_target_DXC_2018_page_56.pdf-2.txt",
+    "id": "DXC/2018/page_56.pdf-2",
+    "filename": "DXC/2018/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 57,
+    "question": "in fiscal 2018 what percentage of total costs and expenses was selling general and administrative ( excludes depreciation and amortization and restructuring costs ) ?",
+    "answer": "9%"
+  },
+  {
+    "path": "data/raw_docs/0023_target_GS_2012_page_56.pdf-1.txt",
+    "id": "GS/2012/page_56.pdf-1",
+    "filename": "GS/2012/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 57,
+    "question": "of operating results of the institutional client services segment , in millions , what percentage of equities client execution for 2012 relates to net revenues related to reinsurance?",
+    "answer": "34.1%"
+  },
+  {
+    "path": "data/raw_docs/0024_target_GS_2015_page_74.pdf-2.txt",
+    "id": "GS/2015/page_74.pdf-2",
+    "filename": "GS/2015/page_74.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 57,
+    "question": "what percentage of total net revenues in the institutional client services segment was due to fixed income currency and commodities client execution in 2014?",
+    "answer": "56%"
+  },
+  {
+    "path": "data/raw_docs/0025_target_IP_2009_page_25.pdf-2.txt",
+    "id": "IP/2009/page_25.pdf-2",
+    "filename": "IP/2009/page_25.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 57,
+    "question": "what is the average industry segment operating profits , in millions?",
+    "answer": "1883.33"
+  },
+  {
+    "path": "data/raw_docs/0026_target_PNC_2008_page_144.pdf-1.txt",
+    "id": "PNC/2008/page_144.pdf-1",
+    "filename": "PNC/2008/page_144.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 57,
+    "question": "in 2008 what was the debt to equity ratio",
+    "answer": "0.59"
+  },
+  {
+    "path": "data/raw_docs/0027_target_C_2009_page_45.pdf-1.txt",
+    "id": "C/2009/page_45.pdf-1",
+    "filename": "C/2009/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "what percent of net interest revenue where total operating expenses in 2009?",
+    "answer": "28%"
+  },
+  {
+    "path": "data/raw_docs/0028_target_CDW_2017_page_38.pdf-1.txt",
+    "id": "CDW/2017/page_38.pdf-1",
+    "filename": "CDW/2017/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "what was 2017 gross margin percent?",
+    "answer": "16.1%"
+  },
+  {
+    "path": "data/raw_docs/0029_target_IPG_2013_page_35.pdf-3.txt",
+    "id": "IPG/2013/page_35.pdf-3",
+    "filename": "IPG/2013/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "for net cash provided by operating activities in 2013 , how much was lost due to the decrease in net income?",
+    "answer": "$ 47.9 million"
+  },
+  {
+    "path": "data/raw_docs/0030_target_IPG_2014_page_36.pdf-2.txt",
+    "id": "IPG/2014/page_36.pdf-2",
+    "filename": "IPG/2014/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "what is the mathematical range of net income adjusted to reconcile net income to net cash provided by operating activities from 2012-2014?",
+    "answer": "232.8"
+  },
+  {
+    "path": "data/raw_docs/0031_target_IPG_2015_page_37.pdf-3.txt",
+    "id": "IPG/2015/page_37.pdf-3",
+    "filename": "IPG/2015/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "what is the cash flow statement effect of the change in cash used for working capital from 2013 to 2014?",
+    "answer": "-121.5"
+  },
+  {
+    "path": "data/raw_docs/0032_target_TMUS_2017_page_52.pdf-2.txt",
+    "id": "TMUS/2017/page_52.pdf-2",
+    "filename": "TMUS/2017/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 56,
+    "question": "what was the service revenue as of december 312016 in millions as filed?",
+    "answer": "29200"
+  },
+  {
+    "path": "data/raw_docs/0033_target_GIS_2019_page_33.pdf-1.txt",
+    "id": "GIS/2019/page_33.pdf-1",
+    "filename": "GIS/2019/page_33.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 55,
+    "question": "what was the change in the net earnings from 2018 to 2019 in million",
+    "answer": "-376.8"
+  },
+  {
+    "path": "data/raw_docs/0034_target_GS_2012_page_58.pdf-3.txt",
+    "id": "GS/2012/page_58.pdf-3",
+    "filename": "GS/2012/page_58.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 55,
+    "question": "what percentage of total net revenues in the investment management segment in 2012 where due to transaction revenues?",
+    "answer": "8%"
+  },
+  {
+    "path": "data/raw_docs/0035_target_GS_2014_page_44.pdf-2.txt",
+    "id": "GS/2014/page_44.pdf-2",
+    "filename": "GS/2014/page_44.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 55,
+    "question": "what was the percentage change in pre-tax earnings for the institutional client services segment between 2013 and 2014?",
+    "answer": "10%"
+  },
+  {
+    "path": "data/raw_docs/0036_target_JKHY_2009_page_28.pdf-3.txt",
+    "id": "JKHY/2009/page_28.pdf-3",
+    "filename": "JKHY/2009/page_28.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 55,
+    "question": "what was the percentage change in the net cash from operating activities from 2008 to 2009",
+    "answer": "14.1%"
+  },
+  {
+    "path": "data/raw_docs/0037_target_AAPL_2013_page_39.pdf-1.txt",
+    "id": "AAPL/2013/page_39.pdf-1",
+    "filename": "AAPL/2013/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 54,
+    "question": "what was the average amount in millions of long-term debt in the three year period?",
+    "answer": "5653.3"
+  },
+  {
+    "path": "data/raw_docs/0038_target_INTC_2016_page_43.pdf-2.txt",
+    "id": "INTC/2016/page_43.pdf-2",
+    "filename": "INTC/2016/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 54,
+    "question": "what is the growth rate in ccg operating income in 2015?",
+    "answer": "-20.9%"
+  },
+  {
+    "path": "data/raw_docs/0039_target_IPG_2018_page_39.pdf-2.txt",
+    "id": "IPG/2018/page_39.pdf-2",
+    "filename": "IPG/2018/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 54,
+    "question": "what is the mathematical range for net cash provided by ( used in ) financing activities?",
+    "answer": "2858.1"
+  },
+  {
+    "path": "data/raw_docs/0040_target_BLL_2010_page_33.pdf-1.txt",
+    "id": "BLL/2010/page_33.pdf-1",
+    "filename": "BLL/2010/page_33.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 53,
+    "question": "what would the increase in segment earnings for 2010 have been without the higher sales volumes ( in millions ) ?",
+    "answer": ""
+  },
+  {
+    "path": "data/raw_docs/0041_target_EMR_2018_page_28.pdf-1.txt",
+    "id": "EMR/2018/page_28.pdf-1",
+    "filename": "EMR/2018/page_28.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 53,
+    "question": "what was the change as a percent of sales in operating cash flow between 2016 and 2018?",
+    "answer": "-0.6%"
+  },
+  {
+    "path": "data/raw_docs/0042_target_ZBH_2007_page_54.pdf-3.txt",
+    "id": "ZBH/2007/page_54.pdf-3",
+    "filename": "ZBH/2007/page_54.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 53,
+    "question": "what percentage of total contractual obligations is long-term debt?",
+    "answer": "18%"
+  },
+  {
+    "path": "data/raw_docs/0043_target_ZBH_2008_page_57.pdf-1.txt",
+    "id": "ZBH/2008/page_57.pdf-1",
+    "filename": "ZBH/2008/page_57.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 53,
+    "question": "what percentage of total contractual obligations is due to long-term debt?",
+    "answer": "45%"
+  },
+  {
+    "path": "data/raw_docs/0044_target_AAPL_2014_page_38.pdf-3.txt",
+    "id": "AAPL/2014/page_38.pdf-3",
+    "filename": "AAPL/2014/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 52,
+    "question": "what was the change in amount of long term debt between 2014 and 2012?",
+    "answer": "28987"
+  },
+  {
+    "path": "data/raw_docs/0045_target_AES_2002_page_117.pdf-1.txt",
+    "id": "AES/2002/page_117.pdf-1",
+    "filename": "AES/2002/page_117.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 52,
+    "question": "what was the percentage change in revenues for investments in 50% ( 50 % ) or less owned investments accounted for using the equity method between 2001 and 2002?",
+    "answer": "-54%"
+  },
+  {
+    "path": "data/raw_docs/0046_target_AES_2017_page_175.pdf-3.txt",
+    "id": "AES/2017/page_175.pdf-3",
+    "filename": "AES/2017/page_175.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 52,
+    "question": "what was the percentage change in revenues from 2016 to 2017 for transactions with related parties?",
+    "answer": "18%"
+  },
+  {
+    "path": "data/raw_docs/0047_target_C_2010_page_52.pdf-1.txt",
+    "id": "C/2010/page_52.pdf-1",
+    "filename": "C/2010/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 52,
+    "question": "what percentage of revenue net of interest expense is due to net interest revenue in 2010?",
+    "answer": "43%"
+  },
+  {
+    "path": "data/raw_docs/0048_target_PKG_2006_page_28.pdf-3.txt",
+    "id": "PKG/2006/page_28.pdf-3",
+    "filename": "PKG/2006/page_28.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 52,
+    "question": "income from operations was what percent of net sales for 2005?",
+    "answer": "5.8%"
+  },
+  {
+    "path": "data/raw_docs/0049_target_PPG_2018_page_61.pdf-1.txt",
+    "id": "PPG/2018/page_61.pdf-1",
+    "filename": "PPG/2018/page_61.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 52,
+    "question": "what was operating income return on sales on the discontinued glass segment in 2016?",
+    "answer": "12.2%"
+  },
+  {
+    "path": "data/raw_docs/0050_target_BLL_2006_page_45.pdf-1.txt",
+    "id": "BLL/2006/page_45.pdf-1",
+    "filename": "BLL/2006/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 51,
+    "question": "did cash flows from operating activities increase in 2006 compared to 2005?",
+    "answer": "no"
+  },
+  {
+    "path": "data/raw_docs/0051_target_GIS_2018_page_39.pdf-1.txt",
+    "id": "GIS/2018/page_39.pdf-1",
+    "filename": "GIS/2018/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 51,
+    "question": "what was percentage change in net earnings including earnings attributable to redeemable and non controlling interests from 2017 to 2018",
+    "answer": "27.2%"
+  },
+  {
+    "path": "data/raw_docs/0052_target_GS_2017_page_65.pdf-2.txt",
+    "id": "GS/2017/page_65.pdf-2",
+    "filename": "GS/2017/page_65.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 51,
+    "question": "what is the growth rate in net revenues in 2016?",
+    "answer": "-9.5%"
+  },
+  {
+    "path": "data/raw_docs/0053_target_GS_2018_page_68.pdf-2.txt",
+    "id": "GS/2018/page_68.pdf-2",
+    "filename": "GS/2018/page_68.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 51,
+    "question": "what is the growth rate in net revenues in 2017?",
+    "answer": "6.3%"
+  },
+  {
+    "path": "data/raw_docs/0054_target_CDW_2013_page_36.pdf-1.txt",
+    "id": "CDW/2013/page_36.pdf-1",
+    "filename": "CDW/2013/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 52,
+    "question": "3 net income ( loss ) $ 132.8 \\\\n5 income tax expense ( benefit ) 62.7",
+    "answer": "32.1%"
+  },
+  {
+    "path": "data/raw_docs/0055_target_CDW_2015_page_35.pdf-1.txt",
+    "id": "CDW/2015/page_35.pdf-1",
+    "filename": "CDW/2015/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 51,
+    "question": "what would 2013 non-gaap net income have been ( millions ) without the stock issuance expenses?",
+    "answer": "389.3"
+  },
+  {
+    "path": "data/raw_docs/0056_target_JKHY_2008_page_30.pdf-1.txt",
+    "id": "JKHY/2008/page_30.pdf-1",
+    "filename": "JKHY/2008/page_30.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 51,
+    "question": "what was the percentage change in the cash and cash equivalents at june 30 , 2008 from 2007 .",
+    "answer": "-26%"
+  },
+  {
+    "path": "data/raw_docs/0057_target_MMM_2013_page_26.pdf-2.txt",
+    "id": "MMM/2013/page_26.pdf-2",
+    "filename": "MMM/2013/page_26.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 51,
+    "question": "in 2013 what was the ratio of the selling general and administrative expenses to the research development and related expenses",
+    "answer": "3.7"
+  },
+  {
+    "path": "data/raw_docs/0058_target_MSI_2008_page_69.pdf-3.txt",
+    "id": "MSI/2008/page_69.pdf-3",
+    "filename": "MSI/2008/page_69.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 51,
+    "question": "in 2006 what was the percent of the operating earnings to the segment net sales",
+    "answer": "14.2%"
+  },
+  {
+    "path": "data/raw_docs/0059_target_PPG_2013_page_76.pdf-1.txt",
+    "id": "PPG/2013/page_76.pdf-1",
+    "filename": "PPG/2013/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 51,
+    "question": "during 2013 , what was the decline in net sales in disco?",
+    "answer": "-93%"
+  },
+  {
+    "path": "data/raw_docs/0060_target_ADBE_2003_page_113.pdf-1.txt",
+    "id": "ADBE/2003/page_113.pdf-1",
+    "filename": "ADBE/2003/page_113.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what portion of total liability assumed from accelio was reported as current liabilities?",
+    "answer": "49.5%"
+  },
+  {
+    "path": "data/raw_docs/0061_target_BLK_2013_page_57.pdf-2.txt",
+    "id": "BLK/2013/page_57.pdf-2",
+    "filename": "BLK/2013/page_57.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what is the nonoperating income ( expense ) less net income ( loss ) attributable to nci as adjusted as a percentage of nonoperating income ( expense ) on a gaap basis in 2013?",
+    "answer": "6.04%"
+  },
+  {
+    "path": "data/raw_docs/0062_target_BLK_2017_page_121.pdf-2.txt",
+    "id": "BLK/2017/page_121.pdf-2",
+    "filename": "BLK/2017/page_121.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what percent does the unamortized discount and debt issuance costs reduce the carrying amount by?",
+    "answer": ".536%"
+  },
+  {
+    "path": "data/raw_docs/0063_target_CDW_2015_page_34.pdf-2.txt",
+    "id": "CDW/2015/page_34.pdf-2",
+    "filename": "CDW/2015/page_34.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 50,
+    "question": "did 2015 adjusted ebitda increase more than 2015 actual ebitda?",
+    "answer": "no"
+  },
+  {
+    "path": "data/raw_docs/0064_target_DVN_2017_page_31.pdf-2.txt",
+    "id": "DVN/2017/page_31.pdf-2",
+    "filename": "DVN/2017/page_31.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what is the ratio of operating cash flow to total debt in 2016?",
+    "answer": "6.77"
+  },
+  {
+    "path": "data/raw_docs/0065_target_INTC_2013_page_33.pdf-1.txt",
+    "id": "INTC/2013/page_33.pdf-1",
+    "filename": "INTC/2013/page_33.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 50,
+    "question": "what was the percent of the change in the net revenues from dec . 282012 dec . 29 2013",
+    "answer": "-1.2%"
+  },
+  {
+    "path": "data/raw_docs/0066_target_RCL_2006_page_37.pdf-4.txt",
+    "id": "RCL/2006/page_37.pdf-4",
+    "filename": "RCL/2006/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what is the ratio of total cash to total long-term debt?",
+    "answer": "1:50"
+  },
+  {
+    "path": "data/raw_docs/0067_target_SNA_2007_page_47.pdf-2.txt",
+    "id": "SNA/2007/page_47.pdf-2",
+    "filename": "SNA/2007/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 50,
+    "question": "what is the percentage change in total current liabilities from 2006 to 2007?",
+    "answer": "-6.3%"
+  },
+  {
+    "path": "data/raw_docs/0068_target_SNA_2013_page_56.pdf-1.txt",
+    "id": "SNA/2013/page_56.pdf-1",
+    "filename": "SNA/2013/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what is the percentage change in the balance of cash and cash equivalents from 2012 to 2013?",
+    "answer": "1.4%"
+  },
+  {
+    "path": "data/raw_docs/0069_target_UAA_2017_page_52.pdf-2.txt",
+    "id": "UAA/2017/page_52.pdf-2",
+    "filename": "UAA/2017/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what portion of total operating income is generated by north america segment in 2016?",
+    "answer": "97.8%"
+  },
+  {
+    "path": "data/raw_docs/0070_target_ZBH_2009_page_58.pdf-4.txt",
+    "id": "ZBH/2009/page_58.pdf-4",
+    "filename": "ZBH/2009/page_58.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what percent of total contractual obligations was long-term debt?",
+    "answer": "41%"
+  },
+  {
+    "path": "data/raw_docs/0071_target_AOS_2004_page_11.pdf-1.txt",
+    "id": "AOS/2004/page_11.pdf-1",
+    "filename": "AOS/2004/page_11.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what percentage of total aggregate contractual obligations is due to long-term debt?",
+    "answer": "53%"
+  },
+  {
+    "path": "data/raw_docs/0072_target_AOS_2010_page_23.pdf-1.txt",
+    "id": "AOS/2010/page_23.pdf-1",
+    "filename": "AOS/2010/page_23.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what percentage of total aggregate contractual obligations is composed of long-term debt?",
+    "answer": "73%"
+  },
+  {
+    "path": "data/raw_docs/0073_target_FBHS_2017_page_48.pdf-2.txt",
+    "id": "FBHS/2017/page_48.pdf-2",
+    "filename": "FBHS/2017/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the ratio of the net cash provided by operating activities to the net cash used in investing activities in 2017",
+    "answer": "2.09"
+  },
+  {
+    "path": "data/raw_docs/0074_target_AES_2000_page_111.pdf-3.txt",
+    "id": "AES/2000/page_111.pdf-3",
+    "filename": "AES/2000/page_111.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what was the 2000 revenue per dollar of shareholder equity for less than 50% ( 50 % ) owned subsidiaries?\\\\n",
+    "answer": "$ 1.01"
+  },
+  {
+    "path": "data/raw_docs/0075_target_AES_2003_page_112.pdf-4.txt",
+    "id": "AES/2003/page_112.pdf-4",
+    "filename": "AES/2003/page_112.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what was the percentage change in operating income for entities in which the company has the ability to exercise significant influence but does not control and that are accounted for using the equity method between 2002 and 2003?",
+    "answer": "49%"
+  },
+  {
+    "path": "data/raw_docs/0076_target_APD_2016_page_40.pdf-1.txt",
+    "id": "APD/2016/page_40.pdf-1",
+    "filename": "APD/2016/page_40.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what is the increase in the operating margin observed in 2015 and 2016?",
+    "answer": "4.9%"
+  },
+  {
+    "path": "data/raw_docs/0077_target_C_2008_page_44.pdf-2.txt",
+    "id": "C/2008/page_44.pdf-2",
+    "filename": "C/2008/page_44.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what was the percentage change in non-interest revenue from 2007 to 2008?",
+    "answer": "251%"
+  },
+  {
+    "path": "data/raw_docs/0078_target_GPN_2007_page_18.pdf-1.txt",
+    "id": "GPN/2007/page_18.pdf-1",
+    "filename": "GPN/2007/page_18.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what percent of total revenues was represented by merchant services in 2006?",
+    "answer": "87%"
+  },
+  {
+    "path": "data/raw_docs/0079_target_LMT_2010_page_36.pdf-1.txt",
+    "id": "LMT/2010/page_36.pdf-1",
+    "filename": "LMT/2010/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 50,
+    "question": "what are the total operating expenses for aeronautics in 2010?",
+    "answer": "11733"
+  },
+  {
+    "path": "data/raw_docs/0080_target_AES_2001_page_51.pdf-1.txt",
+    "id": "AES/2001/page_51.pdf-1",
+    "filename": "AES/2001/page_51.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "for 2000 , what is the implied revenue for the north america segment based on the margin , in millions ? \\\\n",
+    "answer": "3376"
+  },
+  {
+    "path": "data/raw_docs/0081_target_FTV_2017_page_45.pdf-2.txt",
+    "id": "FTV/2017/page_45.pdf-2",
+    "filename": "FTV/2017/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the percentage change in sales from 2016 to 2017?",
+    "answer": "7%"
+  },
+  {
+    "path": "data/raw_docs/0082_target_HII_2017_page_104.pdf-1.txt",
+    "id": "HII/2017/page_104.pdf-1",
+    "filename": "HII/2017/page_104.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what is the percentage change in the unamortized debt issuance costs associated with the senior notes from 2016 to 2017?",
+    "answer": "-21.1%"
+  },
+  {
+    "path": "data/raw_docs/0083_target_IP_2006_page_19.pdf-1.txt",
+    "id": "IP/2006/page_19.pdf-1",
+    "filename": "IP/2006/page_19.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the percentage change in industry segment operating profits from 2004 to 2005?",
+    "answer": "-5%"
+  },
+  {
+    "path": "data/raw_docs/0084_target_IP_2007_page_19.pdf-2.txt",
+    "id": "IP/2007/page_19.pdf-2",
+    "filename": "IP/2007/page_19.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the percentage change in industry segment operating profits from 2006 to 2007?",
+    "answer": "17%"
+  },
+  {
+    "path": "data/raw_docs/0085_target_IP_2007_page_38.pdf-2.txt",
+    "id": "IP/2007/page_38.pdf-2",
+    "filename": "IP/2007/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2007 for the year of 2009 are due to maturities of long-term debt?",
+    "answer": "76%"
+  },
+  {
+    "path": "data/raw_docs/0086_target_IP_2013_page_70.pdf-1.txt",
+    "id": "IP/2013/page_70.pdf-1",
+    "filename": "IP/2013/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "in 2014 what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2013 was attributable to maturities of long-term debt?",
+    "answer": "17%"
+  },
+  {
+    "path": "data/raw_docs/0087_target_IP_2014_page_71.pdf-4.txt",
+    "id": "IP/2014/page_71.pdf-4",
+    "filename": "IP/2014/page_71.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "in 2016 what was the percent of the maturities of long-term debt to the total contractual obligations for future payments under existing debt and lease commitments",
+    "answer": "8.21%"
+  },
+  {
+    "path": "data/raw_docs/0088_target_MMM_2007_page_37.pdf-1.txt",
+    "id": "MMM/2007/page_37.pdf-1",
+    "filename": "MMM/2007/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the percentage change in the net income",
+    "answer": "6.4%"
+  },
+  {
+    "path": "data/raw_docs/0089_target_MSI_2009_page_65.pdf-2.txt",
+    "id": "MSI/2009/page_65.pdf-2",
+    "filename": "MSI/2009/page_65.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what was the ratio of the segment net sales in 2008 to 2009",
+    "answer": "1.69"
+  },
+  {
+    "path": "data/raw_docs/0090_target_PKG_2005_page_29.pdf-1.txt",
+    "id": "PKG/2005/page_29.pdf-1",
+    "filename": "PKG/2005/page_29.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what were operating expenses in 2003?",
+    "answer": "1638.6"
+  },
+  {
+    "path": "data/raw_docs/0091_target_SLG_2010_page_90.pdf-2.txt",
+    "id": "SLG/2010/page_90.pdf-2",
+    "filename": "SLG/2010/page_90.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 49,
+    "question": "in 2009 what was the average revenues per quarter in millions",
+    "answer": "248961.75"
+  },
+  {
+    "path": "data/raw_docs/0092_target_ZBH_2003_page_42.pdf-1.txt",
+    "id": "ZBH/2003/page_42.pdf-1",
+    "filename": "ZBH/2003/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 49,
+    "question": "what percent of total contractual obligations is comprised of long-term debt?",
+    "answer": "71%"
+  },
+  {
+    "path": "data/raw_docs/0093_target_AAPL_2004_page_44.pdf-1.txt",
+    "id": "AAPL/2004/page_44.pdf-1",
+    "filename": "AAPL/2004/page_44.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "in february 2004 , the company retired $ 300 million of debt outstanding in the form of 6.5% ( 6.5 % ) unsecured notes . what was the annual interest savings from this retirement?\\\\n",
+    "answer": "18.6"
+  },
+  {
+    "path": "data/raw_docs/0094_target_AES_2017_page_157.pdf-1.txt",
+    "id": "AES/2017/page_157.pdf-1",
+    "filename": "AES/2017/page_157.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what percentage was eurasia sbu of total revenue in 2017?",
+    "answer": "15%"
+  },
+  {
+    "path": "data/raw_docs/0095_target_BLL_2010_page_39.pdf-3.txt",
+    "id": "BLL/2010/page_39.pdf-3",
+    "filename": "BLL/2010/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 48,
+    "question": "what was the percentage change in per diluted share earnings as adjusted from 2009 to 2010?",
+    "answer": "20%"
+  },
+  {
+    "path": "data/raw_docs/0096_target_CB_2010_page_113.pdf-1.txt",
+    "id": "CB/2010/page_113.pdf-1",
+    "filename": "CB/2010/page_113.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the percentage change in the consolidated net cash flows used for investing activities \\\\n from 2009 to 2010",
+    "answer": "31.25%"
+  },
+  {
+    "path": "data/raw_docs/0097_target_ECL_2016_page_52.pdf-2.txt",
+    "id": "ECL/2016/page_52.pdf-2",
+    "filename": "ECL/2016/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what percentage of long-term debt is current debt?",
+    "answer": "7.7%"
+  },
+  {
+    "path": "data/raw_docs/0098_target_EMR_2017_page_54.pdf-1.txt",
+    "id": "EMR/2017/page_54.pdf-1",
+    "filename": "EMR/2017/page_54.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what percent of total contractual obligations is due to long-term debt ( including interest ) ?",
+    "answer": "81%"
+  },
+  {
+    "path": "data/raw_docs/0099_target_FIS_2016_page_45.pdf-4.txt",
+    "id": "FIS/2016/page_45.pdf-4",
+    "filename": "FIS/2016/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the percentage change in cash flows from operations from 2014 to 2015?",
+    "answer": "-3%"
+  },
+  {
+    "path": "data/raw_docs/0100_target_GIS_2017_page_31.pdf-1.txt",
+    "id": "GIS/2017/page_31.pdf-1",
+    "filename": "GIS/2017/page_31.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "in 2017 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2018",
+    "answer": "7.3%"
+  },
+  {
+    "path": "data/raw_docs/0101_target_GIS_2018_page_53.pdf-1.txt",
+    "id": "GIS/2018/page_53.pdf-1",
+    "filename": "GIS/2018/page_53.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity"
+    ],
+    "score": 48,
+    "question": "in 2018 what was the ratio of the net earnings to the net cash provided by operating activities",
+    "answer": "0.761"
+  },
+  {
+    "path": "data/raw_docs/0102_target_GIS_2019_page_45.pdf-1.txt",
+    "id": "GIS/2019/page_45.pdf-1",
+    "filename": "GIS/2019/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity"
+    ],
+    "score": 48,
+    "question": "in 2019 what was the percent of the net earnings to the net cash provided by operating activities",
+    "answer": "63.6%"
+  },
+  {
+    "path": "data/raw_docs/0103_target_HFC_2011_page_85.pdf-1.txt",
+    "id": "HFC/2011/page_85.pdf-1",
+    "filename": "HFC/2011/page_85.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the quick ratio in july 2011 based on frontier assets and liabilities",
+    "answer": "1.44"
+  },
+  {
+    "path": "data/raw_docs/0104_target_IP_2015_page_51.pdf-1.txt",
+    "id": "IP/2015/page_51.pdf-1",
+    "filename": "IP/2015/page_51.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2015 are due to maturities of long-term debt in 2016?",
+    "answer": "6%"
+  },
+  {
+    "path": "data/raw_docs/0105_target_IP_2016_page_52.pdf-2.txt",
+    "id": "IP/2016/page_52.pdf-2",
+    "filename": "IP/2016/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "in 2018 what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2016 is due to maturities of long-term debt?",
+    "answer": "49%"
+  },
+  {
+    "path": "data/raw_docs/0106_target_IQV_2016_page_65.pdf-1.txt",
+    "id": "IQV/2016/page_65.pdf-1",
+    "filename": "IQV/2016/page_65.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the gross revenues in 2016 based on the percent of the selling general and administrative expenses",
+    "answer": "5377.65"
+  },
+  {
+    "path": "data/raw_docs/0107_target_LMT_2010_page_39.pdf-2.txt",
+    "id": "LMT/2010/page_39.pdf-2",
+    "filename": "LMT/2010/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what are the total operating expenses as a percentage of sales in 2010?",
+    "answer": "88.2%"
+  },
+  {
+    "path": "data/raw_docs/0108_target_UA_2005_page_33.pdf-2.txt",
+    "id": "UA/2005/page_33.pdf-2",
+    "filename": "UA/2005/page_33.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the percent of growth in total net revenues from 2003 to 2004",
+    "answer": "77.8%"
+  },
+  {
+    "path": "data/raw_docs/0109_target_UA_2015_page_42.pdf-1.txt",
+    "id": "UA/2015/page_42.pdf-1",
+    "filename": "UA/2015/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "in 2014 what was the percent of the sales revenues of apparel to the total revenues",
+    "answer": "74.3%"
+  },
+  {
+    "path": "data/raw_docs/0110_target_UPS_2017_page_58.pdf-4.txt",
+    "id": "UPS/2017/page_58.pdf-4",
+    "filename": "UPS/2017/page_58.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 48,
+    "question": "what was the difference in millions of pension and postretirement plan contributions ( ups-sponsored plans ) from 2015 to 2016?",
+    "answer": "1439"
+  },
+  {
+    "path": "data/raw_docs/0111_target_AES_2001_page_45.pdf-1.txt",
+    "id": "AES/2001/page_45.pdf-1",
+    "filename": "AES/2001/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "2001 north american revenues were what in millions?",
+    "answer": "3648"
+  },
+  {
+    "path": "data/raw_docs/0112_target_AON_2015_page_43.pdf-2.txt",
+    "id": "AON/2015/page_43.pdf-2",
+    "filename": "AON/2015/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what was the ratio of the 2017 credit facility to the 2020 credit facility",
+    "answer": "2.25"
+  },
+  {
+    "path": "data/raw_docs/0113_target_BLL_2007_page_75.pdf-3.txt",
+    "id": "BLL/2007/page_75.pdf-3",
+    "filename": "BLL/2007/page_75.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what are the expected annual cash interest costs for the 6.625% ( 6.625 % ) senior notes?",
+    "answer": "28125000"
+  },
+  {
+    "path": "data/raw_docs/0114_target_CAT_2017_page_69.pdf-3.txt",
+    "id": "CAT/2017/page_69.pdf-3",
+    "filename": "CAT/2017/page_69.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 47,
+    "question": "what portion of the net mark-to-market loss were driven by cost of good sold in 2015?",
+    "answer": "68.2%"
+  },
+  {
+    "path": "data/raw_docs/0115_target_CAT_2018_page_38.pdf-3.txt",
+    "id": "CAT/2018/page_38.pdf-3",
+    "filename": "CAT/2018/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what is the net change in sales and revenues from 2017 to 2018 , in billions?",
+    "answer": "9.26"
+  },
+  {
+    "path": "data/raw_docs/0116_target_CE_2016_page_88.pdf-2.txt",
+    "id": "CE/2016/page_88.pdf-2",
+    "filename": "CE/2016/page_88.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "how much of the softer assets acquired were hard assets?",
+    "answer": "16.7%"
+  },
+  {
+    "path": "data/raw_docs/0117_target_D_2002_page_39.pdf-3.txt",
+    "id": "D/2002/page_39.pdf-3",
+    "filename": "D/2002/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what is the growth rate in operating revenue from 2000 to 2001?",
+    "answer": "25.5%"
+  },
+  {
+    "path": "data/raw_docs/0118_target_IP_2012_page_64.pdf-1.txt",
+    "id": "IP/2012/page_64.pdf-1",
+    "filename": "IP/2012/page_64.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2012 is short term for the year 2013?",
+    "answer": "88%"
+  },
+  {
+    "path": "data/raw_docs/0119_target_JPM_2003_page_24.pdf-2.txt",
+    "id": "JPM/2003/page_24.pdf-2",
+    "filename": "JPM/2003/page_24.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what was non-interest expense as a percentage of revenue in 2003?",
+    "answer": "65%"
+  },
+  {
+    "path": "data/raw_docs/0120_target_LMT_2005_page_76.pdf-4.txt",
+    "id": "LMT/2005/page_76.pdf-4",
+    "filename": "LMT/2005/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what was the percentage of the taxes based on the based on the earnings from continuing operations before and after tax in the md&a",
+    "answer": "34.7%"
+  },
+  {
+    "path": "data/raw_docs/0121_target_MAR_2004_page_45.pdf-2.txt",
+    "id": "MAR/2004/page_45.pdf-2",
+    "filename": "MAR/2004/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what is the difference of between the carrying amount and the fair value of long-term debt and other long-term liabilities in 2014?",
+    "answer": "27"
+  },
+  {
+    "path": "data/raw_docs/0122_target_PKG_2004_page_21.pdf-4.txt",
+    "id": "PKG/2004/page_21.pdf-4",
+    "filename": "PKG/2004/page_21.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 47,
+    "question": "what was the percentage change in net sales between 2003 and 2004?",
+    "answer": "9%"
+  },
+  {
+    "path": "data/raw_docs/0123_target_PKG_2004_page_23.pdf-4.txt",
+    "id": "PKG/2004/page_23.pdf-4",
+    "filename": "PKG/2004/page_23.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what was the operating margin for 2002?",
+    "answer": "8%"
+  },
+  {
+    "path": "data/raw_docs/0124_target_UNP_2007_page_25.pdf-1.txt",
+    "id": "UNP/2007/page_25.pdf-1",
+    "filename": "UNP/2007/page_25.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what was the operating expenses in 2006 in millions",
+    "answer": "2689"
+  },
+  {
+    "path": "data/raw_docs/0125_target_UNP_2011_page_24.pdf-1.txt",
+    "id": "UNP/2011/page_24.pdf-1",
+    "filename": "UNP/2011/page_24.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "in 2012 , are the planned capital expenditures greater than free cash flow in 2011?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0126_target_UNP_2012_page_23.pdf-1.txt",
+    "id": "UNP/2012/page_23.pdf-1",
+    "filename": "UNP/2012/page_23.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "for the planned 2013 capital investments , what percentage are these of actual 2012 free cash flow?",
+    "answer": "260%"
+  },
+  {
+    "path": "data/raw_docs/0127_target_UNP_2017_page_23.pdf-1.txt",
+    "id": "UNP/2017/page_23.pdf-1",
+    "filename": "UNP/2017/page_23.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "in 2017 what was the ratio of the cash provided by operating activities to the free cash flow",
+    "answer": "29.9%"
+  },
+  {
+    "path": "data/raw_docs/0128_target_WMT_2018_page_46.pdf-2.txt",
+    "id": "WMT/2018/page_46.pdf-2",
+    "filename": "WMT/2018/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 47,
+    "question": "what is the growth rate in net sales for walmart u.s . segment from 2017 to 2018?",
+    "answer": "3.5%"
+  },
+  {
+    "path": "data/raw_docs/0129_target_AAPL_2007_page_48.pdf-2.txt",
+    "id": "AAPL/2007/page_48.pdf-2",
+    "filename": "AAPL/2007/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the change in cost of sales between 2007 and 2008 , in millions?15852 13717",
+    "answer": "2135"
+  },
+  {
+    "path": "data/raw_docs/0130_target_AON_2010_page_52.pdf-2.txt",
+    "id": "AON/2010/page_52.pdf-2",
+    "filename": "AON/2010/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what are the total operating expenses for 2015?",
+    "answer": "5229"
+  },
+  {
+    "path": "data/raw_docs/0131_target_BLK_2015_page_123.pdf-3.txt",
+    "id": "BLK/2015/page_123.pdf-3",
+    "filename": "BLK/2015/page_123.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what portion of total long-term borrowings is due in the next 24 months as of december 31 , 2015?",
+    "answer": "14.1%"
+  },
+  {
+    "path": "data/raw_docs/0132_target_BLK_2016_page_119.pdf-2.txt",
+    "id": "BLK/2016/page_119.pdf-2",
+    "filename": "BLK/2016/page_119.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what is the interest from 2017 to 2025 as a percentage of the total long-term borrowings?",
+    "answer": "1.64%"
+  },
+  {
+    "path": "data/raw_docs/0133_target_BLL_2007_page_46.pdf-4.txt",
+    "id": "BLL/2007/page_46.pdf-4",
+    "filename": "BLL/2007/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what is the percentage change in cash flow from operating activities from 2006 to 2007?",
+    "answer": "67.7%"
+  },
+  {
+    "path": "data/raw_docs/0134_target_BLL_2007_page_78.pdf-2.txt",
+    "id": "BLL/2007/page_78.pdf-2",
+    "filename": "BLL/2007/page_78.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what percentage of total unrecognized tax benefits as of december 31 , 2007 is comprised of deferred taxes and other liabilities?",
+    "answer": "90%"
+  },
+  {
+    "path": "data/raw_docs/0135_target_BLL_2010_page_35.pdf-3.txt",
+    "id": "BLL/2010/page_35.pdf-3",
+    "filename": "BLL/2010/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the percentage change in net sales for the discontinued operations between 2008 and 2009?",
+    "answer": "-14%"
+  },
+  {
+    "path": "data/raw_docs/0136_target_CMCSA_2015_page_62.pdf-2.txt",
+    "id": "CMCSA/2015/page_62.pdf-2",
+    "filename": "CMCSA/2015/page_62.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the operating profit margin for the year of 2014?",
+    "answer": "42%"
+  },
+  {
+    "path": "data/raw_docs/0137_target_CME_2017_page_57.pdf-4.txt",
+    "id": "CME/2017/page_57.pdf-4",
+    "filename": "CME/2017/page_57.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "how much was the total operating expenses in 2016 in millions of dollars?",
+    "answer": "1414.4"
+  },
+  {
+    "path": "data/raw_docs/0138_target_DRE_2010_page_41.pdf-1.txt",
+    "id": "DRE/2010/page_41.pdf-1",
+    "filename": "DRE/2010/page_41.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 46,
+    "question": "what was the total revenues earned in 2016 from managementleasing and construction and development",
+    "answer": "[2] : for the years ended december 31 , 2010 , 2009 and 2008 , respectively , we earned management fees of $ 7.6 million , $ 8.4 million and $ 7.8 million , leasing fees of $ 2.7 million , $ 4.2 million and $ 2.8 million and construction and development fees of $ 10.3 million , $ 10.2 million and $ 12.7 million from these companies ."
+  },
+  {
+    "path": "data/raw_docs/0139_target_ECL_2017_page_57.pdf-3.txt",
+    "id": "ECL/2017/page_57.pdf-3",
+    "filename": "ECL/2017/page_57.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what is the growth rate in the balance of cash and cash equivalents on hand from 2016 to 2017?",
+    "answer": "-35.5%"
+  },
+  {
+    "path": "data/raw_docs/0140_target_EW_2004_page_51.pdf-1.txt",
+    "id": "EW/2004/page_51.pdf-1",
+    "filename": "EW/2004/page_51.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 46,
+    "question": "what percent of total contractual cash obligations is due to long-term debt?",
+    "answer": "68%"
+  },
+  {
+    "path": "data/raw_docs/0141_target_HII_2015_page_120.pdf-3.txt",
+    "id": "HII/2015/page_120.pdf-3",
+    "filename": "HII/2015/page_120.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 46,
+    "question": "what was the total sales revenue in 2015 in millions",
+    "answer": "7020"
+  },
+  {
+    "path": "data/raw_docs/0142_target_HUM_2005_page_80.pdf-4.txt",
+    "id": "HUM/2005/page_80.pdf-4",
+    "filename": "HUM/2005/page_80.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what is the total value of liabilities , in thousands?",
+    "answer": "66649"
+  },
+  {
+    "path": "data/raw_docs/0143_target_IP_2005_page_19.pdf-2.txt",
+    "id": "IP/2005/page_19.pdf-2",
+    "filename": "IP/2005/page_19.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the change in industry segment operating profits between 2003 and 2004?",
+    "answer": "306"
+  },
+  {
+    "path": "data/raw_docs/0144_target_LMT_2010_page_37.pdf-2.txt",
+    "id": "LMT/2010/page_37.pdf-2",
+    "filename": "LMT/2010/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what are the total operating expenses in 2009?",
+    "answer": "11872"
+  },
+  {
+    "path": "data/raw_docs/0145_target_LMT_2012_page_47.pdf-2.txt",
+    "id": "LMT/2012/page_47.pdf-2",
+    "filename": "LMT/2012/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the ratio of the decreases in the net sales to the operating profit for mst from 2010 to 2011",
+    "answer": "4.57"
+  },
+  {
+    "path": "data/raw_docs/0146_target_LMT_2015_page_89.pdf-1.txt",
+    "id": "LMT/2015/page_89.pdf-1",
+    "filename": "LMT/2015/page_89.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "in 2015 what was the net profit margin",
+    "answer": "6.94%"
+  },
+  {
+    "path": "data/raw_docs/0147_target_LMT_2016_page_48.pdf-3.txt",
+    "id": "LMT/2016/page_48.pdf-3",
+    "filename": "LMT/2016/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the profit margin in 2014 for the aeronautics business segment",
+    "answer": "11.1%"
+  },
+  {
+    "path": "data/raw_docs/0148_target_LMT_2016_page_49.pdf-2.txt",
+    "id": "LMT/2016/page_49.pdf-2",
+    "filename": "LMT/2016/page_49.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what are the total operating expenses for 2016?",
+    "answer": "5590"
+  },
+  {
+    "path": "data/raw_docs/0149_target_LMT_2016_page_50.pdf-3.txt",
+    "id": "LMT/2016/page_50.pdf-3",
+    "filename": "LMT/2016/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what are the total operating expenses in 2015?",
+    "answer": "8247"
+  },
+  {
+    "path": "data/raw_docs/0150_target_MRO_2012_page_41.pdf-3.txt",
+    "id": "MRO/2012/page_41.pdf-3",
+    "filename": "MRO/2012/page_41.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what percentage of total revenues consited of e&p production in 2012?",
+    "answer": "89.8%"
+  },
+  {
+    "path": "data/raw_docs/0151_target_MRO_2015_page_43.pdf-2.txt",
+    "id": "MRO/2015/page_43.pdf-2",
+    "filename": "MRO/2015/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "was 2016 spending greater for international e&p than for oil sands mining?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0152_target_PKG_2006_page_27.pdf-2.txt",
+    "id": "PKG/2006/page_27.pdf-2",
+    "filename": "PKG/2006/page_27.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "net sales increased by what percent from 2005 to 2006?",
+    "answer": "9.7%"
+  },
+  {
+    "path": "data/raw_docs/0153_target_UNP_2011_page_35.pdf-1.txt",
+    "id": "UNP/2011/page_35.pdf-1",
+    "filename": "UNP/2011/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 46,
+    "question": "what would operating cash flow have been in 2010 without the changed accounting standards for the receivables securitization facility , in us$ million?",
+    "answer": "4505"
+  },
+  {
+    "path": "data/raw_docs/0154_target_UNP_2012_page_34.pdf-2.txt",
+    "id": "UNP/2012/page_34.pdf-2",
+    "filename": "UNP/2012/page_34.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 46,
+    "question": "what was the average cost per locomotive for the 2012 early buyout?",
+    "answer": "454545"
+  },
+  {
+    "path": "data/raw_docs/0155_target_UPS_2012_page_51.pdf-3.txt",
+    "id": "UPS/2012/page_51.pdf-3",
+    "filename": "UPS/2012/page_51.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what was the percentage change in net cash from operating activities from 2011 to 2012?",
+    "answer": "2%"
+  },
+  {
+    "path": "data/raw_docs/0156_target_UPS_2013_page_56.pdf-3.txt",
+    "id": "UPS/2013/page_56.pdf-3",
+    "filename": "UPS/2013/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 46,
+    "question": "what percentage of net cash from operating activities was derived from non-cash operating activities in 2012?",
+    "answer": "101%"
+  },
+  {
+    "path": "data/raw_docs/0157_target_ZBH_2017_page_53.pdf-1.txt",
+    "id": "ZBH/2017/page_53.pdf-1",
+    "filename": "ZBH/2017/page_53.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 46,
+    "question": "what is the company's net earnings as a percent of net sales in 2015 ? ( net profit margin )",
+    "answer": "4.392%"
+  },
+  {
+    "path": "data/raw_docs/0158_target_AAL_2015_page_118.pdf-2.txt",
+    "id": "AAL/2015/page_118.pdf-2",
+    "filename": "AAL/2015/page_118.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what were total operating expenses as a percentage of revenue in 2013?",
+    "answer": "93.8%"
+  },
+  {
+    "path": "data/raw_docs/0159_target_AAPL_2005_page_75.pdf-1.txt",
+    "id": "AAPL/2005/page_75.pdf-1",
+    "filename": "AAPL/2005/page_75.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the change in non-trade receivables , which are included in the consolidated balance sheets in other current assets , between september 24 , 2005 and september 25 , 2004 , in millions?",
+    "answer": "141"
+  },
+  {
+    "path": "data/raw_docs/0160_target_AAPL_2006_page_93.pdf-3.txt",
+    "id": "AAPL/2006/page_93.pdf-3",
+    "filename": "AAPL/2006/page_93.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the greatest beginning allowance balance , in millions?",
+    "answer": "49"
+  },
+  {
+    "path": "data/raw_docs/0161_target_AAPL_2007_page_70.pdf-3.txt",
+    "id": "AAPL/2007/page_70.pdf-3",
+    "filename": "AAPL/2007/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the percentage change in the allowance for doubtful accounts from 2006 to 2007?",
+    "answer": "-10%"
+  },
+  {
+    "path": "data/raw_docs/0162_target_AON_2010_page_86.pdf-1.txt",
+    "id": "AON/2010/page_86.pdf-1",
+    "filename": "AON/2010/page_86.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what is portion of the total consideration transferred is dedicated to goodwill?",
+    "answer": "55.0%"
+  },
+  {
+    "path": "data/raw_docs/0163_target_AON_2011_page_134.pdf-2.txt",
+    "id": "AON/2011/page_134.pdf-2",
+    "filename": "AON/2011/page_134.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "in 2011 what was the percent of risk solutions revenues to the total revenues of aons",
+    "answer": "60.3%"
+  },
+  {
+    "path": "data/raw_docs/0164_target_AON_2011_page_91.pdf-2.txt",
+    "id": "AON/2011/page_91.pdf-2",
+    "filename": "AON/2011/page_91.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what is the total value of identified intangible assets?",
+    "answer": "2905"
+  },
+  {
+    "path": "data/raw_docs/0165_target_AON_2018_page_41.pdf-1.txt",
+    "id": "AON/2018/page_41.pdf-1",
+    "filename": "AON/2018/page_41.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the average free cash flow provided by continuing operations from 2016 to 2018 in millions",
+    "answer": "1201"
+  },
+  {
+    "path": "data/raw_docs/0166_target_BLK_2016_page_79.pdf-1.txt",
+    "id": "BLK/2016/page_79.pdf-1",
+    "filename": "BLK/2016/page_79.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what is the percentage change in total liquidity resources from 2015 to 2016?",
+    "answer": "0.6%"
+  },
+  {
+    "path": "data/raw_docs/0167_target_BLK_2017_page_81.pdf-1.txt",
+    "id": "BLK/2017/page_81.pdf-1",
+    "filename": "BLK/2017/page_81.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percent of 2017 liquidity comes from credit?",
+    "answer": "36.93%"
+  },
+  {
+    "path": "data/raw_docs/0168_target_EMR_2017_page_53.pdf-2.txt",
+    "id": "EMR/2017/page_53.pdf-2",
+    "filename": "EMR/2017/page_53.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what percentage of total debt was long-term debt in 2016?",
+    "answer": "61%"
+  },
+  {
+    "path": "data/raw_docs/0169_target_ETR_2009_page_21.pdf-3.txt",
+    "id": "ETR/2009/page_21.pdf-3",
+    "filename": "ETR/2009/page_21.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "in the analysis of the change in the net revenue between 2007 and 2008 what was the ratio of the revenues from realized price changes to the palisades acquisition",
+    "answer": "3.15"
+  },
+  {
+    "path": "data/raw_docs/0170_target_GS_2012_page_50.pdf-1.txt",
+    "id": "GS/2012/page_50.pdf-1",
+    "filename": "GS/2012/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what is the percentage change in total operating expenses in 2012?",
+    "answer": "1.4%"
+  },
+  {
+    "path": "data/raw_docs/0171_target_GS_2017_page_67.pdf-1.txt",
+    "id": "GS/2017/page_67.pdf-1",
+    "filename": "GS/2017/page_67.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what portion of total operating expenses is related to compensation and benefits in 2017?",
+    "answer": "56.6%"
+  },
+  {
+    "path": "data/raw_docs/0172_target_IP_2009_page_45.pdf-1.txt",
+    "id": "IP/2009/page_45.pdf-1",
+    "filename": "IP/2009/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2009 due in 2011 are maturities of long-term debt?",
+    "answer": "41%"
+  },
+  {
+    "path": "data/raw_docs/0173_target_LMT_2017_page_83.pdf-1.txt",
+    "id": "LMT/2017/page_83.pdf-1",
+    "filename": "LMT/2017/page_83.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the profit margin",
+    "answer": "7.8%"
+  },
+  {
+    "path": "data/raw_docs/0174_target_MRO_2011_page_39.pdf-2.txt",
+    "id": "MRO/2011/page_39.pdf-2",
+    "filename": "MRO/2011/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the total revenues for 2011 and 2010 , in millions?",
+    "answer": "2973"
+  },
+  {
+    "path": "data/raw_docs/0175_target_MS_2012_page_150.pdf-1.txt",
+    "id": "MS/2012/page_150.pdf-1",
+    "filename": "MS/2012/page_150.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was total cash retuned to shareholders in 2012?",
+    "answer": "724"
+  },
+  {
+    "path": "data/raw_docs/0176_target_NKE_2014_page_36.pdf-2.txt",
+    "id": "NKE/2014/page_36.pdf-2",
+    "filename": "NKE/2014/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percentage of operating leases are due after 2019?",
+    "answer": "37%"
+  },
+  {
+    "path": "data/raw_docs/0177_target_NKE_2015_page_37.pdf-4.txt",
+    "id": "NKE/2015/page_37.pdf-4",
+    "filename": "NKE/2015/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percentage of endorsement contracts is currently due after 2020?",
+    "answer": "35%"
+  },
+  {
+    "path": "data/raw_docs/0178_target_NKE_2016_page_37.pdf-2.txt",
+    "id": "NKE/2016/page_37.pdf-2",
+    "filename": "NKE/2016/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percentage of long-term debt is due after 2021?",
+    "answer": "89%"
+  },
+  {
+    "path": "data/raw_docs/0179_target_PM_2017_page_38.pdf-1.txt",
+    "id": "PM/2017/page_38.pdf-1",
+    "filename": "PM/2017/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the change in millions of operating income from 2016 to 2017?",
+    "answer": "688"
+  },
+  {
+    "path": "data/raw_docs/0180_target_PPG_2008_page_19.pdf-1.txt",
+    "id": "PPG/2008/page_19.pdf-1",
+    "filename": "PPG/2008/page_19.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "without the foreign currency translation gain , what would 2008 sales have been in the performance coatings segment , in millions?\\\\n",
+    "answer": "4640"
+  },
+  {
+    "path": "data/raw_docs/0181_target_PPG_2012_page_29.pdf-2.txt",
+    "id": "PPG/2012/page_29.pdf-2",
+    "filename": "PPG/2012/page_29.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what was the average cost per share for the share repurchases in 2012?",
+    "answer": "92"
+  },
+  {
+    "path": "data/raw_docs/0182_target_SLG_2010_page_50.pdf-1.txt",
+    "id": "SLG/2010/page_50.pdf-1",
+    "filename": "SLG/2010/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "what percentage of 2013 obligations was the 2013 capital lease obligation",
+    "answer": "0.16%"
+  },
+  {
+    "path": "data/raw_docs/0183_target_STT_2009_page_127.pdf-2.txt",
+    "id": "STT/2009/page_127.pdf-2",
+    "filename": "STT/2009/page_127.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "by how much more is the net gains from sales of available-for-sale securities in 2009 compare to 2008?",
+    "answer": "300"
+  },
+  {
+    "path": "data/raw_docs/0184_target_UNP_2011_page_76.pdf-1.txt",
+    "id": "UNP/2011/page_76.pdf-1",
+    "filename": "UNP/2011/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 45,
+    "question": "assuming 2010 accrued casualty costs were completely repaired in the following year , ,what would the repairs and maintenance expense increase to for 2011 in millions?",
+    "answer": "2525"
+  },
+  {
+    "path": "data/raw_docs/0185_target_ZBH_2009_page_71.pdf-2.txt",
+    "id": "ZBH/2009/page_71.pdf-2",
+    "filename": "ZBH/2009/page_71.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what is the expense related to severance and other employee termination-related costs as a percentage of the acquisition integration realignment and other expenses in 2009?",
+    "answer": "25.3%"
+  },
+  {
+    "path": "data/raw_docs/0186_target_ZBH_2018_page_61.pdf-3.txt",
+    "id": "ZBH/2018/page_61.pdf-3",
+    "filename": "ZBH/2018/page_61.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 45,
+    "question": "what percentage of aoci at december 31 , 2018 is attributed to foreign currency translation?",
+    "answer": "17%"
+  },
+  {
+    "path": "data/raw_docs/0187_target_AAPL_2002_page_23.pdf-1.txt",
+    "id": "AAPL/2002/page_23.pdf-1",
+    "filename": "AAPL/2002/page_23.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage change in net sales from 2000 to 2001?",
+    "answer": "-32%"
+  },
+  {
+    "path": "data/raw_docs/0188_target_AAPL_2003_page_30.pdf-1.txt",
+    "id": "AAPL/2003/page_30.pdf-1",
+    "filename": "AAPL/2003/page_30.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the largest annual operating cash flow , in millions?",
+    "answer": "289"
+  },
+  {
+    "path": "data/raw_docs/0189_target_AAPL_2005_page_43.pdf-2.txt",
+    "id": "AAPL/2005/page_43.pdf-2",
+    "filename": "AAPL/2005/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 44,
+    "question": "inventory was what percent of total working capital in 2005?",
+    "answer": "2.4%"
+  },
+  {
+    "path": "data/raw_docs/0190_target_AAPL_2006_page_100.pdf-1.txt",
+    "id": "AAPL/2006/page_100.pdf-1",
+    "filename": "AAPL/2006/page_100.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the 2006 tax expense?",
+    "answer": "$ 240.41"
+  },
+  {
+    "path": "data/raw_docs/0191_target_AAPL_2012_page_36.pdf-3.txt",
+    "id": "AAPL/2012/page_36.pdf-3",
+    "filename": "AAPL/2012/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage change in net sales from 2010 to 2011?",
+    "answer": "66%"
+  },
+  {
+    "path": "data/raw_docs/0192_target_AON_2009_page_48.pdf-3.txt",
+    "id": "AON/2009/page_48.pdf-3",
+    "filename": "AON/2009/page_48.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the total revenues in 2009 based on the consulting segment generated 17% ( 17 % ) of our consolidated total revenues in millions",
+    "answer": "7452.94"
+  },
+  {
+    "path": "data/raw_docs/0193_target_AON_2015_page_45.pdf-4.txt",
+    "id": "AON/2015/page_45.pdf-4",
+    "filename": "AON/2015/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what is the net income margin for 2015?",
+    "answer": "18.9%"
+  },
+  {
+    "path": "data/raw_docs/0194_target_AON_2015_page_72.pdf-2.txt",
+    "id": "AON/2015/page_72.pdf-2",
+    "filename": "AON/2015/page_72.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what portion of the total debt is reported under current liabilities section as of december 31 , 2015?",
+    "answer": "9.8%"
+  },
+  {
+    "path": "data/raw_docs/0195_target_AWK_2018_page_97.pdf-4.txt",
+    "id": "AWK/2018/page_97.pdf-4",
+    "filename": "AWK/2018/page_97.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 44,
+    "question": "in 2018 , what percentage of cash flows used in investing activities composed of acquisitions?",
+    "answer": "19.5"
+  },
+  {
+    "path": "data/raw_docs/0196_target_BDX_2018_page_106.pdf-1.txt",
+    "id": "BDX/2018/page_106.pdf-1",
+    "filename": "BDX/2018/page_106.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage change in the losses on debt extinguishment from 2017 to 2018",
+    "answer": "78.1%"
+  },
+  {
+    "path": "data/raw_docs/0197_target_BLL_2011_page_32.pdf-2.txt",
+    "id": "BLL/2011/page_32.pdf-2",
+    "filename": "BLL/2011/page_32.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what were average net sales in millions for the three years ending in 2011?",
+    "answer": "7657.1"
+  },
+  {
+    "path": "data/raw_docs/0198_target_CAG_2007_page_73.pdf-1.txt",
+    "id": "CAG/2007/page_73.pdf-1",
+    "filename": "CAG/2007/page_73.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 44,
+    "question": "for the 3 years ended 2007 income ( loss ) from discontinued operations net of tax totaled?",
+    "answer": "108.1"
+  },
+  {
+    "path": "data/raw_docs/0199_target_DISH_2014_page_142.pdf-2.txt",
+    "id": "DISH/2014/page_142.pdf-2",
+    "filename": "DISH/2014/page_142.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what percentage of future minimum lease payments under the capital lease obligations is due in 2019?",
+    "answer": "11%"
+  },
+  {
+    "path": "data/raw_docs/0200_target_DISH_2015_page_142.pdf-2.txt",
+    "id": "DISH/2015/page_142.pdf-2",
+    "filename": "DISH/2015/page_142.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what percentage of future minimum lease payments under the capital lease obligations is due in 2020?",
+    "answer": "12%"
+  },
+  {
+    "path": "data/raw_docs/0201_target_FBHS_2017_page_46.pdf-1.txt",
+    "id": "FBHS/2017/page_46.pdf-1",
+    "filename": "FBHS/2017/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage growth in the general and administrative expense from 2015 to 2016",
+    "answer": "15.4%"
+  },
+  {
+    "path": "data/raw_docs/0202_target_FIS_2017_page_92.pdf-1.txt",
+    "id": "FIS/2017/page_92.pdf-1",
+    "filename": "FIS/2017/page_92.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what portion of the total long-term debt is reported in the current liabilities section of the balance sheet as of december 31 , 2017?",
+    "answer": "11.9%"
+  },
+  {
+    "path": "data/raw_docs/0203_target_GIS_2018_page_43.pdf-1.txt",
+    "id": "GIS/2018/page_43.pdf-1",
+    "filename": "GIS/2018/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what is the percent of the future estimated cash payments under existing contractual obligations that was due in 2019 for long-term debt",
+    "answer": "11.1%"
+  },
+  {
+    "path": "data/raw_docs/0204_target_GIS_2019_page_37.pdf-2.txt",
+    "id": "GIS/2019/page_37.pdf-2",
+    "filename": "GIS/2019/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "in 2019 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2020",
+    "answer": "10.7%"
+  },
+  {
+    "path": "data/raw_docs/0205_target_HII_2013_page_116.pdf-1.txt",
+    "id": "HII/2013/page_116.pdf-1",
+    "filename": "HII/2013/page_116.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 44,
+    "question": "for the year ended december 31 2013 , what was the net margin for the 2nd qtr",
+    "answer": "6.9%"
+  },
+  {
+    "path": "data/raw_docs/0206_target_LMT_2006_page_39.pdf-1.txt",
+    "id": "LMT/2006/page_39.pdf-1",
+    "filename": "LMT/2006/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage change in the net earnings from 2005 to 2006",
+    "answer": "38.6%"
+  },
+  {
+    "path": "data/raw_docs/0207_target_LMT_2007_page_39.pdf-2.txt",
+    "id": "LMT/2007/page_39.pdf-2",
+    "filename": "LMT/2007/page_39.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percentage growth in net earnings from 2003 to 2004",
+    "answer": "20.2%"
+  },
+  {
+    "path": "data/raw_docs/0208_target_LMT_2012_page_46.pdf-4.txt",
+    "id": "LMT/2012/page_46.pdf-4",
+    "filename": "LMT/2012/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the ratio of the mst 2019 change in net sales compared to msf from 2010 to 2011",
+    "answer": "-0.58"
+  },
+  {
+    "path": "data/raw_docs/0209_target_LMT_2013_page_49.pdf-1.txt",
+    "id": "LMT/2013/page_49.pdf-1",
+    "filename": "LMT/2013/page_49.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what were average net sales for space systems from 2011 to 2013 in millions?",
+    "answer": "8155"
+  },
+  {
+    "path": "data/raw_docs/0210_target_LMT_2014_page_49.pdf-2.txt",
+    "id": "LMT/2014/page_49.pdf-2",
+    "filename": "LMT/2014/page_49.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percent of the net sales decline in 2013 attributable to the in part to the various integrated warfare systems and sensors programs - for the naval system lower volume",
+    "answer": "45.8%"
+  },
+  {
+    "path": "data/raw_docs/0211_target_LMT_2014_page_50.pdf-3.txt",
+    "id": "LMT/2014/page_50.pdf-3",
+    "filename": "LMT/2014/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the difference in operating margin between 2012 and 2013?",
+    "answer": ".1%"
+  },
+  {
+    "path": "data/raw_docs/0212_target_LMT_2015_page_56.pdf-4.txt",
+    "id": "LMT/2015/page_56.pdf-4",
+    "filename": "LMT/2015/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was average net sales for space systems in millions from 2013 to 2015?",
+    "answer": "9198"
+  },
+  {
+    "path": "data/raw_docs/0213_target_PPG_2005_page_24.pdf-2.txt",
+    "id": "PPG/2005/page_24.pdf-2",
+    "filename": "PPG/2005/page_24.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what would 2004 sales have been in the glass segment without the positive effects of foreign currency translation , in millions?",
+    "answer": "2107"
+  },
+  {
+    "path": "data/raw_docs/0214_target_PPG_2018_page_20.pdf-2.txt",
+    "id": "PPG/2018/page_20.pdf-2",
+    "filename": "PPG/2018/page_20.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the change in millions of research and development costs including depreciation of research facilities from 2017 to 201?",
+    "answer": "-8"
+  },
+  {
+    "path": "data/raw_docs/0215_target_SNA_2012_page_54.pdf-1.txt",
+    "id": "SNA/2012/page_54.pdf-1",
+    "filename": "SNA/2012/page_54.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what is the percentage change in working capital in 2012 relative to 2011?",
+    "answer": "14.0%"
+  },
+  {
+    "path": "data/raw_docs/0216_target_SNA_2012_page_82.pdf-1.txt",
+    "id": "SNA/2012/page_82.pdf-1",
+    "filename": "SNA/2012/page_82.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percent of income taxes as part of the the total other accrued liabilities in 2012",
+    "answer": "7.91%"
+  },
+  {
+    "path": "data/raw_docs/0217_target_SNA_2013_page_83.pdf-1.txt",
+    "id": "SNA/2013/page_83.pdf-1",
+    "filename": "SNA/2013/page_83.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what is the difference between income taxes paid and income tax expense for 2013 , ( in millions ) ?",
+    "answer": "-11.9"
+  },
+  {
+    "path": "data/raw_docs/0218_target_UA_2011_page_43.pdf-2.txt",
+    "id": "UA/2011/page_43.pdf-2",
+    "filename": "UA/2011/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what was the percent of the north america to the total revenues",
+    "answer": "93.4%"
+  },
+  {
+    "path": "data/raw_docs/0219_target_UAA_2016_page_52.pdf-1.txt",
+    "id": "UAA/2016/page_52.pdf-1",
+    "filename": "UAA/2016/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what percent of total operating income was asia-pacific in 2015?",
+    "answer": "9%"
+  },
+  {
+    "path": "data/raw_docs/0220_target_UAA_2018_page_40.pdf-2.txt",
+    "id": "UAA/2018/page_40.pdf-2",
+    "filename": "UAA/2018/page_40.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what portion of the net revenue is generated by footwear segment in 2018?",
+    "answer": "20.5%"
+  },
+  {
+    "path": "data/raw_docs/0221_target_ZBH_2002_page_32.pdf-2.txt",
+    "id": "ZBH/2002/page_32.pdf-2",
+    "filename": "ZBH/2002/page_32.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 44,
+    "question": "what percent of total contractual obligations is comprised of short-term debt?",
+    "answer": "72%"
+  },
+  {
+    "path": "data/raw_docs/0222_target_ZBH_2007_page_67.pdf-2.txt",
+    "id": "ZBH/2007/page_67.pdf-2",
+    "filename": "ZBH/2007/page_67.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 44,
+    "question": "what is the percent change in total acquisition integration and other expenses from 2006 to 2007?",
+    "answer": "313%"
+  },
+  {
+    "path": "data/raw_docs/0223_target_AAL_2018_page_13.pdf-2.txt",
+    "id": "AAL/2018/page_13.pdf-2",
+    "filename": "AAL/2018/page_13.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what was the total operating expenses in 2018 in millions",
+    "answer": "41932"
+  },
+  {
+    "path": "data/raw_docs/0224_target_AAPL_2014_page_67.pdf-4.txt",
+    "id": "AAPL/2014/page_67.pdf-4",
+    "filename": "AAPL/2014/page_67.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what was the change between september 27 , 2014 and september 28 , 2013 of the company 2019s cash , cash equivalents and marketable securities held by foreign subsidiaries based in u.s . dollar-denominated holdings , in billions?",
+    "answer": "25.8"
+  },
+  {
+    "path": "data/raw_docs/0225_target_ADBE_2018_page_71.pdf-2.txt",
+    "id": "ADBE/2018/page_71.pdf-2",
+    "filename": "ADBE/2018/page_71.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what is the estimated yearly amortization expense related to trademarks?",
+    "answer": "36500"
+  },
+  {
+    "path": "data/raw_docs/0226_target_APD_2014_page_72.pdf-1.txt",
+    "id": "APD/2014/page_72.pdf-1",
+    "filename": "APD/2014/page_72.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "considering the expenses of the 2013 charge , what were the impact of the severance and other benefits on the total value?",
+    "answer": "31.04%"
+  },
+  {
+    "path": "data/raw_docs/0227_target_AWK_2015_page_109.pdf-4.txt",
+    "id": "AWK/2015/page_109.pdf-4",
+    "filename": "AWK/2015/page_109.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "what was the operating income in 2014",
+    "answer": "-6"
+  },
+  {
+    "path": "data/raw_docs/0228_target_AWK_2018_page_142.pdf-3.txt",
+    "id": "AWK/2018/page_142.pdf-3",
+    "filename": "AWK/2018/page_142.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "by how much did the unrecovered balance of project costs incurred decrease from 2017 to 2018?",
+    "answer": "4.5%"
+  },
+  {
+    "path": "data/raw_docs/0229_target_BKR_2017_page_56.pdf-1.txt",
+    "id": "BKR/2017/page_56.pdf-1",
+    "filename": "BKR/2017/page_56.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what is the cash from operating activities in 2017 as a percentage of cash and equivalents in 2017?",
+    "answer": "156%"
+  },
+  {
+    "path": "data/raw_docs/0230_target_ETR_2013_page_15.pdf-1.txt",
+    "id": "ETR/2013/page_15.pdf-1",
+    "filename": "ETR/2013/page_15.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what are the nuclear fuel expenses as a percentage of the decrease in net revenue from 2012 to 2013?",
+    "answer": "38.5%"
+  },
+  {
+    "path": "data/raw_docs/0231_target_ETR_2017_page_20.pdf-3.txt",
+    "id": "ETR/2017/page_20.pdf-3",
+    "filename": "ETR/2017/page_20.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "what are the nuclear fuel expenses as a percentage of 2017 net revenue?",
+    "answer": "7.35%"
+  },
+  {
+    "path": "data/raw_docs/0232_target_GIS_2019_page_75.pdf-1.txt",
+    "id": "GIS/2019/page_75.pdf-1",
+    "filename": "GIS/2019/page_75.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what was the average net loss on commodity positions reclassified from unallocated corporate items to segment operating profit from 2017 to 2019",
+    "answer": "17.8"
+  },
+  {
+    "path": "data/raw_docs/0233_target_GS_2016_page_70.pdf-1.txt",
+    "id": "GS/2016/page_70.pdf-1",
+    "filename": "GS/2016/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what is the net change in the number of staff in 2016?",
+    "answer": "-2400"
+  },
+  {
+    "path": "data/raw_docs/0234_target_HII_2011_page_69.pdf-2.txt",
+    "id": "HII/2011/page_69.pdf-2",
+    "filename": "HII/2011/page_69.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "what was the percentage change of the net cash provided by ( used in ) operating activities from 2009 to 2010",
+    "answer": "507%"
+  },
+  {
+    "path": "data/raw_docs/0235_target_HUM_2004_page_78.pdf-2.txt",
+    "id": "HUM/2004/page_78.pdf-2",
+    "filename": "HUM/2004/page_78.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "what is the percentage of other current liabilities among the total liabilities?",
+    "answer": "23.30%"
+  },
+  {
+    "path": "data/raw_docs/0236_target_IP_2006_page_38.pdf-1.txt",
+    "id": "IP/2006/page_38.pdf-1",
+    "filename": "IP/2006/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2006 due in 2007 is attributable to total debt repayments?",
+    "answer": "22%"
+  },
+  {
+    "path": "data/raw_docs/0237_target_JPM_2014_page_70.pdf-2.txt",
+    "id": "JPM/2014/page_70.pdf-2",
+    "filename": "JPM/2014/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what percentage of total net revenue was due to net interest income in 2014?",
+    "answer": "46%"
+  },
+  {
+    "path": "data/raw_docs/0238_target_MSI_2009_page_69.pdf-4.txt",
+    "id": "MSI/2009/page_69.pdf-4",
+    "filename": "MSI/2009/page_69.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "in 2007 what was the ratio of the segment net sales to the operating earnings",
+    "answer": "in 2007 what was the ratio of the segment net sales to the operating earnings"
+  },
+  {
+    "path": "data/raw_docs/0239_target_PPG_2016_page_42.pdf-1.txt",
+    "id": "PPG/2016/page_42.pdf-1",
+    "filename": "PPG/2016/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "are r&d expenses greater than advertising costs in 2016?\\\\n",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0240_target_RSG_2014_page_73.pdf-1.txt",
+    "id": "RSG/2014/page_73.pdf-1",
+    "filename": "RSG/2014/page_73.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 43,
+    "question": "in 2014 what was the ratio of the cash provided by operating activities to the free cash flow",
+    "answer": "2.2"
+  },
+  {
+    "path": "data/raw_docs/0241_target_UA_2015_page_43.pdf-1.txt",
+    "id": "UA/2015/page_43.pdf-1",
+    "filename": "UA/2015/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "in 2015 what was the percent of the north america to the total net revenues",
+    "answer": "87.2%"
+  },
+  {
+    "path": "data/raw_docs/0242_target_WRK_2018_page_53.pdf-4.txt",
+    "id": "WRK/2018/page_53.pdf-4",
+    "filename": "WRK/2018/page_53.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 43,
+    "question": "what percent of the increase in net cash from operations between 2016 and 2017 was due to working capital changes?",
+    "answer": "52.62%"
+  },
+  {
+    "path": "data/raw_docs/0243_target_AAPL_2003_page_24.pdf-1.txt",
+    "id": "AAPL/2003/page_24.pdf-1",
+    "filename": "AAPL/2003/page_24.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what were capital expenditures associated with the retail segment since its inception , exclusive of the amount incurred during 2003 , in millions?",
+    "answer": "198"
+  },
+  {
+    "path": "data/raw_docs/0244_target_AAPL_2004_page_36.pdf-2.txt",
+    "id": "AAPL/2004/page_36.pdf-2",
+    "filename": "AAPL/2004/page_36.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the gross margin decline in fiscal 2004 from 2003?",
+    "answer": ".2"
+  },
+  {
+    "path": "data/raw_docs/0245_target_AAPL_2005_page_38.pdf-2.txt",
+    "id": "AAPL/2005/page_38.pdf-2",
+    "filename": "AAPL/2005/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the largest gross margin in millions dollars over the three year period?",
+    "answer": "4043"
+  },
+  {
+    "path": "data/raw_docs/0246_target_AMT_2014_page_88.pdf-1.txt",
+    "id": "AMT/2014/page_88.pdf-1",
+    "filename": "AMT/2014/page_88.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "assuming a midpoint interest rate in the range , what would be the annual interest expense on interest rate swap agreements based on the notional amounts , in millions?",
+    "answer": "5.4"
+  },
+  {
+    "path": "data/raw_docs/0247_target_AON_2010_page_55.pdf-1.txt",
+    "id": "AON/2010/page_55.pdf-1",
+    "filename": "AON/2010/page_55.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "if hr solutions generated 25% ( 25 % ) of total revenues , what are the total revenue for aon in 2010 , ( in millions ) ?",
+    "answer": "8444.0"
+  },
+  {
+    "path": "data/raw_docs/0248_target_AON_2014_page_47.pdf-4.txt",
+    "id": "AON/2014/page_47.pdf-4",
+    "filename": "AON/2014/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "if the hr solutions segment generated 35% ( 35 % ) of the consolidated revenue , what would be the total revenue for 2014 , ( in millions ) ?",
+    "answer": "12182.9"
+  },
+  {
+    "path": "data/raw_docs/0249_target_BLL_2010_page_90.pdf-1.txt",
+    "id": "BLL/2010/page_90.pdf-1",
+    "filename": "BLL/2010/page_90.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "for 2010 , foreign exchange contracts were what portion of the reclassification to ordinary income?",
+    "answer": "17%"
+  },
+  {
+    "path": "data/raw_docs/0250_target_C_2009_page_38.pdf-1.txt",
+    "id": "C/2009/page_38.pdf-1",
+    "filename": "C/2009/page_38.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "what was the revenues , net of interest expense in billions in 2008 reflecting the overall difficult market conditions .",
+    "answer": "19.6"
+  },
+  {
+    "path": "data/raw_docs/0251_target_C_2010_page_226.pdf-1.txt",
+    "id": "C/2010/page_226.pdf-1",
+    "filename": "C/2010/page_226.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the ratio of the goodwill for north america regional consumer banking to emea regional consumer banking",
+    "answer": "7.5"
+  },
+  {
+    "path": "data/raw_docs/0252_target_CAG_2007_page_41.pdf-2.txt",
+    "id": "CAG/2007/page_41.pdf-2",
+    "filename": "CAG/2007/page_41.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total net sales where comprised of food and ingredients in 2006?",
+    "answer": "28%"
+  },
+  {
+    "path": "data/raw_docs/0253_target_CAG_2007_page_42.pdf-1.txt",
+    "id": "CAG/2007/page_42.pdf-1",
+    "filename": "CAG/2007/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total gross profit was due to food and ingredients in fiscal 2005?",
+    "answer": "18%"
+  },
+  {
+    "path": "data/raw_docs/0254_target_DISH_2011_page_130.pdf-2.txt",
+    "id": "DISH/2011/page_130.pdf-2",
+    "filename": "DISH/2011/page_130.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total future minimum lease payments under the capital lease obligation is due in 2016?",
+    "answer": "11%"
+  },
+  {
+    "path": "data/raw_docs/0255_target_EOG_2018_page_89.pdf-1.txt",
+    "id": "EOG/2018/page_89.pdf-1",
+    "filename": "EOG/2018/page_89.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the increase observed in the liabilities incurred during 2017 and 2018?",
+    "answer": "44.35%"
+  },
+  {
+    "path": "data/raw_docs/0256_target_FIS_2012_page_46.pdf-3.txt",
+    "id": "FIS/2012/page_46.pdf-3",
+    "filename": "FIS/2012/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what portion of the total contractual obligations are related to long-term debt?",
+    "answer": "71.9%"
+  },
+  {
+    "path": "data/raw_docs/0257_target_GPN_2009_page_70.pdf-1.txt",
+    "id": "GPN/2009/page_70.pdf-1",
+    "filename": "GPN/2009/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the average yearly amortization expense related to contract-based intangible assets , ( in thousands ) ?",
+    "answer": "103.1"
+  },
+  {
+    "path": "data/raw_docs/0258_target_HII_2015_page_121.pdf-2.txt",
+    "id": "HII/2015/page_121.pdf-2",
+    "filename": "HII/2015/page_121.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability"
+    ],
+    "score": 42,
+    "question": "what is the net income margin in the q3 of 2014?",
+    "answer": "5.6%"
+  },
+  {
+    "path": "data/raw_docs/0259_target_HUM_2012_page_109.pdf-2.txt",
+    "id": "HUM/2012/page_109.pdf-2",
+    "filename": "HUM/2012/page_109.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the working capital of metropolitan?",
+    "answer": "95"
+  },
+  {
+    "path": "data/raw_docs/0260_target_HWM_2015_page_87.pdf-1.txt",
+    "id": "HWM/2015/page_87.pdf-1",
+    "filename": "HWM/2015/page_87.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the percentual reduction of intersegment sales concerning the total sales during 2013 and 2014?",
+    "answer": "4.58%"
+  },
+  {
+    "path": "data/raw_docs/0261_target_INTC_2013_page_47.pdf-4.txt",
+    "id": "INTC/2013/page_47.pdf-4",
+    "filename": "INTC/2013/page_47.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "in 2013 what was the percent of the net cash used for investing activities to the net cash provided by operating activities",
+    "answer": "86.9%"
+  },
+  {
+    "path": "data/raw_docs/0262_target_INTC_2017_page_46.pdf-2.txt",
+    "id": "INTC/2017/page_46.pdf-2",
+    "filename": "INTC/2017/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total contractual obligations do long-term debt obligations make up as of december 30 2017?",
+    "answer": "64%"
+  },
+  {
+    "path": "data/raw_docs/0263_target_INTC_2018_page_50.pdf-4.txt",
+    "id": "INTC/2018/page_50.pdf-4",
+    "filename": "INTC/2018/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total contractual obligations as of december 29 , 2018 are due to long-term debt obligations?",
+    "answer": "67%"
+  },
+  {
+    "path": "data/raw_docs/0264_target_LMT_2014_page_45.pdf-2.txt",
+    "id": "LMT/2014/page_45.pdf-2",
+    "filename": "LMT/2014/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the ratio of the increase in the net sales to the operating profit",
+    "answer": "21.54"
+  },
+  {
+    "path": "data/raw_docs/0265_target_LMT_2016_page_85.pdf-2.txt",
+    "id": "LMT/2016/page_85.pdf-2",
+    "filename": "LMT/2016/page_85.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "what is the net income margin for 2015?",
+    "answer": "7.8%"
+  },
+  {
+    "path": "data/raw_docs/0266_target_MMM_2015_page_50.pdf-1.txt",
+    "id": "MMM/2015/page_50.pdf-1",
+    "filename": "MMM/2015/page_50.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the percent of the total interest on long-term debt to the total contractual cash obligations",
+    "answer": "15.2%"
+  },
+  {
+    "path": "data/raw_docs/0267_target_MRO_2003_page_101.pdf-2.txt",
+    "id": "MRO/2003/page_101.pdf-2",
+    "filename": "MRO/2003/page_101.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "what are the average asset retirement obligations as of january 1 2002 and 2003 in millions?",
+    "answer": "327.5"
+  },
+  {
+    "path": "data/raw_docs/0268_target_MRO_2014_page_55.pdf-3.txt",
+    "id": "MRO/2014/page_55.pdf-3",
+    "filename": "MRO/2014/page_55.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage as of december 31 , 2014 liquidity consisted of cash and cash equivalents?",
+    "answer": "49.0%"
+  },
+  {
+    "path": "data/raw_docs/0269_target_MS_2017_page_75.pdf-2.txt",
+    "id": "MS/2017/page_75.pdf-2",
+    "filename": "MS/2017/page_75.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total payments due in 2019-2020 are time deposits?",
+    "answer": "4%"
+  },
+  {
+    "path": "data/raw_docs/0270_target_RSG_2010_page_114.pdf-1.txt",
+    "id": "RSG/2010/page_114.pdf-1",
+    "filename": "RSG/2010/page_114.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "for the year ended december 31 2008 what was the net profit margin",
+    "answer": "3.1%"
+  },
+  {
+    "path": "data/raw_docs/0271_target_STT_2006_page_95.pdf-3.txt",
+    "id": "STT/2006/page_95.pdf-3",
+    "filename": "STT/2006/page_95.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percent did minimum pension liability increase between 2004 and 2006?",
+    "answer": "615.4%"
+  },
+  {
+    "path": "data/raw_docs/0272_target_SWKS_2011_page_82.pdf-1.txt",
+    "id": "SWKS/2011/page_82.pdf-1",
+    "filename": "SWKS/2011/page_82.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "what was the percent of the total contractual payment obligations that was associated with operating lease obligations",
+    "answer": "20.2%"
+  },
+  {
+    "path": "data/raw_docs/0273_target_UA_2007_page_42.pdf-2.txt",
+    "id": "UA/2007/page_42.pdf-2",
+    "filename": "UA/2007/page_42.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 42,
+    "question": "in 2006 what was the percent of the total net revenues by product category from men",
+    "answer": "59.4%"
+  },
+  {
+    "path": "data/raw_docs/0274_target_UNP_2009_page_26.pdf-2.txt",
+    "id": "UNP/2009/page_26.pdf-2",
+    "filename": "UNP/2009/page_26.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the change in total revenue in millions from 2007 to 2008?",
+    "answer": "1687"
+  },
+  {
+    "path": "data/raw_docs/0275_target_UNP_2010_page_55.pdf-2.txt",
+    "id": "UNP/2010/page_55.pdf-2",
+    "filename": "UNP/2010/page_55.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "in 2010 what was the total revenues per mile",
+    "answer": "53.1"
+  },
+  {
+    "path": "data/raw_docs/0276_target_UNP_2013_page_25.pdf-1.txt",
+    "id": "UNP/2013/page_25.pdf-1",
+    "filename": "UNP/2013/page_25.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "in 2013 what was the percent of the operating revenues that was attributable to other revenues",
+    "answer": "5.8%"
+  },
+  {
+    "path": "data/raw_docs/0277_target_UNP_2014_page_35.pdf-2.txt",
+    "id": "UNP/2014/page_35.pdf-2",
+    "filename": "UNP/2014/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 42,
+    "question": "what was the cost per car for the buyout of locomotives in 2012?",
+    "answer": "454545"
+  },
+  {
+    "path": "data/raw_docs/0278_target_UPS_2005_page_43.pdf-2.txt",
+    "id": "UPS/2005/page_43.pdf-2",
+    "filename": "UPS/2005/page_43.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what percentage of total contractual obligations and commitments as of december 31 , 2005 , are total debt principal?",
+    "answer": "33%"
+  },
+  {
+    "path": "data/raw_docs/0279_target_ZBH_2003_page_40.pdf-2.txt",
+    "id": "ZBH/2003/page_40.pdf-2",
+    "filename": "ZBH/2003/page_40.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what was the difference in operating profit for europe as a percentage of net sales between 2001 and 2003?",
+    "answer": "6.8%"
+  },
+  {
+    "path": "data/raw_docs/0280_target_ZBH_2008_page_70.pdf-2.txt",
+    "id": "ZBH/2008/page_70.pdf-2",
+    "filename": "ZBH/2008/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 42,
+    "question": "what is the sale of the former centerpulse austin land and facilities as a percentage of the gain on disposition adjustment or impairment of acquired assets and obligations in 2006?",
+    "answer": "26.6%"
+  },
+  {
+    "path": "data/raw_docs/0281_target_AAL_2015_page_187.pdf-2.txt",
+    "id": "AAL/2015/page_187.pdf-2",
+    "filename": "AAL/2015/page_187.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what is the net income margin in 2013?",
+    "answer": "6.6%"
+  },
+  {
+    "path": "data/raw_docs/0282_target_AES_2003_page_93.pdf-1.txt",
+    "id": "AES/2003/page_93.pdf-1",
+    "filename": "AES/2003/page_93.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the difference in millions in liabilities related to asset retirement obligations between 2003 and 2003?",
+    "answer": "14"
+  },
+  {
+    "path": "data/raw_docs/0283_target_AMT_2005_page_85.pdf-1.txt",
+    "id": "AMT/2005/page_85.pdf-1",
+    "filename": "AMT/2005/page_85.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the increase in long-term debt between 2004 and 2005 in thousands?",
+    "answer": "296048"
+  },
+  {
+    "path": "data/raw_docs/0284_target_AON_2018_page_84.pdf-2.txt",
+    "id": "AON/2018/page_84.pdf-2",
+    "filename": "AON/2018/page_84.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what is the difference between the statutory tax rate and the effective tax rate for international operations in 2018?",
+    "answer": "17.2%"
+  },
+  {
+    "path": "data/raw_docs/0285_target_APTV_2014_page_46.pdf-2.txt",
+    "id": "APTV/2014/page_46.pdf-2",
+    "filename": "APTV/2014/page_46.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what percentage of major manufacturing sites are in asia pacific?",
+    "answer": "26%"
+  },
+  {
+    "path": "data/raw_docs/0286_target_BLL_2006_page_94.pdf-2.txt",
+    "id": "BLL/2006/page_94.pdf-2",
+    "filename": "BLL/2006/page_94.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what is the unrealized gain ( in millions ) on the hedges of long-term debt for 2006?",
+    "answer": "2.5"
+  },
+  {
+    "path": "data/raw_docs/0287_target_BLL_2010_page_37.pdf-3.txt",
+    "id": "BLL/2010/page_37.pdf-3",
+    "filename": "BLL/2010/page_37.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2009 and 2010?",
+    "answer": "-8%"
+  },
+  {
+    "path": "data/raw_docs/0288_target_CAG_2008_page_35.pdf-2.txt",
+    "id": "CAG/2008/page_35.pdf-2",
+    "filename": "CAG/2008/page_35.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what percent of total gross profit in fiscal 2008 was contributed by consumer foods?",
+    "answer": "66%"
+  },
+  {
+    "path": "data/raw_docs/0289_target_DG_2009_page_87.pdf-2.txt",
+    "id": "DG/2009/page_87.pdf-2",
+    "filename": "DG/2009/page_87.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "how much of the purchase price was allocated to intangibles?",
+    "answer": "5735201"
+  },
+  {
+    "path": "data/raw_docs/0290_target_DRE_2002_page_18.pdf-2.txt",
+    "id": "DRE/2002/page_18.pdf-2",
+    "filename": "DRE/2002/page_18.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "in 2002 what was the percent of the company total future amortization and maturities of indebtedness associated with leasing costs",
+    "answer": "30.3%"
+  },
+  {
+    "path": "data/raw_docs/0291_target_DRE_2012_page_31.pdf-1.txt",
+    "id": "DRE/2012/page_31.pdf-1",
+    "filename": "DRE/2012/page_31.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the percentage change in the general and administrative expenses in 2012",
+    "answer": "7.7%"
+  },
+  {
+    "path": "data/raw_docs/0292_target_DRE_2016_page_64.pdf-1.txt",
+    "id": "DRE/2016/page_64.pdf-1",
+    "filename": "DRE/2016/page_64.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the percent of the total contractual obligations that was associated with long-term debt that was due in 2017",
+    "answer": "5.8%"
+  },
+  {
+    "path": "data/raw_docs/0293_target_EW_2017_page_83.pdf-2.txt",
+    "id": "EW/2017/page_83.pdf-2",
+    "filename": "EW/2017/page_83.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what are the acquisition-related costs recorded in 201cselling , general , and administrative expenses 201d as a percentage of current assets?",
+    "answer": "20.7%"
+  },
+  {
+    "path": "data/raw_docs/0294_target_FBHS_2017_page_76.pdf-2.txt",
+    "id": "FBHS/2017/page_76.pdf-2",
+    "filename": "FBHS/2017/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the percentage growth in the total long-term debt from 2016 to 2017",
+    "answer": "5.34%"
+  },
+  {
+    "path": "data/raw_docs/0295_target_GIS_2006_page_45.pdf-1.txt",
+    "id": "GIS/2006/page_45.pdf-1",
+    "filename": "GIS/2006/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what portion of the total obligations due by fiscal year 2007 are dedicated for repayment of long-term debt?",
+    "answer": "47.96%"
+  },
+  {
+    "path": "data/raw_docs/0296_target_GIS_2017_page_86.pdf-2.txt",
+    "id": "GIS/2017/page_86.pdf-2",
+    "filename": "GIS/2017/page_86.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "in 2016 what was the ratio of the net benefit recognized to the accrued interest and penalties",
+    "answer": "8.4%"
+  },
+  {
+    "path": "data/raw_docs/0297_target_GS_2014_page_40.pdf-1.txt",
+    "id": "GS/2014/page_40.pdf-1",
+    "filename": "GS/2014/page_40.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 41,
+    "question": "what is the growth rate in operating expenses in 2014?",
+    "answer": "-1.3%"
+  },
+  {
+    "path": "data/raw_docs/0298_target_GS_2018_page_70.pdf-2.txt",
+    "id": "GS/2018/page_70.pdf-2",
+    "filename": "GS/2018/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs"
+    ],
+    "score": 41,
+    "question": "what is the growth rate in operating expenses in 2017?",
+    "answer": "3.1%"
+  },
+  {
+    "path": "data/raw_docs/0299_target_HII_2011_page_100.pdf-4.txt",
+    "id": "HII/2011/page_100.pdf-4",
+    "filename": "HII/2011/page_100.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "how is the cash flow statement from financing activities affected by the change in the balance of the long-term debt from 2010 to 2011?",
+    "answer": "1736"
+  },
+  {
+    "path": "data/raw_docs/0300_target_HII_2011_page_72.pdf-3.txt",
+    "id": "HII/2011/page_72.pdf-3",
+    "filename": "HII/2011/page_72.pdf",
+    "role": "target",
+    "topics": [
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what portion of the long-term debt is included in the section of current liabilities on the balance sheet as of december 31 , 2012?",
+    "answer": "7.0%"
+  },
+  {
+    "path": "data/raw_docs/0301_target_ILMN_2008_page_87.pdf-1.txt",
+    "id": "ILMN/2008/page_87.pdf-1",
+    "filename": "ILMN/2008/page_87.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what percentage of total revenue in 2008 came from the asia-pacific region?",
+    "answer": "13%"
+  },
+  {
+    "path": "data/raw_docs/0302_target_INTC_2017_page_45.pdf-4.txt",
+    "id": "INTC/2017/page_45.pdf-4",
+    "filename": "INTC/2017/page_45.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "as of december 31 2017 what was percent of the net cash used for investing activities to the net cash provided by operating activities",
+    "answer": "71.3%"
+  },
+  {
+    "path": "data/raw_docs/0303_target_IP_2005_page_31.pdf-3.txt",
+    "id": "IP/2005/page_31.pdf-3",
+    "filename": "IP/2005/page_31.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the ratio total amount of proceeds from the sales of business entities for european distribution and decorative products in 2004 to 2003",
+    "answer": "0.73"
+  },
+  {
+    "path": "data/raw_docs/0304_target_IP_2006_page_34.pdf-3.txt",
+    "id": "IP/2006/page_34.pdf-3",
+    "filename": "IP/2006/page_34.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the specialty businesses and other profit margin in 2004",
+    "answer": "3.4%"
+  },
+  {
+    "path": "data/raw_docs/0305_target_IP_2007_page_34.pdf-1.txt",
+    "id": "IP/2007/page_34.pdf-1",
+    "filename": "IP/2007/page_34.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the specialty business profit margin in 2006",
+    "answer": "6.52%"
+  },
+  {
+    "path": "data/raw_docs/0306_target_LKQ_2010_page_76.pdf-1.txt",
+    "id": "LKQ/2010/page_76.pdf-1",
+    "filename": "LKQ/2010/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the ratio of the accounts payable and accrued liabilities in 2010 compared to 2009",
+    "answer": "0.72"
+  },
+  {
+    "path": "data/raw_docs/0307_target_LMT_2006_page_54.pdf-1.txt",
+    "id": "LMT/2006/page_54.pdf-1",
+    "filename": "LMT/2006/page_54.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what were average net sales for space systems from 2004 to 2006 , in millions?",
+    "answer": "7034"
+  },
+  {
+    "path": "data/raw_docs/0308_target_MAR_2005_page_52.pdf-1.txt",
+    "id": "MAR/2005/page_52.pdf-1",
+    "filename": "MAR/2005/page_52.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what is the potential gain if the notes and other long-term assets had been sold at the end of 2005?",
+    "answer": "38"
+  },
+  {
+    "path": "data/raw_docs/0309_target_MSI_2007_page_70.pdf-1.txt",
+    "id": "MSI/2007/page_70.pdf-1",
+    "filename": "MSI/2007/page_70.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the average segment net sales from 2005 to 2007 in millions",
+    "answer": "6055.7"
+  },
+  {
+    "path": "data/raw_docs/0310_target_MSI_2008_page_71.pdf-1.txt",
+    "id": "MSI/2008/page_71.pdf-1",
+    "filename": "MSI/2008/page_71.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the average segment net sales from 2006 to 2008",
+    "answer": "10062"
+  },
+  {
+    "path": "data/raw_docs/0311_target_MSI_2008_page_73.pdf-3.txt",
+    "id": "MSI/2008/page_73.pdf-3",
+    "filename": "MSI/2008/page_73.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was the efficiently , in a percent , of converting segmented sales to operating earnings for 2006?",
+    "answer": "17.7% of the segmented sales are converted into operating earnings ."
+  },
+  {
+    "path": "data/raw_docs/0312_target_PKG_2005_page_27.pdf-1.txt",
+    "id": "PKG/2005/page_27.pdf-1",
+    "filename": "PKG/2005/page_27.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what was total interest expense in millions in 2005 and 2004?",
+    "answer": "57.7"
+  },
+  {
+    "path": "data/raw_docs/0313_target_PNC_2007_page_83.pdf-1.txt",
+    "id": "PNC/2007/page_83.pdf-1",
+    "filename": "PNC/2007/page_83.pdf",
+    "role": "target",
+    "topics": [
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "in millions , what were total adjustment to arrive at pro forma net income?",
+    "answer": "-6"
+  },
+  {
+    "path": "data/raw_docs/0314_target_PPG_2012_page_76.pdf-2.txt",
+    "id": "PPG/2012/page_76.pdf-2",
+    "filename": "PPG/2012/page_76.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what is the cumulative three year return on net sales for discontinued operations?",
+    "answer": "19%"
+  },
+  {
+    "path": "data/raw_docs/0315_target_REGN_2010_page_72.pdf-3.txt",
+    "id": "REGN/2010/page_72.pdf-3",
+    "filename": "REGN/2010/page_72.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs"
+    ],
+    "score": 41,
+    "question": "what was the percentage change in research and development costs related to arcalyst ae from 2008 to 2009?",
+    "answer": "73%"
+  },
+  {
+    "path": "data/raw_docs/0316_target_RL_2017_page_9.pdf-2.txt",
+    "id": "RL/2017/page_9.pdf-2",
+    "filename": "RL/2017/page_9.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "profitability",
+      "segments_geography"
+    ],
+    "score": 41,
+    "question": "what percentage of wholesale doors as of april 1 , 2017 where in the asia segment?",
+    "answer": "1%"
+  },
+  {
+    "path": "data/raw_docs/0317_target_RSG_2009_page_78.pdf-1.txt",
+    "id": "RSG/2009/page_78.pdf-1",
+    "filename": "RSG/2009/page_78.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the change in the free cash flow from 2008 to 2009 in millions",
+    "answer": "468.5"
+  },
+  {
+    "path": "data/raw_docs/0318_target_RSG_2013_page_69.pdf-2.txt",
+    "id": "RSG/2013/page_69.pdf-2",
+    "filename": "RSG/2013/page_69.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the percent of the growth in the free cash flow from 2012 to 2013",
+    "answer": "8.2%"
+  },
+  {
+    "path": "data/raw_docs/0319_target_RSG_2015_page_75.pdf-2.txt",
+    "id": "RSG/2015/page_75.pdf-2",
+    "filename": "RSG/2015/page_75.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what was the percentage change in the free cash flow from 2014 to 2015",
+    "answer": "7.4%"
+  },
+  {
+    "path": "data/raw_docs/0320_target_RSG_2017_page_74.pdf-1.txt",
+    "id": "RSG/2017/page_74.pdf-1",
+    "filename": "RSG/2017/page_74.pdf",
+    "role": "target",
+    "topics": [
+      "revenue_sales",
+      "expenses_costs",
+      "cash_flow_liquidity",
+      "debt_liabilities"
+    ],
+    "score": 41,
+    "question": "what is the percent change in free cash flow from 2015 to 2016",
+    "answer": "23.1%"
+  },
+  {
+    "path": "data/raw_docs/0001_distractor_AAPL_2006_page_131.pdf-2.txt",
+    "id": "AAPL/2006/page_131.pdf-2",
+    "filename": "AAPL/2006/page_131.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "counting indirect shares , how many shares would arthur d . levinson own in total?",
+    "answer": "364400"
+  },
+  {
+    "path": "data/raw_docs/0002_distractor_AAPL_2007_page_117.pdf-1.txt",
+    "id": "AAPL/2007/page_117.pdf-1",
+    "filename": "AAPL/2007/page_117.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "if rsus vest , what would be the total share ownership be for all current executive officers and directors?",
+    "answer": "10102396"
+  },
+  {
+    "path": "data/raw_docs/0003_distractor_CME_2010_page_42.pdf-1.txt",
+    "id": "CME/2010/page_42.pdf-1",
+    "filename": "CME/2010/page_42.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "for the chicago headquarters lease , assuming the two options to extend the term are exercised , what is the last year the space can be leased?",
+    "answer": ""
+  },
+  {
+    "path": "data/raw_docs/0004_distractor_DISCA_2009_page_149.pdf-1.txt",
+    "id": "DISCA/2009/page_149.pdf-1",
+    "filename": "DISCA/2009/page_149.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what is the size difference between the senior unsecured note amounts between those under the 2001 note purchase agreement and those under the 2002 note purchase agreement?",
+    "answer": "410000000"
+  },
+  {
+    "path": "data/raw_docs/0005_distractor_ETR_2008_page_441.pdf-2.txt",
+    "id": "ETR/2008/page_441.pdf-2",
+    "filename": "ETR/2008/page_441.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what is the total value of stock options for j . wayne leonard , in millions?",
+    "answer": "18.9"
+  },
+  {
+    "path": "data/raw_docs/0006_distractor_ILMN_2007_page_84.pdf-2.txt",
+    "id": "ILMN/2007/page_84.pdf-2",
+    "filename": "ILMN/2007/page_84.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what is the total value of granted options in 2006 , in millions?",
+    "answer": "71.4"
+  },
+  {
+    "path": "data/raw_docs/0007_distractor_MMM_2007_page_16.pdf-1.txt",
+    "id": "MMM/2007/page_16.pdf-1",
+    "filename": "MMM/2007/page_16.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what was the percent of the total tumber of shares purchased that was not of the shares purchased as part of publicly announced plans or programs",
+    "answer": "2%"
+  },
+  {
+    "path": "data/raw_docs/0008_distractor_PKG_2002_page_52.pdf-2.txt",
+    "id": "PKG/2002/page_52.pdf-2",
+    "filename": "PKG/2002/page_52.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what is the total value of the balance of options as of december 31 , 2002 , in millions?",
+    "answer": "58.9"
+  },
+  {
+    "path": "data/raw_docs/0009_distractor_SLB_2003_page_57.pdf-1.txt",
+    "id": "SLB/2003/page_57.pdf-1",
+    "filename": "SLB/2003/page_57.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "the acquisition of technoguide accounted for what percentage of shares outstanding?",
+    "answer": "0.2%"
+  },
+  {
+    "path": "data/raw_docs/0010_distractor_SLB_2009_page_57.pdf-2.txt",
+    "id": "SLB/2009/page_57.pdf-2",
+    "filename": "SLB/2009/page_57.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "if shares increase in the same amount as 2008 , what is the expected balance at the end of 2009?",
+    "answer": "1196000000"
+  },
+  {
+    "path": "data/raw_docs/0011_distractor_SLG_2009_page_84.pdf-2.txt",
+    "id": "SLG/2009/page_84.pdf-2",
+    "filename": "SLG/2009/page_84.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 10,
+    "question": "what was the total value of the 1745 broadway property as of april 2007 based on the acquisition price?",
+    "answer": "1611908200"
+  },
+  {
+    "path": "data/raw_docs/0012_distractor_CME_2017_page_37.pdf-1.txt",
+    "id": "CME/2017/page_37.pdf-1",
+    "filename": "CME/2017/page_37.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 9,
+    "question": "by what percentage will the space in one north endnew york new york decrease in 2019?",
+    "answer": "-6.3%"
+  },
+  {
+    "path": "data/raw_docs/0013_distractor_ETFC_2018_page_153.pdf-2.txt",
+    "id": "ETFC/2018/page_153.pdf-2",
+    "filename": "ETFC/2018/page_153.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 9,
+    "question": "what was the ratio of the pre-tax gain on the securities transferred from held-to-maturity securities to available-for-sale securities \\\\n",
+    "answer": "0.15%"
+  },
+  {
+    "path": "data/raw_docs/0014_distractor_FIS_2007_page_33.pdf-1.txt",
+    "id": "FIS/2007/page_33.pdf-1",
+    "filename": "FIS/2007/page_33.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 9,
+    "question": "what is the total number of locations leased by fis?",
+    "answer": "136"
+  },
+  {
+    "path": "data/raw_docs/0015_distractor_C_2015_page_46.pdf-1.txt",
+    "id": "C/2015/page_46.pdf-1",
+    "filename": "C/2015/page_46.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 8,
+    "question": "what is the difference in the tier 1 capital ratio between the advanced approaches and the standardized approach at december 31 , 2015?",
+    "answer": "-.62"
+  },
+  {
+    "path": "data/raw_docs/0016_distractor_GPN_2017_page_30.pdf-1.txt",
+    "id": "GPN/2017/page_30.pdf-1",
+    "filename": "GPN/2017/page_30.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 8,
+    "question": "what is the total return if 1000000 is invested in global payments in may 31 , 2012 and liquidated in may 31 , 2015?",
+    "answer": "1467200"
+  },
+  {
+    "path": "data/raw_docs/0017_distractor_ILMN_2018_page_24.pdf-2.txt",
+    "id": "ILMN/2018/page_24.pdf-2",
+    "filename": "ILMN/2018/page_24.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 8,
+    "question": "as of december 30 , 2018 what was the percent of the other excluded lease square feet due to commencement in 2019",
+    "answer": "55.8%"
+  },
+  {
+    "path": "data/raw_docs/0018_distractor_AON_2007_page_185.pdf-1.txt",
+    "id": "AON/2007/page_185.pdf-1",
+    "filename": "AON/2007/page_185.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what is the decrease observed in the future minimum rental payments during 2008 and 2009?",
+    "answer": "42"
+  },
+  {
+    "path": "data/raw_docs/0019_distractor_C_2015_page_314.pdf-2.txt",
+    "id": "C/2015/page_314.pdf-2",
+    "filename": "C/2015/page_314.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what was the difference in percentage cumulative total return of citi common stock compared to the s&p financials for the five years ended 31-dec-2015?",
+    "answer": ""
+  },
+  {
+    "path": "data/raw_docs/0020_distractor_C_2016_page_333.pdf-3.txt",
+    "id": "C/2016/page_333.pdf-3",
+    "filename": "C/2016/page_333.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "in 2016 what was the ratio of the five-year cumulative total return for citi compared to s&p 500",
+    "answer": "1.32"
+  },
+  {
+    "path": "data/raw_docs/0021_distractor_C_2017_page_328.pdf-1.txt",
+    "id": "C/2017/page_328.pdf-1",
+    "filename": "C/2017/page_328.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what was the percentage cumulative total return for the five year period ended 31-dec-2017 of citi common stock?",
+    "answer": "93.5%"
+  },
+  {
+    "path": "data/raw_docs/0022_distractor_CME_2017_page_97.pdf-5.txt",
+    "id": "CME/2017/page_97.pdf-5",
+    "filename": "CME/2017/page_97.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what was the increase in class a common stock issued and outstanding between years , in thousands?",
+    "answer": "995"
+  },
+  {
+    "path": "data/raw_docs/0023_distractor_DISCA_2018_page_39.pdf-2.txt",
+    "id": "DISCA/2018/page_39.pdf-2",
+    "filename": "DISCA/2018/page_39.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "did the b series stock's 5 year performance beat the s&p 500?",
+    "answer": "no"
+  },
+  {
+    "path": "data/raw_docs/0024_distractor_GPN_2007_page_39.pdf-1.txt",
+    "id": "GPN/2007/page_39.pdf-1",
+    "filename": "GPN/2007/page_39.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what will be the rate of return for global payments from 2002 to 2003?",
+    "answer": "-5.8%"
+  },
+  {
+    "path": "data/raw_docs/0025_distractor_GPN_2008_page_39.pdf-3.txt",
+    "id": "GPN/2008/page_39.pdf-3",
+    "filename": "GPN/2008/page_39.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what is the roi of global payments from 2003 to 2004?",
+    "answer": "37.8%"
+  },
+  {
+    "path": "data/raw_docs/0026_distractor_ILMN_2008_page_82.pdf-1.txt",
+    "id": "ILMN/2008/page_82.pdf-1",
+    "filename": "ILMN/2008/page_82.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "during 2008 what was the share price of the warrants exercised\\\\n",
+    "answer": "7.47"
+  },
+  {
+    "path": "data/raw_docs/0027_distractor_SNA_2007_page_29.pdf-1.txt",
+    "id": "SNA/2007/page_29.pdf-1",
+    "filename": "SNA/2007/page_29.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "in 2004 what was the ratio of the snap-on incorporated to the peer group perfomance",
+    "answer": "0.86"
+  },
+  {
+    "path": "data/raw_docs/0028_distractor_SNA_2012_page_33.pdf-3.txt",
+    "id": "SNA/2012/page_33.pdf-3",
+    "filename": "SNA/2012/page_33.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what was the ratio of the snap-on 2019s performance to that of the standard & poor 2019s 500 stock index in 2012",
+    "answer": "1.72"
+  },
+  {
+    "path": "data/raw_docs/0029_distractor_SNA_2013_page_34.pdf-1.txt",
+    "id": "SNA/2013/page_34.pdf-1",
+    "filename": "SNA/2013/page_34.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "in the five-year stock performance graph what was the ratio of the of the snap-on incorporated to the peer group performance in december 31 2012",
+    "answer": "1.15"
+  },
+  {
+    "path": "data/raw_docs/0030_distractor_SNA_2018_page_33.pdf-1.txt",
+    "id": "SNA/2018/page_33.pdf-1",
+    "filename": "SNA/2018/page_33.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 7,
+    "question": "what was the percent change in the snap-on performance from 2015 to 2016",
+    "answer": "29.1%"
+  },
+  {
+    "path": "data/raw_docs/0031_distractor_ADBE_2013_page_89.pdf-1.txt",
+    "id": "ADBE/2013/page_89.pdf-1",
+    "filename": "ADBE/2013/page_89.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "based upon the achievement of goals outlined in the 2011 program , what was the difference in percentage points between the maximum % (  % ) of the target number vs . actual performance % (  % ) for the 2011 program?",
+    "answer": "20"
+  },
+  {
+    "path": "data/raw_docs/0032_distractor_AMT_2004_page_102.pdf-3.txt",
+    "id": "AMT/2004/page_102.pdf-3",
+    "filename": "AMT/2004/page_102.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "based on the black-scholes option pricing model what was the percent of the change in approximate risk-free interest rate from 2003 to 2004",
+    "answer": "5.8%"
+  },
+  {
+    "path": "data/raw_docs/0033_distractor_AMT_2005_page_109.pdf-2.txt",
+    "id": "AMT/2005/page_109.pdf-2",
+    "filename": "AMT/2005/page_109.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what was the percentage change in the stock volatility from 2003 to 2004",
+    "answer": "-6.9%"
+  },
+  {
+    "path": "data/raw_docs/0034_distractor_AMT_2007_page_98.pdf-2.txt",
+    "id": "AMT/2007/page_98.pdf-2",
+    "filename": "AMT/2007/page_98.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what portion of the unrecognized tax benefits would affect the effective tax rate if recognized as of december 31 , 2007?",
+    "answer": "38.9%"
+  },
+  {
+    "path": "data/raw_docs/0035_distractor_APD_2018_page_30.pdf-2.txt",
+    "id": "APD/2018/page_30.pdf-2",
+    "filename": "APD/2018/page_30.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what is the increase observed in the payment of dividends during 2017 and 2018?",
+    "answer": "14.55%"
+  },
+  {
+    "path": "data/raw_docs/0036_distractor_APD_2019_page_31.pdf-1.txt",
+    "id": "APD/2019/page_31.pdf-1",
+    "filename": "APD/2019/page_31.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "considering the year 2019 , what is the contribution of the first quarter in the total dividend?",
+    "answer": "24.01%"
+  },
+  {
+    "path": "data/raw_docs/0037_distractor_BLL_2010_page_28.pdf-3.txt",
+    "id": "BLL/2010/page_28.pdf-3",
+    "filename": "BLL/2010/page_28.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what is the five year total return on ball stock?",
+    "answer": "34.96"
+  },
+  {
+    "path": "data/raw_docs/0038_distractor_C_2009_page_279.pdf-2.txt",
+    "id": "C/2009/page_279.pdf-2",
+    "filename": "C/2009/page_279.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what was the ratio of cumulative total return for citigroup compared to the s&p 500 index in 2007",
+    "answer": "0.55"
+  },
+  {
+    "path": "data/raw_docs/0039_distractor_CDW_2013_page_103.pdf-2.txt",
+    "id": "CDW/2013/page_103.pdf-2",
+    "filename": "CDW/2013/page_103.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "was the weighted-average risk-free rate greater than the dividend yield?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0040_distractor_DISCA_2008_page_141.pdf-3.txt",
+    "id": "DISCA/2008/page_141.pdf-3",
+    "filename": "DISCA/2008/page_141.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what was the percentage cumulative total shareholder return on discb common stock from september 18 , 2008 to december 31 , 2008?",
+    "answer": "-21.47"
+  },
+  {
+    "path": "data/raw_docs/0041_distractor_DISCA_2012_page_54.pdf-2.txt",
+    "id": "DISCA/2012/page_54.pdf-2",
+    "filename": "DISCA/2012/page_54.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "by what percent did the c series outperform the s&p 500 over 5 years?",
+    "answer": "209%"
+  },
+  {
+    "path": "data/raw_docs/0042_distractor_HWM_2015_page_72.pdf-2.txt",
+    "id": "HWM/2015/page_72.pdf-2",
+    "filename": "HWM/2015/page_72.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "considering the fourth quarter , what is the variation between the low trading stock prices during 2014 and 2015?",
+    "answer": "5.9"
+  },
+  {
+    "path": "data/raw_docs/0043_distractor_HWM_2018_page_41.pdf-1.txt",
+    "id": "HWM/2018/page_41.pdf-1",
+    "filename": "HWM/2018/page_41.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "considering one year of investment , what is the variation between the return provided by arconic inc . and the one provided by s&p 500 aeindustrials index?",
+    "answer": "40%"
+  },
+  {
+    "path": "data/raw_docs/0044_distractor_JPM_2012_page_109.pdf-1.txt",
+    "id": "JPM/2012/page_109.pdf-1",
+    "filename": "JPM/2012/page_109.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "in 2012 what was the percent of the adjustments related to aoci for afs securities and defined benefit pension and opeb plans as part of the tier 1 common under basel i rules",
+    "answer": "2.9%"
+  },
+  {
+    "path": "data/raw_docs/0045_distractor_LMT_2018_page_29.pdf-1.txt",
+    "id": "LMT/2018/page_29.pdf-1",
+    "filename": "LMT/2018/page_29.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what is the percentage change in total dividends paid per share from 2017 to 2018?",
+    "answer": "9.9%"
+  },
+  {
+    "path": "data/raw_docs/0046_distractor_PNC_2007_page_93.pdf-1.txt",
+    "id": "PNC/2007/page_93.pdf-1",
+    "filename": "PNC/2007/page_93.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what was the change in commercial commitments net of participations , assignments and syndications , primarily to financial services companies in 2007 compared to 2006 in billions?",
+    "answer": "0.6"
+  },
+  {
+    "path": "data/raw_docs/0047_distractor_STT_2001_page_85.pdf-1.txt",
+    "id": "STT/2001/page_85.pdf-1",
+    "filename": "STT/2001/page_85.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what is the percentage change in the balance of loan commitments from 2000 to 2001?",
+    "answer": "14.0%"
+  },
+  {
+    "path": "data/raw_docs/0048_distractor_UNP_2009_page_65.pdf-2.txt",
+    "id": "UNP/2009/page_65.pdf-2",
+    "filename": "UNP/2009/page_65.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "how many options were issued under the 2001 plan as of december 31 , 2009?",
+    "answer": "20633770"
+  },
+  {
+    "path": "data/raw_docs/0049_distractor_UNP_2014_page_14.pdf-1.txt",
+    "id": "UNP/2014/page_14.pdf-1",
+    "filename": "UNP/2014/page_14.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "assuming an average prison cell is 230 square feet , do the headquarters employees have more space than the average prisoner?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0050_distractor_UNP_2015_page_14.pdf-1.txt",
+    "id": "UNP/2015/page_14.pdf-1",
+    "filename": "UNP/2015/page_14.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what percentage of total miles were other main line in 2014?",
+    "answer": "14%"
+  },
+  {
+    "path": "data/raw_docs/0051_distractor_VTR_2007_page_48.pdf-2.txt",
+    "id": "VTR/2007/page_48.pdf-2",
+    "filename": "VTR/2007/page_48.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 6,
+    "question": "what was the 5 year return on the nyse composite index?",
+    "answer": "117%"
+  },
+  {
+    "path": "data/raw_docs/0052_distractor_AAPL_2011_page_24.pdf-1.txt",
+    "id": "AAPL/2011/page_24.pdf-1",
+    "filename": "AAPL/2011/page_24.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the cumulative percentage return for the five years ended september 30 , 2011 for apple inc.?",
+    "answer": "395%"
+  },
+  {
+    "path": "data/raw_docs/0053_distractor_AAPL_2012_page_24.pdf-4.txt",
+    "id": "AAPL/2012/page_24.pdf-4",
+    "filename": "AAPL/2012/page_24.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the cumulative total return on apple stock between september 30 2007 and september 30 2012?",
+    "answer": "337"
+  },
+  {
+    "path": "data/raw_docs/0054_distractor_AAPL_2013_page_27.pdf-2.txt",
+    "id": "AAPL/2013/page_27.pdf-2",
+    "filename": "AAPL/2013/page_27.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "by how much did apple inc . outperform the s&p computer hardware index over the above mentioned 6 year period?",
+    "answer": "270%"
+  },
+  {
+    "path": "data/raw_docs/0055_distractor_AAPL_2014_page_26.pdf-2.txt",
+    "id": "AAPL/2014/page_26.pdf-2",
+    "filename": "AAPL/2014/page_26.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "in what year did the s&p 500 have the greatest return?",
+    "answer": "2014"
+  },
+  {
+    "path": "data/raw_docs/0056_distractor_AAPL_2015_page_24.pdf-3.txt",
+    "id": "AAPL/2015/page_24.pdf-3",
+    "filename": "AAPL/2015/page_24.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percentage cumulative total shareholder return for the four years ended 2014?",
+    "answer": "154%"
+  },
+  {
+    "path": "data/raw_docs/0057_distractor_AAPL_2016_page_23.pdf-2.txt",
+    "id": "AAPL/2016/page_23.pdf-2",
+    "filename": "AAPL/2016/page_23.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what is the 6 year return of the dow jones u.s . technology supersector index?",
+    "answer": "117%"
+  },
+  {
+    "path": "data/raw_docs/0058_distractor_AAPL_2017_page_23.pdf-2.txt",
+    "id": "AAPL/2017/page_23.pdf-2",
+    "filename": "AAPL/2017/page_23.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the change in the apple stock return between 2016 and 2017?",
+    "answer": "50"
+  },
+  {
+    "path": "data/raw_docs/0059_distractor_AAPL_2018_page_23.pdf-3.txt",
+    "id": "AAPL/2018/page_23.pdf-3",
+    "filename": "AAPL/2018/page_23.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "did apple outperform ( earn a greater return ) than the s&p information technology index in september 2018?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0060_distractor_AMT_2008_page_34.pdf-3.txt",
+    "id": "AMT/2008/page_34.pdf-3",
+    "filename": "AMT/2008/page_34.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what is the total cash used for stock repurchase during the fourth quarter of 2008 , in millions?",
+    "answer": "79.4"
+  },
+  {
+    "path": "data/raw_docs/0061_distractor_AMT_2010_page_36.pdf-1.txt",
+    "id": "AMT/2010/page_36.pdf-1",
+    "filename": "AMT/2010/page_36.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what portion of total shares repurchased in the fourth quarter of 2010 occurred during october?",
+    "answer": "49.5%"
+  },
+  {
+    "path": "data/raw_docs/0062_distractor_AMT_2012_page_50.pdf-3.txt",
+    "id": "AMT/2012/page_50.pdf-3",
+    "filename": "AMT/2012/page_50.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the ratio of the purchase in december 2012 to the purchase in january 2013",
+    "answer": "6.5"
+  },
+  {
+    "path": "data/raw_docs/0063_distractor_CDNS_2006_page_30.pdf-1.txt",
+    "id": "CDNS/2006/page_30.pdf-1",
+    "filename": "CDNS/2006/page_30.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percentage cumulative 5-year total return to shareholders of cadence design systems , inc . 2019s common stock for the period ended december 30 , 2006?",
+    "answer": "-20.04%"
+  },
+  {
+    "path": "data/raw_docs/0064_distractor_CDNS_2007_page_30.pdf-3.txt",
+    "id": "CDNS/2007/page_30.pdf-3",
+    "filename": "CDNS/2007/page_30.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the difference in percentage cadence design systems , inc . 2019s cumulative 5-year total shareholder return on common stock versus the s&p 500 for the period ending 12/29/07?",
+    "answer": "-43.05%"
+  },
+  {
+    "path": "data/raw_docs/0065_distractor_CDNS_2018_page_31.pdf-3.txt",
+    "id": "CDNS/2018/page_31.pdf-3",
+    "filename": "CDNS/2018/page_31.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what is the rate of return of an investment in nasdaq from 2017 to 2018?",
+    "answer": "-3.6%"
+  },
+  {
+    "path": "data/raw_docs/0066_distractor_CE_2014_page_32.pdf-4.txt",
+    "id": "CE/2014/page_32.pdf-4",
+    "filename": "CE/2014/page_32.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what is the total value paid for purchased shares during december 2014?",
+    "answer": "12.1"
+  },
+  {
+    "path": "data/raw_docs/0067_distractor_CE_2017_page_37.pdf-4.txt",
+    "id": "CE/2017/page_37.pdf-4",
+    "filename": "CE/2017/page_37.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percent of the number of shares purchased in october 1 - 31 2017 as part of the 2017 total",
+    "answer": "21.3%"
+  },
+  {
+    "path": "data/raw_docs/0068_distractor_CME_2010_page_45.pdf-2.txt",
+    "id": "CME/2010/page_45.pdf-2",
+    "filename": "CME/2010/page_45.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "did the cme group outperform the new peer group?",
+    "answer": "yes"
+  },
+  {
+    "path": "data/raw_docs/0069_distractor_FITB_2008_page_96.pdf-1.txt",
+    "id": "FITB/2008/page_96.pdf-1",
+    "filename": "FITB/2008/page_96.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what portion of the total purchased shares presented in the table was purchased during october 2008?",
+    "answer": "77.0%"
+  },
+  {
+    "path": "data/raw_docs/0070_distractor_HUM_2013_page_52.pdf-2.txt",
+    "id": "HUM/2013/page_52.pdf-2",
+    "filename": "HUM/2013/page_52.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what is the percentage of shares purchased in november concerning the whole 2013 year?",
+    "answer": "59.75%"
+  },
+  {
+    "path": "data/raw_docs/0071_distractor_IPG_2015_page_79.pdf-1.txt",
+    "id": "IPG/2015/page_79.pdf-1",
+    "filename": "IPG/2015/page_79.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "how many total stock options were granted in 2014 and 2015 combined?",
+    "answer": "0"
+  },
+  {
+    "path": "data/raw_docs/0072_distractor_LMT_2012_page_29.pdf-3.txt",
+    "id": "LMT/2012/page_29.pdf-3",
+    "filename": "LMT/2012/page_29.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "as of december 31 , 2012 , what was the year to date percent of the share repurchase under the program for $ 4.2 billion..\\\\n",
+    "answer": "1.3%"
+  },
+  {
+    "path": "data/raw_docs/0073_distractor_MAS_2010_page_29.pdf-1.txt",
+    "id": "MAS/2010/page_29.pdf-1",
+    "filename": "MAS/2010/page_29.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percentage cumulative total shareholder return on masco common stock for the five year period ended 2010?",
+    "answer": "-48.49%"
+  },
+  {
+    "path": "data/raw_docs/0074_distractor_MAS_2012_page_26.pdf-1.txt",
+    "id": "MAS/2012/page_26.pdf-1",
+    "filename": "MAS/2012/page_26.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "as of december 2012 what was the ratio of the percent of the outstanding shares of the authorized repurchase of the company common stock",
+    "answer": "48%"
+  },
+  {
+    "path": "data/raw_docs/0075_distractor_MAS_2013_page_27.pdf-2.txt",
+    "id": "MAS/2013/page_27.pdf-2",
+    "filename": "MAS/2013/page_27.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percent of the remaining authorization to repurchase of the 2007 authorized the purchase at december 2013",
+    "answer": "45.2%"
+  },
+  {
+    "path": "data/raw_docs/0076_distractor_MAS_2017_page_27.pdf-2.txt",
+    "id": "MAS/2017/page_27.pdf-2",
+    "filename": "MAS/2017/page_27.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the difference in percentage cumulative total shareholder return on masco common stock versus the s&p 500 index for the five year period ended 2017?",
+    "answer": ""
+  },
+  {
+    "path": "data/raw_docs/0077_distractor_MMM_2015_page_19.pdf-2.txt",
+    "id": "MMM/2015/page_19.pdf-2",
+    "filename": "MMM/2015/page_19.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "in february 2016 what was the percent reduction in the board of directors authorized the repurchase to the february 2014",
+    "answer": "16.7%"
+  },
+  {
+    "path": "data/raw_docs/0078_distractor_NTAP_2014_page_33.pdf-2.txt",
+    "id": "NTAP/2014/page_33.pdf-2",
+    "filename": "NTAP/2014/page_33.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the difference in percentage cumulative total return for the five year period ending 4/14 between netapp inc . and the s&p 500 information technology index?",
+    "answer": "-38.54%"
+  },
+  {
+    "path": "data/raw_docs/0079_distractor_PNC_2015_page_48.pdf-1.txt",
+    "id": "PNC/2015/page_48.pdf-1",
+    "filename": "PNC/2015/page_48.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "total shares purchased as part of publicly announced programs in the fourth quarter of 2015 totaled what?",
+    "answer": "5808"
+  },
+  {
+    "path": "data/raw_docs/0080_distractor_RSG_2005_page_26.pdf-1.txt",
+    "id": "RSG/2005/page_26.pdf-1",
+    "filename": "RSG/2005/page_26.pdf",
+    "role": "distractor",
+    "topics": [],
+    "score": 5,
+    "question": "what was the percent of the period month #1 ( october 1 2014 october 31 2005 ) as part of the total of total number of shares ( or units ) purchased",
+    "answer": "37.3%"
+  }
+]

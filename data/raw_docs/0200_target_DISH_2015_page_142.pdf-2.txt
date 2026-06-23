@@ -1,0 +1,29 @@
+Source: DISH/2015/page_142.pdf
+FinQA ID: DISH/2015/page_142.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+dish network corporation notes to consolidated financial statements - continued future minimum lease payments under the capital lease obligations , together with the present value of the net minimum lease payments as of december 31 , 2015 are as follows ( in thousands ) : for the years ended december 31 .
+
+Financial table:
+| 2016 | $76,676 |
+| --- | --- |
+| 2017 | 75,874 |
+| 2018 | 75,849 |
+| 2019 | 50,320 |
+| 2020 | 48,000 |
+| Thereafter | 64,000 |
+| Total minimum lease payments | 390,719 |
+| Less: Amount representing lease of the orbital location and estimated executory costs (primarily insurance and maintenance) including profit thereon, included in total minimum lease payments | (186,742) |
+| Net minimum lease payments | 203,977 |
+| Less: Amount representing interest | (37,485) |
+| Present value of net minimum lease payments | 166,492 |
+| Less: Current portion | (30,849) |
+| Long-term portion of capital lease obligations | $135,643 |
+
+Context after table:
+the summary of future maturities of our outstanding long-term debt as of december 31 , 2015 is included in the commitments table in note 15 .
+income taxes and accounting for uncertainty in income taxes income taxes our income tax policy is to record the estimated future tax effects of temporary differences between the tax bases of assets and liabilities and amounts reported on our consolidated balance sheets , as well as probable operating loss , tax credit and other carryforwards .
+deferred tax assets are offset by valuation allowances when we believe it is more likely than not that net deferred tax assets will not be realized .
+we periodically evaluate our need for a valuation allowance .

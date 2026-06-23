@@ -1,0 +1,26 @@
+Source: GS/2016/page_77.pdf
+FinQA ID: GS/2016/page_77.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+these investments and loans are typically longer-term in nature .
+we make investments , some of which are consolidated , directly and indirectly through funds that we manage , in debt securities and loans , public and private equity securities , infrastructure and real estate entities .
+we also make unsecured loans to individuals through our online platform .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2016 | 2015 | 2014 |
+| Equity securities | $2,573 | $3,781 | $4,579 |
+| Debt securities and loans | 1,507 | 1,655 | 2,246 |
+| Total net revenues | 4,080 | 5,436 | 6,825 |
+| Operating expenses | 2,386 | 2,402 | 2,819 |
+| Pre-tax earnings | $1,694 | $3,034 | $4,006 |
+
+Context after table:
+following difficult market conditions and the impact of a challenging macroeconomic environment on corporate performance , particularly in the energy sector , in the first quarter of 2016 , market conditions improved during the rest of the year as macroeconomic concerns moderated .
+global equity markets increased during 2016 , contributing to net gains from investments in public equities , and corporate performance rebounded from the difficult start to the year .
+if macroeconomic concerns negatively affect corporate performance or company-specific events , or if global equity markets decline , net revenues in investing & lending would likely be negatively impacted .
+although net revenues in investing & lending for 2015 benefited from favorable company-specific events , including sales , initial public offerings and financings , a decline in global equity prices and widening high-yield credit spreads during the second half of 2015 impacted results .

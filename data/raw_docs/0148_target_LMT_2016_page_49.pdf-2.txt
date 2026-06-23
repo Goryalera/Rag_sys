@@ -1,0 +1,24 @@
+Source: LMT/2016/page_49.pdf
+FinQA ID: LMT/2016/page_49.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+mfc 2019s major programs include pac-3 , thaad , multiple launch rocket system , hellfire , jassm , javelin , apache , sniper ae , low altitude navigation and targeting infrared for night ( lantirn ae ) and special operations forces contractor logistics support services ( sof clss ) .
+in 2016 we submitted a bid for the special operations forces global logistics support services ( sof glss ) contract , which is a competitive follow-on contract to sof clss .
+we anticipate an award decision on the follow-on contract in mid-2017 .
+mfc 2019s operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2016 | 2015 | 2014 |
+| --- | --- | --- | --- |
+| Net sales | $6,608 | $6,770 | $7,092 |
+| Operating profit | 1,018 | 1,282 | 1,344 |
+| Operating margin | 15.4% | 18.9% | 19.0% |
+| Backlog atyear-end | $14,700 | $15,500 | $13,300 |
+
+Context after table:
+2016 compared to 2015 mfc 2019s net sales in 2016 decreased $ 162 million , or 2% ( 2 % ) , compared to 2015 .
+the decrease was attributable to lower net sales of approximately $ 205 million for air and missile defense programs due to decreased volume ( primarily thaad ) ; and lower net sales of approximately $ 95 million due to lower volume on various programs .
+these decreases were partially offset by a $ 75 million increase for tactical missiles programs due to increased deliveries ( primarily hellfire ) ; and approximately $ 70 million for fire control programs due to increased volume ( sof clss ) .
+mfc 2019s operating profit in 2016 decreased $ 264 million , or 21% ( 21 % ) , compared to 2015 .

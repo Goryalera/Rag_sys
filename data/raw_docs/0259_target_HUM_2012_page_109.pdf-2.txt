@@ -1,0 +1,32 @@
+Source: HUM/2012/page_109.pdf
+FinQA ID: HUM/2012/page_109.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+recently issued accounting pronouncements there are no recently issued accounting standards that apply to us or that will have a material impact on our results of operations , financial condition , or cash flows .
+acquisitions on december 21 , 2012 , we acquired metropolitan health networks , inc. , or metropolitan , a medical services organization , or mso , that coordinates medical care for medicare advantage beneficiaries and medicaid recipients , primarily in florida .
+we paid $ 11.25 per share in cash to acquire all of the outstanding shares of metropolitan and repaid all outstanding debt of metropolitan for a transaction value of $ 851 million , plus transaction expenses .
+the preliminary fair values of metropolitan 2019s assets acquired and liabilities assumed at the date of the acquisition are summarized as follows : metropolitan ( in millions ) .
+
+Financial table:
+|  | Metropolitan (in millions) |
+| --- | --- |
+| Cash and cash equivalents | $49 |
+| Receivables, net | 28 |
+| Other current assets | 40 |
+| Property and equipment | 22 |
+| Goodwill | 569 |
+| Other intangible assets | 263 |
+| Other long-term assets | 1 |
+| Total assets acquired | 972 |
+| Current liabilities | (22) |
+| Other long-term liabilities | (99) |
+| Total liabilities assumed | (121) |
+| Net assets acquired | $851 |
+
+Context after table:
+the goodwill was assigned to the health and well-being services segment and is not deductible for tax purposes .
+the other intangible assets , which primarily consist of customer contracts and trade names , have a weighted average useful life of 8.4 years .
+on october 29 , 2012 , we acquired a noncontrolling equity interest in mcci holdings , llc , or mcci , a privately held mso headquartered in miami , florida that coordinates medical care for medicare advantage and medicaid beneficiaries primarily in florida and texas .
+the metropolitan and mcci transactions are expected to provide us with components of a successful integrated care delivery model that has demonstrated scalability to new markets .

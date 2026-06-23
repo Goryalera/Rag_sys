@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local app/runtime output
+.streamlit/
+data/processed/ragas_results.json
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Large/source datasets
+data/train.json
+data/dev.json
+data/test.json
+
+# Local caches and model artifacts
+.cache/
+models/
+*.bin
+*.pt
+*.safetensors
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

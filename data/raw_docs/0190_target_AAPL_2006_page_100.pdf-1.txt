@@ -1,0 +1,27 @@
+Source: AAPL/2006/page_100.pdf
+FinQA ID: AAPL/2006/page_100.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the remaining benefits from tax losses and credits do not expire .
+as of september 30 , 2006 and september 24 , 2005 , a valuation allowance of $ 5 million was recorded against the deferred tax asset for the benefits of state operating losses that may not be realized .
+management believes it is more likely than not that forecasted income , including income that may be generated as a result of certain tax planning strategies , together with the tax effects of the deferred tax liabilities , will be sufficient to fully recover the remaining deferred tax assets .
+a reconciliation of the provision for income taxes , with the amount computed by applying the statutory federal income tax rate ( 35% ( 35 % ) in 2006 , 2005 , and 2004 ) to income before provision for income taxes , is as follows ( in millions ) : 2006 2005 2004 as restated ( 1 ) as restated ( 1 ) .
+
+Financial table:
+|  | 2006 | 2005  As Restated (1) | 2004  As Restated (1) |
+| --- | --- | --- | --- |
+| Computed expected tax | $987 | $633 | $129 |
+| State taxes, net of federal effect | 86 | (19) | (5) |
+| Indefinitely invested earnings of foreign subsidiaries | (224) | (98) | (31) |
+| Nondeductible executive compensation | 11 | 14 | 12 |
+| Research and development credit, net | (12) | (26) | (5) |
+| Other items | (19) | (24) | 4 |
+| Provision for income taxes | $829 | $480 | $104 |
+| Effective tax rate | 29% | 27% | 28% |
+
+Context after table:
+( 1 ) see note 2 , 201crestatement of consolidated financial statements . 201d the company 2019s income taxes payable has been reduced by the tax benefits from employee stock options .
+the company receives an income tax benefit calculated as the difference between the fair market value of the stock issued at the time of the exercise and the option price , tax effected .
+the net tax benefits from employee stock option transactions were $ 419 million , $ 428 million ( as restated ( 1 ) ) , and $ 83 million ( as restated ( 1 ) ) in 2006 , 2005 , and 2004 , respectively , and were reflected as an increase to common stock in the consolidated statements of shareholders 2019 equity. .

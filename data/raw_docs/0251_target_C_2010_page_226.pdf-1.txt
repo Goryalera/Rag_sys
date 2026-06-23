@@ -1,0 +1,26 @@
+Source: C/2010/page_226.pdf
+FinQA ID: C/2010/page_226.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+the following table shows reporting units with goodwill balances as of december 31 , 2010 , and the excess of fair value as a percentage over allocated book value as of the annual impairment test .
+in millions of dollars reporting unit ( 1 ) fair value as a % ( % ) of allocated book value goodwill .
+
+Financial table:
+| Reporting unit(1) | Fair value as a % of allocated book value | Goodwill |
+| --- | --- | --- |
+| North America Regional Consumer Banking | 170% | $2,518 |
+| EMEA Regional Consumer Banking | 168 | 338 |
+| Asia Regional Consumer Banking | 344 | 6,045 |
+| Latin America Regional Consumer Banking | 230 | 1,800 |
+| Securities and Banking | 223 | 9,259 |
+| Transaction Services | 1,716 | 1,567 |
+| Brokerage and Asset Management | 151 | 65 |
+| Local Consumer Lending—Cards | 121 | 4,560 |
+
+Context after table:
+( 1 ) local consumer lending 2014other is excluded from the table as there is no goodwill allocated to it .
+while no impairment was noted in step one of citigroup 2019s local consumer lending 2014cards reporting unit impairment test at july 1 , 2010 , goodwill present in the reporting unit may be sensitive to further deterioration as the valuation of the reporting unit is particularly dependent upon economic conditions that affect consumer credit risk and behavior .
+citigroup engaged the services of an independent valuation specialist to assist in the valuation of the reporting unit at july 1 , 2010 , using a combination of the market approach and income approach consistent with the valuation model used in past practice , which considered the impact of the penalty fee provisions associated with the credit card accountability responsibility and disclosure act of 2009 ( card act ) that were implemented during 2010 .
+under the market approach for valuing this reporting unit , the key assumption is the selected price multiple .

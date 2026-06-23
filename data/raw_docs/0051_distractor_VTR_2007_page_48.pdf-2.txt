@@ -1,0 +1,22 @@
+Source: VTR/2007/page_48.pdf
+FinQA ID: VTR/2007/page_48.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+the comparison assumes $ 100 was invested on december 31 , 2002 in our common stock and in each of the foregoing indices and assumes reinvestment of dividends , as applicable .
+we have included the nyse composite index in the performance graph because our common stock is listed on the nyse .
+we have included the other indices because we believe that they are either most representative of the industry in which we compete , or otherwise provide a fair basis for comparison with ventas , and are therefore particularly relevant to an assessment of our performance .
+the figures in the table below are rounded to the nearest dollar. .
+
+Financial table:
+|  | 12/31/2002 | 12/31/2003 | 12/31/2004 | 12/31/2005 | 12/31/2006 | 12/31/2007 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ventas | $100 | $206 | $270 | $331 | $457 | $512 |
+| NYSE Composite Index | $100 | $132 | $151 | $166 | $200 | $217 |
+| All REIT Index | $100 | $138 | $181 | $196 | $262 | $215 |
+| Healthcare REIT Index | $100 | $154 | $186 | $189 | $273 | $279 |
+| Russell 1000 Index | $100 | $130 | $145 | $154 | $178 | $188 |
+
+Context after table:
+ventas nyse composite index all reit index healthcare reit index russell 1000 index .

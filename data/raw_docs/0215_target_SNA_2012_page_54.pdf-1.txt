@@ -1,0 +1,32 @@
+Source: SNA/2012/page_54.pdf
+FinQA ID: SNA/2012/page_54.pdf-1
+Document role: target
+Topics: expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+however , snap-on cannot provide any assurances of the availability of future financing or the terms on which it might be available , or that its debt ratings may not decrease .
+the following discussion focuses on information included in the accompanying consolidated balance sheets .
+as of 2012 year end , working capital ( current assets less current liabilities ) of $ 1079.8 million increased $ 132.9 million from $ 946.9 million at 2011 year end .
+the following represents the company 2019s working capital position as of 2012 and 2011 year end : ( amounts in millions ) 2012 2011 .
+
+Financial table:
+| <i>(Amounts in millions)</i> | 2012 | 2011 |
+| --- | --- | --- |
+| Cash and cash equivalents | $214.5 | $185.6 |
+| Trade and other accounts receivable – net | 497.9 | 463.5 |
+| Finance receivables – net | 323.1 | 277.2 |
+| Contract receivables – net | 62.7 | 49.7 |
+| Inventories – net | 404.2 | 386.4 |
+| Other current assets | 166.6 | 168.3 |
+| Total current assets | 1,669.0 | 1,530.7 |
+| Notes payable | (5.2) | (16.2) |
+| Accounts payable | (142.5) | (124.6) |
+| Other current liabilities | (441.5) | (443.0) |
+| Total current liabilities | (589.2) | (583.8) |
+| Working capital | $1,079.8 | $946.9 |
+
+Context after table:
+cash and cash equivalents of $ 214.5 million as of 2012 year end compared to cash and cash equivalents of $ 185.6 million at 2011 year end .
+the $ 28.9 million increase in cash and cash equivalents includes the impacts of ( i ) $ 329.3 million of cash generated from operations , net of $ 73.0 million of cash contributions ( including $ 54.7 million of discretionary contributions ) to the company 2019s domestic pension plans ; ( ii ) $ 445.5 million of cash from collections of finance receivables ; ( iii ) $ 46.8 million of proceeds from stock purchase and option plan exercises ; and ( iv ) $ 27.0 million of cash proceeds from the sale of a non-strategic equity investment at book value .
+these increases in cash and cash equivalents were partially offset by ( i ) the funding of $ 569.6 million of new finance originations ; ( ii ) dividend payments of $ 81.5 million ; ( iii ) the funding of $ 79.4 million of capital expenditures ; and ( iv ) the repurchase of 1180000 shares of the company 2019s common stock for $ 78.1 million .
+of the $ 214.5 million of cash and cash equivalents as of 2012 year end , $ 81.4 million was held outside of the united states .

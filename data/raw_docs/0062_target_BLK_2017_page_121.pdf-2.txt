@@ -1,0 +1,27 @@
+Source: BLK/2017/page_121.pdf
+FinQA ID: BLK/2017/page_121.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the company can issue unsecured commercial paper notes ( the 201ccp notes 201d ) on a private-placement basis up to a maximum aggregate amount outstanding at any time of $ 4.0 billion .
+the commercial paper program is currently supported by the 2017 credit facility .
+at december 31 , 2017 , blackrock had no cp notes outstanding .
+long-term borrowings the carrying value and fair value of long-term borrowings estimated using market prices and foreign exchange rates at december 31 , 2017 included the following : ( in millions ) maturity amount unamortized discount and debt issuance costs carrying value fair value .
+
+Financial table:
+| (in millions) | MaturityAmount | Unamortized Discount and Debt Issuance Costs | Carrying Value | Fair Value |
+| --- | --- | --- | --- | --- |
+| 5.00% Notes due 2019 | $1,000 | $(1) | $999 | $1,051 |
+| 4.25% Notes due 2021 | 750 | (3) | 747 | 792 |
+| 3.375% Notes due 2022 | 750 | (4) | 746 | 774 |
+| 3.50% Notes due 2024 | 1,000 | (6) | 994 | 1,038 |
+| 1.25% Notes due 2025 | 841 | (6) | 835 | 864 |
+| 3.20% Notes due 2027 | 700 | (7) | 693 | 706 |
+| Total Long-term Borrowings | $5,041 | $(27) | $5,014 | $5,225 |
+
+Context after table:
+long-term borrowings at december 31 , 2016 had a carrying value of $ 4.9 billion and a fair value of $ 5.2 billion determined using market prices at the end of december 2027 notes .
+in march 2017 , the company issued $ 700 million in aggregate principal amount of 3.20% ( 3.20 % ) senior unsecured and unsubordinated notes maturing on march 15 , 2027 ( the 201c2027 notes 201d ) .
+interest is payable semi-annually on march 15 and september 15 of each year , commencing september 15 , 2017 , and is approximately $ 22 million per year .
+the 2027 notes may be redeemed prior to maturity at any time in whole or in part at the option of the company at a 201cmake-whole 201d redemption price .

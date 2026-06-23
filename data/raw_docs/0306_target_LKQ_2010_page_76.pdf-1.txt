@@ -1,0 +1,24 @@
+Source: LKQ/2010/page_76.pdf
+FinQA ID: LKQ/2010/page_76.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we recognized a gain on the sale of approximately $ 1.7 million , net of tax , in our first quarter 2010 results .
+goodwill totaling $ 6.7 million was included in the cost basis of net assets disposed when determining the gain on the self service facilities that we sold or closed are reported as discontinued operations for all periods presented .
+we reported these facilities in discontinued operations because the cash flows derived from the facilities were eliminated as a result of the sales or closures , and we will not have continuing involvement in these facilities .
+a summary of the assets and liabilities applicable to discontinued operations included in the consolidated balance sheets as of december 31 , 2010 and 2009 is as follows ( in thousands ) : december 31 , december 31 .
+
+Financial table:
+|  | December 31, 2010 | December 31, 2009 |
+| --- | --- | --- |
+| Inventory | $— | $1,152 |
+| Other current assets | — | 307 |
+| Property and equipment, net | — | 1,553 |
+| Goodwill | — | 6,708 |
+| Total assets | $— | $9,720 |
+| Accounts payable and accrued liabilities | $2,744 | $3,832 |
+| Total liabilities | $2,744 | $3,832 |
+
+Context after table:
+No relevant following text.

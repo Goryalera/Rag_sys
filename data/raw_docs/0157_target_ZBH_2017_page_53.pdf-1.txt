@@ -1,0 +1,21 @@
+Source: ZBH/2017/page_53.pdf
+FinQA ID: ZBH/2017/page_53.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+the total amount of merger consideration utilized for the acquisition method of accounting , as reduced by the merger consideration paid to holders of unvested lvb stock options and lvb stock- based awards of $ 90.4 million , was $ 11939.9 million .
+the following table sets forth unaudited pro forma financial information derived from ( i ) the audited financial statements of zimmer for the year ended december 31 , 2015 ; and ( ii ) the unaudited financial statements of lvb for the period january 1 , 2015 to june 23 , 2015 .
+the pro forma financial information has been adjusted to give effect to the merger as if it had occurred on january 1 , 2014 .
+pro forma financial information ( unaudited ) year ended december 31 , 2015 ( in millions ) .
+
+Financial table:
+|  | Year Ended December 31, 2015 (in millions) |
+| --- | --- |
+| Net Sales | $7,517.8 |
+| Net Earnings | $330.2 |
+
+Context after table:
+these unaudited pro forma results have been prepared for comparative purposes only and include adjustments such as inventory step-up , amortization of acquired intangible assets and interest expense on debt incurred to finance the merger .
+material , nonrecurring pro forma adjustments directly attributable to the biomet merger include : 2022 the $ 90.4 million of merger compensation expense for unvested lvb stock options and lvb stock-based awards was removed from net earnings for the year ended december 31 , 2015 and recognized as an expense in the year ended december 31 , 2014 .
+2022 the $ 73.0 million of retention plan expense was removed from net earnings for the year ended december 31 , 2015 and .

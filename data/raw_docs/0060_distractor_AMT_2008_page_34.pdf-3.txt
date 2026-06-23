@@ -1,0 +1,24 @@
+Source: AMT/2008/page_34.pdf
+FinQA ID: AMT/2008/page_34.pdf-3
+Document role: distractor
+Topics: distractor
+
+Context before table:
+in connection with the conversions , we paid such holders an aggregate of approximately $ 3.7 million , calculated based on the accrued and unpaid interest on the notes and the discounted value of the future interest payments on the notes .
+all shares were issued in reliance on the exemption from registration set forth in section 3 ( a ) ( 9 ) of the securities act of 1933 , as amended .
+no underwriters were engaged in connection with such issuances .
+issuer purchases of equity securities during the three months ended december 31 , 2008 , we repurchased 2784221 shares of our common stock for an aggregate of $ 79.4 million , including commissions and fees , pursuant to our publicly announced stock repurchase program , as follows : period total number of shares purchased ( 1 ) average price paid per share total number of shares purchased as part of publicly announced plans or programs approximate dollar value of shares that may yet be purchased under the plans or programs ( in millions ) .
+
+Financial table:
+| Period | Total Number of Shares Purchased(1) | Average Price Paid per Share | Total Number of Shares Purchased as Part of Publicly Announced Plans or Programs | Approximate Dollar Value of Shares that May Yet be Purchased Under the Plans orPrograms  (In millions) |
+| --- | --- | --- | --- | --- |
+| October 2008 | 1,379,180 | $30.51 | 1,379,180 | $1,005.3 |
+| November 2008 | 1,315,800 | $26.51 | 1,315,800 | $970.4 |
+| December 2008 | 89,241 | $27.32 | 89,241 | $967.9 |
+| Total Fourth Quarter | 2,784,221 | $28.53 | 2,784,221 | $967.9 |
+
+Context after table:
+( 1 ) repurchases made pursuant to the $ 1.5 billion stock repurchase program approved by our board of directors in february 2008 .
+under this program , our management is authorized to purchase shares from time to time through open market purchases or privately negotiated transactions at prevailing prices as permitted by securities laws and other legal requirements , and subject to market conditions and other factors .
+to facilitate repurchases , we make purchases pursuant to a trading plan under rule 10b5-1 of the exchange act , which allows us to repurchase shares during periods when we otherwise might be prevented from doing so under insider trading laws or because of self-imposed trading blackout periods .
+this program may be discontinued at any time .

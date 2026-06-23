@@ -1,0 +1,30 @@
+Source: HFC/2011/page_85.pdf
+FinQA ID: HFC/2011/page_85.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+therefore , the purchase price was allocated to the fair value of the acquired assets and assumed liabilities at the acquisition date , with the excess purchase price being recorded as goodwill .
+the goodwill resulting from the merger is primarily due to the favorable location of the acquired refining facilities and the expected synergies to be gained from our combined business operations .
+goodwill related to this merger is not deductible for income tax purposes .
+the following table summarizes our fair value estimates of the frontier assets and liabilities recognized upon our merger on july 1 , 2011: .
+
+Financial table:
+|  | (in millions) |
+| --- | --- |
+| Cash and cash equivalents | $872.7 |
+| Accounts receivable | 737.9 |
+| Inventories | 657.4 |
+| Properties, plants and equipment | 1,054.3 |
+| Goodwill | 2,254.0 |
+| Income taxes receivable | 37.8 |
+| Other assets | 32.8 |
+| Accounts payable | (1,076.7) |
+| Accrued liabilities | (40.7) |
+| Long-term debt | (370.6) |
+| Other long-term liabilities | (96.1) |
+| Deferred income taxes | (357.6) |
+| Net tangible and intangible assets acquired and liabilities assumed | $3,705.2 |
+
+Context after table:
+No relevant following text.

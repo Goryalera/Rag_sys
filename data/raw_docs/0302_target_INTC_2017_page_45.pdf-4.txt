@@ -1,0 +1,21 @@
+Source: INTC/2017/page_45.pdf
+FinQA ID: INTC/2017/page_45.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+in summary , our cash flows for each period were as follows : years ended ( in millions ) dec 30 , dec 31 , dec 26 .
+
+Financial table:
+| Years Ended(In Millions) | Dec 30,2017 | Dec 31,2016 | Dec 26,2015 |
+| --- | --- | --- | --- |
+| Net cash provided by operating activities | $22,110 | $21,808 | $19,018 |
+| Net cash used for investing activities | (15,762) | (25,817) | (8,183) |
+| Net cash provided by (used for) financing activities | (8,475) | (5,739) | 1,912 |
+| Net increase (decrease) in cash and cash equivalents | $(2,127) | $(9,748) | $12,747 |
+
+Context after table:
+operating activities cash provided by operating activities is net income adjusted for certain non-cash items and changes in assets and liabilities .
+for 2017 compared to 2016 , the $ 302 million increase in cash provided by operating activities was due to changes to working capital partially offset by adjustments for non-cash items and lower net income .
+tax reform did not have an impact on our 2017 cash provided by operating activities .
+the increase in cash provided by operating activities was driven by increased income before taxes and $ 1.0 billion receipts of customer deposits .

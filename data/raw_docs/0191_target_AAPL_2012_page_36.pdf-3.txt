@@ -1,0 +1,24 @@
+Source: AAPL/2012/page_36.pdf
+FinQA ID: AAPL/2012/page_36.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the retail segment represented 13% ( 13 % ) and 15% ( 15 % ) of the company 2019s total net sales in 2011 and 2010 , respectively .
+the retail segment 2019s operating income was $ 4.7 billion , $ 3.2 billion , and $ 2.3 billion during 2012 , 2011 , and 2010 respectively .
+these year-over-year increases in retail operating income were primarily attributable to higher overall net sales that resulted in significantly higher average revenue per store during the respective years .
+gross margin gross margin for 2012 , 2011 and 2010 are as follows ( in millions , except gross margin percentages ) : .
+
+Financial table:
+|  | 2012 | 2011 | 2010 |
+| --- | --- | --- | --- |
+| Net sales | $156,508 | $108,249 | $65,225 |
+| Cost of sales | 87,846 | 64,431 | 39,541 |
+| Gross margin | $68,662 | $43,818 | $25,684 |
+| Gross margin percentage | 43.9% | 40.5% | 39.4% |
+
+Context after table:
+the gross margin percentage in 2012 was 43.9% ( 43.9 % ) , compared to 40.5% ( 40.5 % ) in 2011 .
+this year-over-year increase in gross margin was largely driven by lower commodity and other product costs , a higher mix of iphone sales , and improved leverage on fixed costs from higher net sales .
+the increase in gross margin was partially offset by the impact of a stronger u.s .
+the gross margin percentage during the first half of 2012 was 45.9% ( 45.9 % ) compared to 41.4% ( 41.4 % ) during the second half of 2012 .

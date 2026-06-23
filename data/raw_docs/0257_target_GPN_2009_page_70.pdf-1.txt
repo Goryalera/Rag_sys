@@ -1,0 +1,29 @@
+Source: GPN/2009/page_70.pdf
+FinQA ID: GPN/2009/page_70.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the purpose of the acquisition was to further our strategy of expanding our customer base and market share by opening additional branch locations .
+during fiscal 2008 , we acquired a series of money transfer branch locations in the united states .
+the purpose of these acquisitions was to increase the market presence of our dolex-branded money transfer offering .
+the following table summarizes the preliminary purchase price allocations of all these fiscal 2008 business acquisitions ( in thousands ) : .
+
+Financial table:
+|  | Total |
+| --- | --- |
+| Goodwill | $13,536 |
+| Customer-related intangible assets | 4,091 |
+| Contract-based intangible assets | 1,031 |
+| Property and equipment | 267 |
+| Other current assets | 502 |
+| Total assets acquired | 19,427 |
+| Current liabilities | (2,347) |
+| Minority interest in equity of subsidiary (at historical cost) | (486) |
+| Net assets acquired | $16,594 |
+
+Context after table:
+the customer-related intangible assets have amortization periods of up to 14 years .
+the contract-based intangible assets have amortization periods of 3 to 10 years .
+these business acquisitions were not significant to our consolidated financial statements and accordingly , we have not provided pro forma information relating to these acquisitions .
+in addition , during fiscal 2008 , we acquired a customer list and long-term merchant referral agreement in our canadian merchant services channel for $ 1.7 million .

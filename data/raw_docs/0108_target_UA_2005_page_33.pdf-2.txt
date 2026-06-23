@@ -1,0 +1,25 @@
+Source: UA/2005/page_33.pdf
+FinQA ID: UA/2005/page_33.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+this increase was primarily due to an increase in our effective state tax rate , which reflected reduced state tax credits earned as a percentage of income before taxes .
+net income increased $ 3.4 million to $ 19.7 million in 2005 from $ 16.3 million in 2004 , as a result of the factors described above .
+year ended december 31 , 2004 compared to year ended december 31 , 2003 net revenues increased $ 89.8 million , or 77.8% ( 77.8 % ) , to $ 205.2 million in 2004 from $ 115.4 million in 2003 .
+the increase was a result of increases in both our net sales and license revenues as noted in the product category table below. .
+
+Financial table:
+|  | Year Ended December 31, |  |  |  |
+| --- | --- | --- | --- | --- |
+| <i>(In thousands)</i> | 2004 | 2003 | $ Change | % Change |
+| Mens | $151,962 | $92,197 | $59,765 | 64.8% |
+| Womens | 28,659 | 10,968 | 17,691 | 161.3% |
+| Youth | 12,705 | 8,518 | 4,187 | 49.2% |
+| Accessories | 7,548 | 2,072 | 5,476 | 264.3% |
+| Total net sales | 200,874 | 113,755 | 87,119 | 76.6% |
+| License revenues | 4,307 | 1,664 | 2,643 | 158.8% |
+| Total net revenues | $205,181 | $115,419 | $89,762 | 77.8% |
+
+Context after table:
+No relevant following text.

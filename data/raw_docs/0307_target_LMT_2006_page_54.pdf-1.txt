@@ -1,0 +1,23 @@
+Source: LMT/2006/page_54.pdf
+FinQA ID: LMT/2006/page_54.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+performance on surface systems programs contributed to an increase in operating profit of $ 50 million at ms2 .
+pt&ts operating profit increased $ 10 million primarily due to improved performance on simulation and training programs .
+the increase in backlog during 2006 over 2005 resulted primarily from increased orders on certain platform integration programs in pt&ts .
+space systems space systems 2019 operating results included the following : ( in millions ) 2006 2005 2004 .
+
+Financial table:
+| <i>(In millions)</i> | <i>2006</i> | <i>2005</i> | <i>2004</i> |
+| --- | --- | --- | --- |
+| Net sales | $7,923 | $6,820 | $6,359 |
+| Operating profit | 746 | 609 | 489 |
+| Backlog at year-end | 18,768 | 15,925 | 16,112 |
+
+Context after table:
+net sales for space systems increased by 16% ( 16 % ) in 2006 compared to 2005 .
+during the year , sales growth in satellites and strategic & defensive missile systems ( s&dms ) offset declines in space transportation .
+the $ 1.1 billion growth in satellites sales was mainly due to higher volume on both government and commercial satellite programs .
+there were five commercial satellite deliveries in 2006 compared to no deliveries in 2005 .

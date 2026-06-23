@@ -1,0 +1,22 @@
+Source: STT/2001/page_85.pdf
+FinQA ID: STT/2001/page_85.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+the amount and nature of collateral are obtained based upon management 2019s assessment of the credit risk .
+approximately 89% ( 89 % ) of the loan commitments and asset purchase agreements expire within one year from the date of issue .
+sincemany of the commitments are expected to expire or renewwithout being drawn , the total commitment amounts do not necessarily represent future cash requirements .
+the following is a summary of the contractual amount of credit-related , off-balance sheet financial instruments at december 31: .
+
+Financial table:
+| (Dollars in millions) | 2001 | 2000 |
+| --- | --- | --- |
+| Indemnified securities on loan | $113,047 | $101,438 |
+| Loan commitments | 12,962 | 11,367 |
+| Asset purchase agreements | 10,366 | 7,112 |
+| Standby letters of credit | 3,918 | 4,028 |
+| Letters of credit | 164 | 218 |
+
+Context after table:
+No relevant following text.

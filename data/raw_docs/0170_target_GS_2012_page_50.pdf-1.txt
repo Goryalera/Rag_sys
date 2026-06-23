@@ -1,0 +1,34 @@
+Source: GS/2012/page_50.pdf
+FinQA ID: GS/2012/page_50.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities
+
+Context before table:
+discretionary compensation is significantly impacted by , among other factors , the level of net revenues , overall financial performance , prevailing labor markets , business mix , the structure of our share-based compensation programs and the external environment .
+in the context of more difficult economic and financial conditions , the firm launched an initiative during the second quarter of 2011 to identify areas where we can operate more efficiently and reduce our operating expenses .
+during 2012 and 2011 , we announced targeted annual run rate compensation and non-compensation reductions of approximately $ 1.9 billion in aggregate .
+the table below presents our operating expenses and total staff. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2012 | 2011 | 2010 |
+| Compensation and benefits | $12,944 | $12,223 | $15,376 |
+| U.K. bank payrolltax | — | — | 465 |
+| Brokerage, clearing, exchange anddistribution fees | 2,208 | 2,463 | 2,281 |
+| Market development | 509 | 640 | 530 |
+| Communications and technology | 782 | 828 | 758 |
+| Depreciation and amortization | 1,738 | 1,865 | 1,889 |
+| Occupancy | 875 | 1,030 | 1,086 |
+| Professional fees | 867 | 992 | 927 |
+| Insurance reserves<sup>1</sup> | 598 | 529 | 398 |
+| Other expenses | 2,435 | 2,072 | 2,559 |
+| Total non-compensation expenses | 10,012 | 10,419 | 10,428 |
+| Total operating expenses | $22,956 | $22,642 | $26,269 |
+| Total staff atperiod-end<sup>2</sup> | 32,400 | 33,300 | 35,700 |
+
+Context after table:
+total staff at period-end 2 32400 33300 35700 1 .
+related revenues are included in 201cmarket making 201d on the consolidated statements of earnings .
+includes employees , consultants and temporary staff .
+48 goldman sachs 2012 annual report .

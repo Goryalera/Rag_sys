@@ -1,0 +1,24 @@
+Source: ILMN/2008/page_87.pdf
+FinQA ID: ILMN/2008/page_87.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, debt_liabilities, segments_geography
+
+Context before table:
+the company also created a diagnostics business unit to focus on the emerging opportunity in molecular diagnostics .
+for the year ended december 28 , 2008 , the company had limited activity related to the diagnostics business unit , and operating results were reported on an aggregate basis to the chief operating decision maker of the company , the chief executive officer .
+131 , disclosures about segments of an enterprise and related information , the company operated in one reportable segment for the year ended december 28 , 2008 .
+the company had revenue in the following regions for the years ended december 28 , 2008 , december 30 , 2007 and december 31 , 2006 ( in thousands ) : year ended december 28 , year ended december 30 , year ended december 31 .
+
+Financial table:
+|  | Year Ended   December 28,   2008 | Year Ended   December 30,   2007 | Year Ended   December 31,   2006 |
+| --- | --- | --- | --- |
+| United States | $280,064 | $207,692 | $103,043 |
+| United Kingdom | 67,973 | 34,196 | 22,840 |
+| Other European countries | 127,397 | 75,360 | 32,600 |
+| Asia-Pacific | 72,740 | 35,155 | 15,070 |
+| Other markets | 25,051 | 14,396 | 11,033 |
+| Total | $573,225 | $366,799 | $184,586 |
+
+Context after table:
+net revenues are attributable to geographic areas based on the region of destination .
+notes to consolidated financial statements 2014 ( continued ) .

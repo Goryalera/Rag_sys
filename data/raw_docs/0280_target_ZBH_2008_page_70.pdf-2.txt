@@ -1,0 +1,28 @@
+Source: ZBH/2008/page_70.pdf
+FinQA ID: ZBH/2008/page_70.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+december 31 , 2008 , 2007 and 2006 , included ( in millions ) : .
+
+Financial table:
+|  | 2008 | 2007 | 2006 |
+| --- | --- | --- | --- |
+| Gain on disposition, adjustment or impairment of acquired assets and obligations | $(9.0) | $(1.2) | $(19.2) |
+| Consulting and professional fees | 10.1 | 1.0 | 8.8 |
+| Employee severance and retention | 1.9 | 1.6 | 3.3 |
+| Information technology integration | 0.9 | 2.6 | 3.0 |
+| In-process research & development | 38.5 | 6.5 | 2.9 |
+| Integration personnel | – | – | 2.5 |
+| Facility and employee relocation | 7.5 | – | 1.0 |
+| Distributor acquisitions | 7.3 | 4.1 | – |
+| Sales agent and lease contract terminations | 8.1 | 5.4 | 0.2 |
+| Other | 3.2 | 5.2 | 3.6 |
+| Acquisition, Integration and Other | $68.5 | $25.2 | $6.1 |
+
+Context after table:
+included in the gain on disposition , adjustment or impairment of acquired assets and obligations for 2008 is a favorable adjustment to certain liabilities of acquired companies due to changes in circumstances surrounding those liabilities subsequent to the related measurement period .
+included in the gain on disposition , adjustment or impairment of acquired assets and obligations for 2006 is the sale of the former centerpulse austin land and facilities for a gain of $ 5.1 million and the favorable settlement of two pre- acquisition contingent liabilities .
+these gains were offset by a $ 13.4 million impairment charge for certain centerpulse tradename and trademark intangibles based principally in our europe operating segment .
+in-process research and development charges for 2008 are related to the acquisition of abbott spine .

@@ -1,0 +1,25 @@
+Source: GIS/2006/page_45.pdf
+FinQA ID: GIS/2006/page_45.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+we are unable to estimate the timing of the payments for these items .
+we do not have significant statutory or contractual funding requirements for our defined-benefit retirement and other postretirement benefit plans .
+further information on these plans , including our expected contributions for fiscal 2007 , is set forth in note thirteen to the consolidated financial statements appearing on pages 47 through 50 in item eight of this report .
+in millions , payments due by fiscal year total 2007 2008-09 2010-11 2012 and thereafter .
+
+Financial table:
+| In Millions,Payments Dueby Fiscal Year | Total | 2007 | 2008-09 | 2010-11 | 2012 andThereafter |
+| --- | --- | --- | --- | --- | --- |
+| Long-term debt | $4,546 | $2,131 | $971 | $55 | $1,389 |
+| Accrued interest | 152 | 152 | – | – | – |
+| Operating leases | 408 | 92 | 142 | 89 | 85 |
+| Purchaseobligations | 2,351 | 2,068 | 144 | 75 | 64 |
+| Total | $7,457 | $4,443 | $1,257 | $219 | $1,538 |
+
+Context after table:
+significant accounting estimates for a complete description of our significant accounting policies , please see note one to the consolidated financial statements appearing on pages 35 through 37 in item eight of this report .
+our significant accounting estimates are those that have meaningful impact on the reporting of our financial condition and results of operations .
+these poli- cies include our accounting for trade and consumer promotion activities ; goodwill and other intangible asset impairments ; income taxes ; and pension and other postretirement benefits .
+trade and consumer promotion activities we report sales net of certain coupon and trade promotion costs .

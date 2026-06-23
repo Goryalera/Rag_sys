@@ -1,0 +1,24 @@
+Source: AWK/2018/page_142.pdf
+FinQA ID: AWK/2018/page_142.pdf-3
+Document role: target
+Topics: revenue_sales, expenses_costs, debt_liabilities
+
+Context before table:
+these costs are deferred because the amounts are being recovered in rates or are probable of recovery through rates in future periods .
+regulatory liabilities regulatory liabilities generally represent amounts that are probable of being credited or refunded to customers through the rate-making process .
+also , if costs expected to be incurred in the future are currently being recovered through rates , the company records those expected future costs as regulatory liabilities .
+the following table provides the composition of regulatory liabilities as of december 31: .
+
+Financial table:
+|  | 2018 | 2017 |
+| --- | --- | --- |
+| Income taxes recovered through rates | $1,279 | $1,242 |
+| Removal costs recovered through rates | 309 | 315 |
+| Postretirement benefit liability | 209 | 33 |
+| Pension and other postretirement benefit balancing accounts | 46 | 48 |
+| TCJA reserve on revenue | 36 | — |
+| Other | 28 | 26 |
+| Total regulatory liabilities | $1,907 | $1,664 |
+
+Context after table:
+No relevant following text.

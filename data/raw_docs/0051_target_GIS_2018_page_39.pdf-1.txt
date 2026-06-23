@@ -1,0 +1,31 @@
+Source: GIS/2018/page_39.pdf
+FinQA ID: GIS/2018/page_39.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+No relevant preceding text.
+
+Financial table:
+|  | Fiscal Year |  |  |
+| --- | --- | --- | --- |
+| In Millions | 2018 | 2017 | 2016 |
+| Net earnings, including earnings attributable to redeemable and noncontrollinginterests | $2,163.0 | $1,701.1 | $1,736.8 |
+| Depreciation and amortization | 618.8 | 603.6 | 608.1 |
+| After-taxearnings from joint ventures | (84.7) | (85.0) | (88.4) |
+| Distributions of earnings from joint ventures | 113.2 | 75.6 | 75.1 |
+| Stock-based compensation | 77.0 | 95.7 | 89.8 |
+| Deferred income taxes | (504.3) | 183.9 | 120.6 |
+| Pension and other postretirement benefit plan contributions | (31.8) | (45.4) | (47.8) |
+| Pension and other postretirement benefit plan costs | 4.6 | 35.7 | 118.1 |
+| Divestitures loss (gain) | - | 13.5 | (148.2) |
+| Restructuring, impairment, and other exit costs | 126.0 | 117.0 | 107.2 |
+| Changes in current assets and liabilities, excluding the effects of acquisitions anddivestitures | 542.1 | (194.2) | 298.5 |
+| Other, net | (182.9) | (86.3) | (105.6) |
+| Net cash provided by operating activities | $2,841.0 | $2,415.2 | $2,764.2 |
+
+Context after table:
+in fiscal 2018 , cash provided by operations was $ 2.8 billion compared to $ 2.4 billion in fiscal 2017 .
+the $ 426 million increase was primarily driven by the $ 462 million increase in net earnings and the $ 736 million change in current assets and liabilities , partially offset by a $ 688 million change in deferred income taxes .
+the change in deferred income taxes was primarily related to the $ 638 million provisional benefit from revaluing our net u.s .
+deferred tax liabilities to reflect the new u.s .

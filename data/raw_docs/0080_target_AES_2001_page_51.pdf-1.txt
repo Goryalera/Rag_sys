@@ -1,0 +1,22 @@
+Source: AES/2001/page_51.pdf
+FinQA ID: AES/2001/page_51.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the breakdown of aes 2019s gross margin for the years ended december 31 , 2000 and 1999 , based on the geographic region in which they were earned , is set forth below. .
+
+Financial table:
+|  | 2000 | % of Revenue | 1999 | % of Revenue | % change |
+| --- | --- | --- | --- | --- | --- |
+| North America | $844 million | 25% | $649 million | 32% | 30% |
+| South America | $416 million | 36% | $232 million | 28% | 79% |
+| Caribbean* | $226 million | 21% | $75 million | 24% | 201% |
+| Europe/Africa | $371 million | 29% | $124 million | 29% | 199% |
+| Asia | $138 million | 22% | $183 million | 37% | (26%) |
+
+Context after table:
+* includes venezuela and colombia .
+selling , general and administrative expenses selling , general and administrative expenses increased $ 11 million , or 15% ( 15 % ) , to $ 82 million in 2000 from $ 71 million in 1999 .
+selling , general and administrative expenses as a percentage of revenues remained constant at 1% ( 1 % ) in both 2000 and 1999 .
+the increase is due to an increase in business development activities .

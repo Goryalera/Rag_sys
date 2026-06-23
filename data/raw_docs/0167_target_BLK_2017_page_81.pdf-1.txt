@@ -1,0 +1,25 @@
+Source: BLK/2017/page_81.pdf
+FinQA ID: BLK/2017/page_81.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+cash outflows from investing activities , excluding the impact of consolidated sponsored investment funds , for 2017 were $ 517 million and primarily reflected $ 497 million of investment purchases , $ 155 million of purchases of property and equipment , $ 73 million related to the first reserve transaction and $ 29 million related to the cachematrix transaction , partially offset by $ 205 million of net proceeds from sales and maturities of certain investments .
+cash outflows from financing activities , excluding the impact of consolidated sponsored investment funds , for 2017 were $ 3094 million , primarily resulting from $ 1.4 billion of share repurchases , including $ 1.1 billion in open market- transactions and $ 321 million of employee tax withholdings related to employee stock transactions , $ 1.7 billion of cash dividend payments and $ 700 million of repayments of long- term borrowings , partially offset by $ 697 million of proceeds from issuance of long-term borrowings .
+the company manages its financial condition and funding to maintain appropriate liquidity for the business .
+liquidity resources at december 31 , 2017 and 2016 were as follows : ( in millions ) december 31 , december 31 , cash and cash equivalents ( 1 ) $ 6894 $ 6091 cash and cash equivalents held by consolidated vres ( 2 ) ( 63 ) ( 53 ) .
+
+Financial table:
+| (in millions) | December 31, 2017 | December 31, 2016 |
+| --- | --- | --- |
+| Cash and cash equivalents<sup>(1)</sup> | $6,894 | $6,091 |
+| Cash and cash equivalents held by consolidated VREs<sup>(2)</sup> | (63) | (53) |
+| Subtotal | 6,831 | 6,038 |
+| Credit facility — undrawn | 4,000 | 4,000 |
+| Total liquidity resources<sup>(3)</sup> | $10,831 | $10,038 |
+
+Context after table:
+total liquidity resources ( 3 ) $ 10831 $ 10038 ( 1 ) the percentage of cash and cash equivalents held by the company 2019s u.s .
+subsidiaries was approximately 40% ( 40 % ) and 50% ( 50 % ) at december 31 , 2017 and 2016 , respectively .
+see net capital requirements herein for more information on net capital requirements in certain regulated subsidiaries .
+( 2 ) the company cannot readily access such cash to use in its operating activities .

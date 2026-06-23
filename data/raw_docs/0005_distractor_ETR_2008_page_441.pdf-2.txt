@@ -1,0 +1,30 @@
+Source: ETR/2008/page_441.pdf
+FinQA ID: ETR/2008/page_441.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+smith ) , entergy's chief executive officer and the named executive officer's supervisor consider several factors in determining the amount of stock options it will grant under entergy's equity ownership plans to the named executive officers , including : individual performance ; prevailing market practice in stock option grants ; the targeted long-term value created by the use of stock options ; the number of participants eligible for stock options , and the resulting "burn rate" ( i.e. , the number of stock options authorized divided by the total number of shares outstanding ) to assess the potential dilutive effect ; and the committee's assessment of other elements of compensation provided to the named executive officer for stock option awards to the named executive officers ( other than mr .
+leonard ) , the committee's assessment of individual performance of each named executive officer done in consultation with entergy corporation's chief executive officer is the most important factor in determining the number of options awarded .
+the following table sets forth the number of stock options granted to each named executive officer in 2008 .
+the exercise price for each option was $ 108.20 , which was the closing fair market value of entergy corporation common stock on the date of grant. .
+
+Financial table:
+| Named Exeutive Officer | Stock Options |
+| --- | --- |
+| J. Wayne Leonard | 175,000 |
+| Leo P. Denault | 50,000 |
+| Richard J. Smith | 35,000 |
+| E. Renae Conley | 15,600 |
+| Hugh T. McDonald | 7,000 |
+| Haley Fisackerly | 5,000 |
+| Joseph F. Domino | 7,000 |
+| Roderick K. West | 8,000 |
+| Theodore H. Bunting, Jr. | 18,000 |
+| Carolyn Shanks | 7,000 |
+
+Context after table:
+the option grants awarded to the named executive officers ( other than mr .
+lewis ) ranged in amount between 5000 and 50000 shares .
+lewis did not receive any stock option awards in 2008 .
+leonard , who received 175000 stock options , the committee took special note of his performance as entergy corporation's chief executive officer .

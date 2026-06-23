@@ -1,0 +1,24 @@
+Source: DRE/2012/page_31.pdf
+FinQA ID: DRE/2012/page_31.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities
+
+Context before table:
+29 annual report 2012 duke realty corporation | | those indirect costs not allocated to or absorbed by these operations are charged to general and administrative expenses .
+we regularly review our total overhead cost structure relative to our leasing , development and construction volume and adjust the level of total overhead , generally through changes in our level of staffing in various functional departments , as necessary in order to control overall general and administrative expense .
+general and administrative expenses increased from $ 43.1 million in 2011 to $ 46.4 million in 2012 .
+the following table sets forth the factors that led to the increase in general and administrative expenses from 2011 to 2012 ( in millions ) : .
+
+Financial table:
+| General and administrative expenses - 2011 | $43.1 |
+| --- | --- |
+| Reduction to overall pool of overhead costs (1) | (11.0) |
+| Increased absorption of costs by wholly-owned development and leasing activities (2) | (14.7) |
+| Reduced allocation of costs to Service Operations and Rental Operations (3) | 29.0 |
+| General and administrative expenses - 2012 | $46.4 |
+
+Context after table:
+( 1 ) we reduced our total pool of overhead costs , through staff reductions and other measures , as the result of changes in our product mix and anticipated future levels of third-party construction , leasing , management and other operational activities .
+( 2 ) we increased our focus on development of wholly-owned properties , and also significantly increased our leasing activity during 2012 , which resulted in an increased absorption of overhead costs .
+we capitalized $ 30.4 million and $ 20.0 million of our total overhead costs to leasing and development , respectively , for consolidated properties during 2012 , compared to capitalizing $ 25.3 million and $ 10.4 million of such costs , respectively , for 2011 .
+combined overhead costs capitalized to leasing and development totaled 31.1% ( 31.1 % ) and 20.6% ( 20.6 % ) of our overall pool of overhead costs for 2012 and 2011 , respectively .

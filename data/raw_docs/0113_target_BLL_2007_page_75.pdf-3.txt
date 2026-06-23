@@ -1,0 +1,23 @@
+Source: BLL/2007/page_75.pdf
+FinQA ID: BLL/2007/page_75.pdf-3
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+( see note 3 for further details of the acquisitions. ) on october 13 , 2005 , ball refinanced its senior secured credit facilities to extend debt maturities at lower interest rate spreads and provide the company with additional borrowing capacity for future growth .
+during the third and fourth quarters of 2005 , ball redeemed its 7.75% ( 7.75 % ) senior notes due in august 2006 .
+the refinancing and senior note redemptions resulted in a debt refinancing charge of $ 19.3 million ( $ 12.3 million after tax ) for the related call premium and unamortized debt issuance costs .
+a summary of total interest cost paid and accrued follows: .
+
+Financial table:
+| ($ in millions) | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| Interest costs before refinancing costs | $155.8 | $142.5 | $102.4 |
+| Debt refinancing costs | – | – | 19.3 |
+| Total interest costs | 155.8 | 142.5 | 121.7 |
+| Amounts capitalized | (6.4) | (8.1) | (5.3) |
+| Interest expense | $149.4 | $134.4 | $116.4 |
+| Interest paid during the year(a) | $153.9 | $125.4 | $138.5 |
+
+Context after table:
+( a ) includes $ 6.6 million paid in 2005 in connection with the redemption of the company 2019s senior and senior subordinated notes. .

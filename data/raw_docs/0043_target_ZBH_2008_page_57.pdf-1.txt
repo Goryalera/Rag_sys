@@ -1,0 +1,26 @@
+Source: ZBH/2008/page_57.pdf
+FinQA ID: ZBH/2008/page_57.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+management believes that cash flows from operations , together with available borrowings under the senior credit facility , are sufficient to meet our expected working capital , capital expenditure and debt service needs .
+should investment opportunities arise , we believe that our earnings , balance sheet and cash flows will allow us to obtain additional capital , if necessary .
+contractual obligations we have entered into contracts with various third parties in the normal course of business which will require future payments .
+the following table illustrates our contractual obligations ( in millions ) : contractual obligations total 2009 thereafter .
+
+Financial table:
+| Contractual Obligations | Total | 2009 | 2010 and 2011 | 2012 and 2013 | 2014 and Thereafter |
+| --- | --- | --- | --- | --- | --- |
+| Long-term debt | $460.1 | $– | $– | $460.1 | $– |
+| Operating leases | 149.3 | 38.2 | 51.0 | 30.2 | 29.9 |
+| Purchase obligations | 56.8 | 47.7 | 7.6 | 1.5 | – |
+| Long-term income taxes payable | 116.9 | – | 69.6 | 24.9 | 22.4 |
+| Other long-term liabilities | 237.0 | – | 30.7 | 15.1 | 191.2 |
+| Total contractual obligations | $1,020.1 | $85.9 | $158.9 | $531.8 | $243.5 |
+
+Context after table:
+long-term income taxes payable 116.9 2013 69.6 24.9 22.4 other long-term liabilities 237.0 2013 30.7 15.1 191.2 total contractual obligations $ 1020.1 $ 85.9 $ 158.9 $ 531.8 $ 243.5 critical accounting estimates our financial results are affected by the selection and application of accounting policies and methods .
+significant accounting policies which require management 2019s judgment are discussed below .
+excess inventory and instruments 2013 we must determine as of each balance sheet date how much , if any , of our inventory may ultimately prove to be unsaleable or unsaleable at our carrying cost .
+similarly , we must also determine if instruments on hand will be put to productive use or remain undeployed as a result of excess supply .

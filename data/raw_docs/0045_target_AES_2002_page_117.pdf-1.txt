@@ -1,0 +1,27 @@
+Source: AES/2002/page_117.pdf
+FinQA ID: AES/2002/page_117.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+in december 2002 , the company signed a sales purchase agreement to sell songas .
+the sale is expected to close in early 2003 .
+see note 4 for further discussion of the transaction .
+the following table presents summarized comparative financial information ( in millions ) for the company 2019s investments in 50% ( 50 % ) or less owned investments accounted for using the equity method. .
+
+Financial table:
+| AS OF AND FOR THE YEARS ENDED DECEMBER 31, | 2002 | 2001 | 2000 |
+| --- | --- | --- | --- |
+| Revenues | $2,832 | $6,147 | $6,241 |
+| Operating Income | 695 | 1,717 | 1,989 |
+| Net Income | 229 | 650 | 859 |
+| Current Assets | 1,097 | 3,700 | 2,423 |
+| Noncurrent Assets | 6,751 | 14,942 | 13,080 |
+| Current Liabilities | 1,418 | 3,510 | 3,370 |
+| Noncurrent Liabilities | 3,349 | 8,297 | 5,927 |
+| Stockholder's Equity | 3,081 | 6,835 | 6,206 |
+
+Context after table:
+in 2002 , 2001 and 2000 , the results of operations and the financial position of cemig were negatively impacted by the devaluation of the brazilian real and the impairment charge recorded in 2002 .
+the brazilian real devalued 32% ( 32 % ) , 19% ( 19 % ) and 8% ( 8 % ) for the years ended december 31 , 2002 , 2001 and 2000 , respectively .
+the company recorded $ 83 million , $ 210 million , and $ 64 million of pre-tax non-cash foreign currency transaction losses on its investments in brazilian equity method affiliates during 2002 , 2001 and 2000 , respectively. .

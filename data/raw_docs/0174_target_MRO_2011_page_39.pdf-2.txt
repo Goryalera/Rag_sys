@@ -1,0 +1,26 @@
+Source: MRO/2011/page_39.pdf
+FinQA ID: MRO/2011/page_39.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+consolidated income from continuing operations before income taxes was 9 percent higher in 2011 than in 2010 , largely due to higher liquid hydrocarbon prices .
+this improvement was offset by increased income taxes primarily the result of excess foreign tax credits generated during 2011 that we do not expect to utilize in the future .
+the effective income tax rate for continuing operations was 61 percent in 2011 compared to 54 percent in 2010 .
+revenues are summarized in the following table : ( in millions ) 2011 2010 .
+
+Financial table:
+| <i>(In millions)</i> | 2011 | 2010 |
+| --- | --- | --- |
+| E&P | $13,029 | $10,782 |
+| OSM | 1,588 | 833 |
+| IG | 93 | 150 |
+| Segment revenues | 14,710 | 11,765 |
+| Elimination of intersegment revenues | (47) | (75) |
+| Total revenues | $14,663 | $11,690 |
+
+Context after table:
+e&p segment revenues increased $ 2247 million from 2010 to 2011 , primarily due to higher average liquid hydrocarbon realizations , which were $ 99.37 per bbl in 2011 , a 31 percent increase over 2010 .
+revenues in 2010 included net pre-tax gains of $ 95 million on derivative instruments intended to mitigate price risk on future sales of liquid hydrocarbons and natural gas .
+included in our e&p segment are supply optimization activities which include the purchase of commodities from third parties for resale .
+supply optimization serves to aggregate volumes in order to satisfy transportation commitments and to achieve flexibility within product types and delivery points .

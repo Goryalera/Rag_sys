@@ -1,0 +1,33 @@
+Source: AON/2011/page_91.pdf
+FinQA ID: AON/2011/page_91.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+in addition , as part of the consideration , certain outstanding hewitt stock options were converted into options to purchase 4.5 million shares of aon common stock .
+these items are detailed further in note 8 2018 2018debt 2019 2019 and note 11 2018 2018stockholders 2019 equity 2019 2019 .
+the transaction has been accounted for using the acquisition method of accounting which requires , among other things , that most assets acquired and liabilities assumed be recognized at their fair values as of the acquisition date .
+the following table summarizes the amounts recognized for assets acquired and liabilities assumed as of the acquisition date ( in millions ) : amounts recorded as of the acquisition .
+
+Financial table:
+|  | Amountsrecorded as ofthe acquisitiondate |
+| --- | --- |
+| Working capital (1) | $348 |
+| Property, equipment, and capitalized software | 297 |
+| Identifiable intangible assets: |  |
+| Customer relationships | 1,800 |
+| Trademarks | 890 |
+| Technology | 215 |
+| Other noncurrent assets (2) | 344 |
+| Long-term debt | 346 |
+| Other noncurrent liabilities (3) | 360 |
+| Net deferred tax liability (4) | 1,021 |
+| Net assets acquired | 2,167 |
+| Goodwill | 2,765 |
+| Total consideration transferred | $4,932 |
+
+Context after table:
+( 1 ) includes cash and cash equivalents , short-term investments , client receivables , other current assets , accounts payable and other current liabilities .
+( 2 ) includes primarily deferred contract costs and long-term investments .
+( 3 ) includes primarily unfavorable lease obligations and deferred contract revenues .
+( 4 ) included in other current assets ( $ 31 million ) , deferred tax assets ( $ 30 million ) , other current liabilities ( $ 7 million ) and deferred tax liabilities ( $ 1.1 billion ) in the company 2019s consolidated statements of financial position .

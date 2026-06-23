@@ -1,0 +1,24 @@
+Source: UNP/2007/page_25.pdf
+FinQA ID: UNP/2007/page_25.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+free cash flow is not considered a financial measure under accounting principles generally accepted in the united states ( gaap ) by sec regulation g and item 10 of sec regulation s-k .
+we believe free cash flow is important in evaluating our financial performance and measures our ability to generate cash without additional external financings .
+free cash flow should be considered in addition to , rather than as a substitute for , cash provided by operating activities .
+the following table reconciles cash provided by operating activities ( gaap measure ) to free cash flow ( non-gaap measure ) : millions of dollars 2007 2006 2005 .
+
+Financial table:
+| <i>Millions of Dollars</i> | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| Cash provided by operating activities | $3,277 | $2,880 | $2,595 |
+| Cash used in investing activities | (2,426) | (2,042) | (2,047) |
+| Dividends paid | (364) | (322) | (314) |
+| Free cash flow | $487 | $516 | $234 |
+
+Context after table:
+2008 outlook 2022 safety 2013 operating a safe railroad benefits our employees , our customers , our shareholders , and the public .
+we will continue using a multi-faceted approach to safety , utilizing technology , risk assessment , quality control , and training for , and engaging with our employees .
+we plan to implement total safety culture ( tsc ) throughout our operations .
+tsc , an employee-focused initiative that has helped improve safety , is a process designed to establish , maintain , and promote safety among co-workers .

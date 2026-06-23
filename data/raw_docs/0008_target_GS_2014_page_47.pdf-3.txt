@@ -1,0 +1,27 @@
+Source: GS/2014/page_47.pdf
+FinQA ID: GS/2014/page_47.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+management 2019s discussion and analysis investing & lending investing & lending includes our investing activities and the origination of loans to provide financing to clients .
+these investments and loans are typically longer-term in nature .
+we make investments , some of which are consolidated , directly and indirectly through funds that we manage , in debt securities and loans , public and private equity securities , and real estate entities .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2014 | 2013 | 2012 |
+| Equity securities | $3,813 | $3,930 | $2,800 |
+| Debt securities and loans | 2,165 | 1,947 | 1,850 |
+| Other<sup>1</sup> | 847 | 1,141 | 1,241 |
+| Total net revenues | 6,825 | 7,018 | 5,891 |
+| Operating expenses | 2,819 | 2,686 | 2,668 |
+| Pre-tax earnings | $4,006 | $4,332 | $3,223 |
+
+Context after table:
+includes net revenues of $ 325 million for 2014 , $ 329 million for 2013 and $ 362 million for 2012 related to metro international trade services llc .
+we completed the sale of this consolidated investment in december 2014 .
+net revenues in investing & lending were $ 6.83 billion for 2014 , 3% ( 3 % ) lower than 2013 .
+net gains from investments in equity securities were slightly lower due to a significant decrease in net gains from investments in public equities , as movements in global equity prices during 2014 were less favorable compared with 2013 , partially offset by an increase in net gains from investments in private equities , primarily driven by company-specific events .

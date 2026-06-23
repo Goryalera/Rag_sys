@@ -1,0 +1,25 @@
+Source: AWK/2018/page_97.pdf
+FinQA ID: AWK/2018/page_97.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+the company expects to make pension contributions to the plan trusts of up to $ 31 million in 2019 .
+in addition , we estimate that contributions will amount to $ 32 million , $ 29 million , $ 29 million and $ 29 million in 2020 , 2021 , 2022 and 2023 , respectively .
+actual amounts contributed could change materially from these estimates as a result of changes in assumptions and actual investment returns , among other factors .
+cash flows used in investing activities the following table provides a summary of the major items affecting our cash flows used in investing activities: .
+
+Financial table:
+|  | For the Years Ended December 31, |  |  |
+| --- | --- | --- | --- |
+| (In millions) | 2018 | 2017 | 2016 |
+| Net capital expenditures | $(1,586) | $(1,434) | $(1,311) |
+| Acquisitions | (398) | (177) | (204) |
+| Other investing activities, net(a) | (52) | (61) | (75) |
+| Net cash flows used in investing activities | $(2,036) | $(1,672) | $(1,590) |
+
+Context after table:
+( a ) includes removal costs from property , plant and equipment retirements and proceeds from sale of assets .
+in 2018 and 2017 , cash flows used in investing activities increased primarily due to an increase in our regulated capital expenditures , principally from incremental investments associated with the replacement and renewal of our transmission and distribution infrastructure in our regulated businesses , as well as acquisitions in both our regulated businesses and market-based businesses , as discussed below .
+our infrastructure investment plan consists of both infrastructure renewal programs , where we replace infrastructure , as needed , and major capital investment projects , where we construct new water and wastewater treatment and delivery facilities to meet new customer growth and water quality regulations .
+our projected capital expenditures and other investments are subject to periodic review and revision to reflect changes in economic conditions and other factors. .

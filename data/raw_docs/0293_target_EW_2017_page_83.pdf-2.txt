@@ -1,0 +1,30 @@
+Source: EW/2017/page_83.pdf
+FinQA ID: EW/2017/page_83.pdf-2
+Document role: target
+Topics: expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the acquisition was accounted for as a business combination .
+tangible and intangible assets acquired were recorded based on their estimated fair values at the acquisition date .
+the excess of the purchase price over the fair value of net assets acquired was recorded to goodwill .
+the following table summarizes the fair values of the assets acquired and liabilities assumed ( in millions ) : .
+
+Financial table:
+| Current assets | $22.7 |
+| --- | --- |
+| Property and equipment, net | 1.2 |
+| Goodwill | 316.5 |
+| Developed technology | 109.2 |
+| IPR&D | 87.9 |
+| Other assets | 0.8 |
+| Current liabilities assumed | (5.1) |
+| Deferred income taxes | (17.6) |
+| Total purchase price | 515.6 |
+| Less: cash acquired | (4.3) |
+| Total purchase price, net of cash acquired | $511.3 |
+
+Context after table:
+goodwill includes expected synergies and other benefits the company believes will result from the acquisition .
+goodwill was assigned to the company 2019s rest of world segment and is not deductible for tax purposes .
+ipr&d has been capitalized at fair value as an intangible asset with an indefinite life and will be assessed for impairment in subsequent periods .
+the fair value of the ipr&d was determined using the income approach .

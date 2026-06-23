@@ -1,0 +1,31 @@
+Source: JPM/2014/page_70.pdf
+FinQA ID: JPM/2014/page_70.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+management 2019s discussion and analysis 68 jpmorgan chase & co./2014 annual report consolidated results of operations the following section provides a comparative discussion of jpmorgan chase 2019s consolidated results of operations on a reported basis for the three-year period ended december 31 , 2014 .
+factors that relate primarily to a single business segment are discussed in more detail within that business segment .
+for a discussion of the critical accounting estimates used by the firm that affect the consolidated results of operations , see pages 161 2013165 .
+revenue year ended december 31 .
+
+Financial table:
+| (in millions) | 2014 | 2013 | 2012 |
+| --- | --- | --- | --- |
+| Investment banking fees | $6,542 | $6,354 | $5,808 |
+| Principal transactions<sup>(a)</sup> | 10,531 | 10,141 | 5,536 |
+| Lending- and deposit-related fees | 5,801 | 5,945 | 6,196 |
+| Asset management, administration and commissions | 15,931 | 15,106 | 13,868 |
+| Securities gains | 77 | 667 | 2,110 |
+| Mortgage fees and related income | 3,563 | 5,205 | 8,687 |
+| Card income | 6,020 | 6,022 | 5,658 |
+| Other income<sup>(b)</sup> | 2,106 | 3,847 | 4,258 |
+| Noninterest revenue | 50,571 | 53,287 | 52,121 |
+| Net interest income | 43,634 | 43,319 | 44,910 |
+| Total net revenue | $94,205 | $96,606 | $97,031 |
+
+Context after table:
+( a ) included funding valuation adjustments ( ( 201cfva 201d ) effective 2013 ) ) and debit valuation adjustments ( 201cdva 201d ) on over-the-counter ( 201cotc 201d ) derivatives and structured notes , measured at fair value .
+fva and dva gains/ ( losses ) were $ 468 million and $ ( 1.9 ) billion for the years ended december 31 , 2014 and 2013 , respectively .
+dva losses were ( $ 930 ) million for the year ended december 31 , 2012 .
+( b ) included operating lease income of $ 1.7 billion , $ 1.5 billion and $ 1.3 billion for the years ended december 31 , 2014 , 2013 and 2012 , respectively .

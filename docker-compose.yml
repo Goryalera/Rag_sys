@@ -1,0 +1,55 @@
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2.13.0
+    container_name: financial-rag-opensearch
+    environment:
+      - discovery.type=single-node
+      - bootstrap.memory_lock=true
+      - "OPENSEARCH_JAVA_OPTS=-Xms1g -Xmx1g"
+      # Local-dev only: disable the security plugin so the app connects over plain HTTP.
+      - DISABLE_SECURITY_PLUGIN=true
+      - DISABLE_INSTALL_DEMO_CONFIG=true
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+      nofile:
+        soft: 65536
+        hard: 65536
+    ports:
+      - "9200:9200"
+      - "9600:9600"
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:9200/_cluster/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  app:
+    build: .
+    container_name: financial-rag-app
+    depends_on:
+      opensearch:
+        condition: service_healthy
+    environment:
+      - OPENSEARCH_HOST=opensearch
+      - OPENSEARCH_PORT=9200
+      - OPENSEARCH_USE_SSL=false
+      - OPENSEARCH_VERIFY_CERTS=false
+      # GigaChat credentials are read from your local .env file.
+      - GIGACHAT_CREDENTIALS=${GIGACHAT_CREDENTIALS}
+      - GIGACHAT_SCOPE=${GIGACHAT_SCOPE:-GIGACHAT_API_PERS}
+      - GIGACHAT_MODEL=${GIGACHAT_MODEL:-GigaChat-2-Max}
+    ports:
+      - "8501:8501"
+    volumes:
+      # Persist the prepared data and downloaded model weights between runs.
+      - ./data:/app/data
+      - hf-cache:/root/.cache/huggingface
+    command: streamlit run financial_rag/ui/streamlit_app.py --server.address=0.0.0.0
+
+volumes:
+  opensearch-data:
+  hf-cache:

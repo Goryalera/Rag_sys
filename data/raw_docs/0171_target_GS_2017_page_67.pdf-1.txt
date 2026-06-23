@@ -1,0 +1,32 @@
+Source: GS/2017/page_67.pdf
+FinQA ID: GS/2017/page_67.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities
+
+Context before table:
+in addition , see 201cuse of estimates 201d for further information about expenses that may arise from litigation and regulatory proceedings .
+in the context of the challenging environment , we completed an initiative during 2016 that identified areas where we can operate more efficiently , resulting in a reduction of approximately $ 900 million in annual run rate compensation .
+for 2016 , net savings from this initiative , after severance and other related costs , were approximately $ 500 million .
+the table below presents our operating expenses and total staff ( including employees , consultants and temporary staff ) . .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2017 | 2016 | 2015 |
+| Compensation and benefits | $11,853 | $11,647 | $12,678 |
+| Brokerage, clearing, exchangeand distribution fees | 2,540 | 2,555 | 2,576 |
+| Market development | 588 | 457 | 557 |
+| Communications and technology | 897 | 809 | 806 |
+| Depreciation and amortization | 1,152 | 998 | 991 |
+| Occupancy | 733 | 788 | 772 |
+| Professional fees | 965 | 882 | 963 |
+| Other expenses | 2,213 | 2,168 | 5,699 |
+| Totalnon-compensationexpenses | 9,088 | 8,657 | 12,364 |
+| Total operating expenses | $20,941 | $20,304 | $25,042 |
+| Total staff atperiod-end | 36,600 | 34,400 | 36,800 |
+
+Context after table:
+in the table above , other expenses for 2015 included $ 3.37 billion recorded for the settlement agreement with the rmbs working group .
+see note 27 to the consolidated financial statements in part ii , item 8 of our annual report on form 10-k for the year ended december 31 , 2015 for further information .
+operating expenses in the consolidated statements of earnings were $ 20.94 billion for 2017 , 3% ( 3 % ) higher than 2016 .
+compensation and benefits expenses in the consolidated statements of earnings were $ 11.85 billion for 2017 , 2% ( 2 % ) higher than 2016 .

@@ -1,0 +1,28 @@
+Source: CME/2017/page_57.pdf
+FinQA ID: CME/2017/page_57.pdf-4
+Document role: target
+Topics: revenue_sales, expenses_costs, segments_geography
+
+Context before table:
+2022 compensation and benefits expense increased as a result of higher average headcount primarily in our international locations as well as normal cost of living adjustments .
+2016 compared with 2015 operating expenses increased by $ 54.4 million in 2016 when compared with 2015 .
+the following table shows the estimated impact of key factors resulting in the net decrease in operating expenses .
+( dollars in millions ) over-year change change as a percentage of 2015 expenses .
+
+Financial table:
+| (dollars in millions) | Year-Over-YearChange | Change as aPercentage of2015 Expenses |
+| --- | --- | --- |
+| Loss on datacenter and related legal fees | $28.6 | 2% |
+| Professional fees and outside services | 24.4 | 2 |
+| Foreign currency exchange rate fluctuation | 13.2 | 1 |
+| Licensing and other fee agreements | 12.0 | 1 |
+| Reorganization, severance and retirement costs | (8.1) | (1) |
+| Real estate taxes and fees | (10.0) | (1) |
+| Other expenses, net | (5.7) | — |
+| Total | $54.4 | 4% |
+
+Context after table:
+overall operating expenses increased in 2016 when compared with 2015 due to the following reasons : 2022 in 2016 , we recognized total losses and expenses of $ 28.6 million , including a net loss on write-down to fair value of the assets and certain other transaction fees of $ 27.1 million within other expenses and $ 1.5 million of legal and other fees as a result of our sale and leaseback of our datacenter .
+2022 professional fees and outside services expense increased in 2016 largely due to an increase in legal and regulatory efforts related to our business activities and product offerings as well as an increase in professional fees related to a greater reliance on consultants for security and systems enhancement work .
+2022 in 2016 , we recognized a net loss of $ 24.5 million due to an unfavorable change in exchange rates on foreign cash balances , compared with a net loss of $ 11.3 million in 2015 .
+2022 licensing and other fee sharing agreements expense increased due to higher expense related to revenue sharing agreements for certain equity and energy contracts due to both higher volume and an increase in license rates for certain equity and energy products. .

@@ -1,0 +1,25 @@
+Source: D/2002/page_39.pdf
+FinQA ID: D/2002/page_39.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+other taxes decreased in 2001 because its utility operations in virginia became subject to state income taxes in lieu of gross receipts taxes effective january 2001 .
+in addition , dominion recognized higher effective rates for foreign earnings and higher pretax income in relation to non-conventional fuel tax credits realized .
+dominion energy 2002 2001 2000 ( millions , except per share amounts ) .
+
+Financial table:
+| (millions, except pershare amounts) | 2002 | 2001 | 2000 |
+| --- | --- | --- | --- |
+| Operating revenue | $5,940 | $6,144 | $4,894 |
+| Operating expenses | 4,520 | 4,749 | 3,939 |
+| Net income contribution | 770 | 723 | 489 |
+| Earnings per share contribution | $2.72 | $2.86 | $2.07 |
+| Electricity supplied* (million mwhrs) | 101 | 95 | 83 |
+| Gas transmission throughput (bcf) | 597 | 553 | 567 |
+
+Context after table:
+* amounts presented are for electricity supplied by utility and merchant generation operations .
+operating results 2014 2002 dominion energy contributed $ 2.72 per diluted share on net income of $ 770 million for 2002 , a net income increase of $ 47 million and an earnings per share decrease of $ 0.14 over 2001 .
+net income for 2002 reflected lower operating revenue ( $ 204 million ) , operating expenses ( $ 229 million ) and other income ( $ 27 million ) .
+interest expense and income taxes , which are discussed on a consolidated basis , decreased $ 50 million over 2001 .

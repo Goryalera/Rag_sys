@@ -1,0 +1,26 @@
+Source: UNP/2011/page_24.pdf
+FinQA ID: UNP/2011/page_24.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+( gaap ) by sec regulation g and item 10 of sec regulation s-k .
+we believe free cash flow is important in evaluating our financial performance and measures our ability to generate cash without additional external financings .
+free cash flow should be considered in addition to , rather than as a substitute for , cash provided by operating activities .
+the following table reconciles cash provided by operating activities ( gaap measure ) to free cash flow ( non-gaap measure ) : millions 2011 2010 2009 .
+
+Financial table:
+| <i>Millions</i> | <i>2011</i> | <i>2010</i> | <i>2009</i> |
+| --- | --- | --- | --- |
+| Cash provided by operating activities | $5,873 | $4,105 | $3,204 |
+| Receivables securitization facility [a] | - | 400 | 184 |
+| Cash provided by operating activities adjusted for the receivables securitizationfacility | 5,873 | 4,505 | 3,388 |
+| Cash used in investing activities | (3,119) | (2,488) | (2,145) |
+| Dividends paid | (837) | (602) | (544) |
+| Free cash flow | $1,917 | $1,415 | $699 |
+
+Context after table:
+[a] effective january 1 , 2010 , a new accounting standard required us to account for receivables transferred under our receivables securitization facility as secured borrowings in our consolidated statements of financial position and as financing activities in our consolidated statements of cash flows .
+the receivables securitization facility is included in our free cash flow calculation to adjust cash provided by operating activities as though our receivables securitization facility had been accounted for under the new accounting standard for all periods presented .
+2012 outlook f0b7 safety 2013 operating a safe railroad benefits our employees , our customers , our shareholders , and the communities we serve .
+we will continue using a multi-faceted approach to safety , utilizing technology , risk assessment , quality control , training and employee engagement and targeted capital investments .

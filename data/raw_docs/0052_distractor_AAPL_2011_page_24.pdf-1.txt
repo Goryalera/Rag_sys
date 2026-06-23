@@ -1,0 +1,21 @@
+Source: AAPL/2011/page_24.pdf
+FinQA ID: AAPL/2011/page_24.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+fiscal year ending september 30 .
+copyright a9 2011 s&p , a division of the mcgraw-hill companies inc .
+copyright a9 2011 dow jones & co .
+september 30 , september 30 , september 30 , september 30 , september 30 , september 30 .
+
+Financial table:
+|  | September 30, 2006 | September 30, 2007 | September 30, 2008 | September 30, 2009 | September 30, 2010 | September 30, 2011 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Apple Inc. | $100 | $199 | $148 | $241 | $369 | $495 |
+| S&P 500 | $100 | $116 | $91 | $85 | $93 | $94 |
+| S&P Computer Hardware | $100 | $148 | $124 | $147 | $174 | $197 |
+| Dow Jones US Technology | $100 | $123 | $94 | $104 | $117 | $120 |
+
+Context after table:
+No relevant following text.

@@ -1,0 +1,27 @@
+Source: PKG/2004/page_23.pdf
+FinQA ID: PKG/2004/page_23.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+pca 2019s effective tax rate was 38.0% ( 38.0 % ) for the year ended december 31 , 2004 and 42.3% ( 42.3 % ) for the year ended december 31 , 2003 .
+the higher tax rate in 2003 is due to stable permanent items over lower book income ( loss ) .
+for both years 2004 and 2003 tax rates are higher than the federal statutory rate of 35.0% ( 35.0 % ) due to state income taxes .
+year ended december 31 , 2003 compared to year ended december 31 , 2002 the historical results of operations of pca for the years ended december 31 , 2003 and 2002 are set forth below : for the year ended december 31 , ( in millions ) 2003 2002 change .
+
+Financial table:
+| <i></i> | For the Year Ended December 31, |  |  |
+| --- | --- | --- | --- |
+| <i>(In millions)</i> | 2003 | 2002 | Change |
+| Net sales | $1,735.5 | $1,735.9 | $(0.4) |
+| Income before interest and taxes | $96.9 | $145.3 | $(48.4) |
+| Interest expense, net | (121.8) | (67.7) | (54.1) |
+| Income (loss) before taxes | (24.9) | 77.6 | (102.5) |
+| (Provision) benefit for income taxes | 10.5 | (29.4) | 39.9 |
+| Net income (loss) | $(14.4) | $48.2 | $(62.6) |
+
+Context after table:
+net sales net sales decreased by $ 0.4 million , or 0.0% ( 0.0 % ) , for the year ended december 31 , 2003 from the year ended december 31 , 2002 .
+net sales increased due to improved sales volumes compared to 2002 , however , this increase was entirely offset by lower sales prices .
+total corrugated products volume sold increased 2.1% ( 2.1 % ) to 28.1 billion square feet in 2003 compared to 27.5 billion square feet in 2002 .
+on a comparable shipment-per-workday basis , corrugated products sales volume increased 1.7% ( 1.7 % ) in 2003 from 2002 .

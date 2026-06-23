@@ -1,0 +1,23 @@
+Source: FBHS/2017/page_46.pdf
+FinQA ID: FBHS/2017/page_46.pdf-1
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+corporate corporate expenses in 2016 benefited from the absence of transaction costs associated with the norcraft acquisition ( $ 15.1 million in 2015 ) .
+this benefit was offset by higher employee-related costs and lower defined benefit plan income .
+
+Financial table:
+| <i>(In millions)</i> | 2016 | 2015 |
+| --- | --- | --- |
+| General and administrative expense | $(80.9) | $(70.1) |
+| Defined benefit plan income | 2.9 | 6.1 |
+| Defined benefit plan recognition of actuarial losses | (1.9) | (2.5) |
+| Norcraft transaction costs<sup>(a)</sup> | — | (15.1) |
+| Total Corporate expenses | $(79.9) | $(81.6) |
+
+Context after table:
+( a ) represents external costs directly related to the acquisition of norcraft and primarily includes expenditures for banking , legal , accounting and other similar services .
+in future periods the company may record , in the corporate segment , material expense or income associated with actuarial gains and losses arising from periodic remeasurement of our liabilities for defined benefit plans .
+at a minimum the company will remeasure its defined benefit plan liabilities in the fourth quarter of each year .
+remeasurements due to plan amendments and settlements may also occur in interim periods during the year .

@@ -1,0 +1,21 @@
+Source: BKR/2017/page_56.pdf
+FinQA ID: BKR/2017/page_56.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the registration statement will expire in 2020 .
+during the year ended december 31 , 2017 , we used cash to fund a variety of activities including certain working capital needs and restructuring costs , capital expenditures , business acquisitions , the payment of dividends and share repurchases .
+we believe that cash on hand , cash flows generated from operations and the available credit facility will provide sufficient liquidity to manage our global cash needs .
+cash flows cash flows provided by ( used in ) each type of activity were as follows for the years ended december 31: .
+
+Financial table:
+| (In millions) | 2017 | 2016 | 2015 |
+| --- | --- | --- | --- |
+| Operating activities | $(799) | $262 | $1,277 |
+| Investing activities | (4,130) | (472) | (466) |
+| Financing activities | 10,919 | (102) | (515) |
+
+Context after table:
+operating activities our largest source of operating cash is payments from customers , of which the largest component is collecting cash related to product or services sales including advance payments or progress collections for work to be performed .
+the primary use of operating cash is to pay our suppliers , employees , tax authorities and others for a wide range of material and services. .

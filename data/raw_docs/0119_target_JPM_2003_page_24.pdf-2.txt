@@ -1,0 +1,30 @@
+Source: JPM/2003/page_24.pdf
+FinQA ID: JPM/2003/page_24.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the impb business provides invest- ment management services to institutional investors , high net worth individuals and retail customers and also provides person- alized advice and solutions to wealthy individuals and families .
+jpmp , the firm 2019s private equity business , provides equity and mez- zanine capital financing to private companies .
+the firm 2019s national consumer and middle market businesses , which provide lending and full-service banking to consumers and small and middle mar- ket businesses , comprise chase financial services ( 201ccfs 201d ) .
+financial performance of jpmorgan chase as of or for the year ended december 31 .
+
+Financial table:
+| (in millions, except per share and ratio data) | 2003 | 2002 | Change |
+| --- | --- | --- | --- |
+| Revenue | $33,256 | $29,614 | 12% |
+| Noninterest expense | 21,688 | 22,764 | (5) |
+| Provision for credit losses | 1,540 | 4,331 | (64) |
+| Net income | 6,719 | 1,663 | 304 |
+| Net income per share – diluted | 3.24 | 0.80 | 305 |
+| Average common equity | 42,988 | 41,368 | 4 |
+| Return on average common equity (“ROCE”) | 16% | 4% | 1,200bp |
+| Tier 1 capital ratio | 8.5% | 8.2% | 30bp |
+| Total capital ratio | 11.8 | 12.0 | (20) |
+| Tier 1 leverage ratio | 5.6 | 5.1 | 50 |
+
+Context after table:
+in 2003 , global growth strengthened relative to the prior two years .
+economy improved significantly , supported by diminishing geopolitical uncertainties , new tax relief , strong profit growth , low interest rates and a rising stock market .
+businesses continued to grow at an extraor- dinary pace , as a result of ongoing investment in information technologies .
+profit margins rose to levels not seen in a long time .

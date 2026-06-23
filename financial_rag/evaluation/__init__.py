@@ -1,0 +1,1 @@
+"""Financial RAG: evaluation package."""

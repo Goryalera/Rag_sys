@@ -1,0 +1,25 @@
+Source: FBHS/2017/page_48.pdf
+FinQA ID: FBHS/2017/page_48.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+we used the proceeds from the senior notes offering to pay down our revolving credit facility and for general corporate purposes .
+on december 31 , 2017 , the outstanding amount of the senior notes , net of underwriting commissions and price discounts , was $ 892.6 million .
+cash flows below is a summary of cash flows for the years ended december 31 , 2017 , 2016 and 2015 .
+( in millions ) 2017 2016 2015 .
+
+Financial table:
+| <i>(In millions)</i> | 2017 | 2016 | 2015 |
+| --- | --- | --- | --- |
+| Net cash provided by operating activities | $600.3 | $650.5 | $429.2 |
+| Net cash used in investing activities | (287.7) | (385.1) | (766.6) |
+| Net cash (used in) provided by financing activities | (250.1) | (250.4) | 398.8 |
+| Effect of foreign exchange rate changes on cash | 9.0 | (2.0) | (14.8) |
+| Net increase in cash and cash equivalents | $71.5 | $13.0 | $46.6 |
+
+Context after table:
+net cash provided by operating activities was $ 600.3 million in 2017 compared to $ 650.5 million in 2016 and $ 429.2 million in 2015 .
+the $ 50.2 million decrease in cash provided by operating activities from 2017 to 2016 was primarily due to higher build in working capital , primarily driven by higher inventory purchases in 2017 , partially offset by a higher net income .
+the $ 221.3 million increase in cash provided by operating activities from 2015 to 2016 was primarily due to a reduction in working capital in 2016 compared to 2015 and higher net income .
+net cash used in investing activities was $ 287.7 million in 2017 compared to $ 385.1 million in 2016 and $ 766.6 million in 2015 .

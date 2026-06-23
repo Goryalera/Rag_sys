@@ -1,0 +1,24 @@
+Source: RSG/2010/page_114.pdf
+FinQA ID: RSG/2010/page_114.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the following pro forma information is presented assuming the acquisition had been completed as of january 1 , 2008 .
+the unaudited pro forma information presented has been prepared for illustrative purposes and is not intended to be indicative of the results of operations that would have actually occurred had the acquisition been consummated at the beginning of the periods presented or of future results of the combined operations .
+furthermore , the pro forma results do not give effect to all cost savings or incremental costs that occur as a result of the integration and consolidation of the acquisition ( in millions , except share and per share amounts ) .
+year ended december 31 , ( unaudited ) .
+
+Financial table:
+|  | Year Ended December 31, 2008 (unaudited) |
+| --- | --- |
+| Revenue | $9,362.2 |
+| Net income | 285.7 |
+| Basic earnings per share | 0.76 |
+| Diluted earnings per share | 0.75 |
+
+Context after table:
+the unaudited pro forma financial information includes adjustments for amortization of identifiable intangible assets , accretion of discounts to fair value associated with debt , environmental , self-insurance and other liabilities , accretion of capping , closure and post-closure obligations and amortization of the related assets , and provision for income taxes .
+restructuring charges as a result of the 2008 allied acquisition , we committed to a restructuring plan related to our corporate overhead and other administrative and operating functions .
+the plan included closing our corporate office in florida , consolidating administrative functions to arizona , the former headquarters of allied , and reducing staffing levels .
+the plan also included closing and consolidating certain operating locations and terminating certain leases .

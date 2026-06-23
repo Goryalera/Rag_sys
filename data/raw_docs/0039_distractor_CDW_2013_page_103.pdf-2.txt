@@ -1,0 +1,25 @@
+Source: CDW/2013/page_103.pdf
+FinQA ID: CDW/2013/page_103.pdf-2
+Document role: distractor
+Topics: distractor
+
+Context before table:
+post-ipo equity awards the company has elected to use the black-scholes option pricing model to estimate the fair value of stock options granted .
+the black-scholes option pricing model incorporates various assumptions including volatility , expected term , risk-free interest rates and dividend yields .
+the assumptions used to value the stock options granted during the year ended december 31 , 2013 are presented below .
+year ended december 31 , assumptions 2013 .
+
+Financial table:
+| Assumptions | Year Ended December 31, 2013 |
+| --- | --- |
+| Weighted-average grant date fair value | $4.75 |
+| Weighted-average volatility<sup>(1)</sup> | 35.00% |
+| Weighted-average risk-free rate<sup>(2)</sup> | 1.58% |
+| Dividend yield | 1.00% |
+| Expected term (in years)<sup>(3)</sup> | 5.4 |
+
+Context after table:
+expected term ( in years ) ( 3 ) .
+5.4 ( 1 ) based upon an assessment of the two-year , five-year and implied volatility for the company 2019s selected peer group , adjusted for the company 2019s leverage .
+( 2 ) based on a composite u.s .
+( 3 ) the expected term is calculated using the simplified method .

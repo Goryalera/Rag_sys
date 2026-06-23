@@ -1,0 +1,29 @@
+Source: UNP/2010/page_55.pdf
+FinQA ID: UNP/2010/page_55.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+export and import traffic is moved through gulf coast and pacific coast ports and across the mexican and canadian borders .
+the railroad , along with its subsidiaries and rail affiliates , is our one reportable operating segment .
+although revenues are analyzed by commodity group , we analyze the net financial results of the railroad as one segment due to the integrated nature of our rail network .
+the following table provides revenue by commodity group : millions 2010 2009 2008 .
+
+Financial table:
+| <i>Millions</i> | <i>2010</i> | <i>2009</i> | <i>2008</i> |
+| --- | --- | --- | --- |
+| Agricultural | $3,018 | $2,666 | $3,174 |
+| Automotive | 1,271 | 854 | 1,344 |
+| Chemicals | 2,425 | 2,102 | 2,494 |
+| Energy | 3,489 | 3,118 | 3,810 |
+| Industrial Products | 2,639 | 2,147 | 3,273 |
+| Intermodal | 3,227 | 2,486 | 3,023 |
+| Total freight revenues | $16,069 | $13,373 | $17,118 |
+| Other revenues | 896 | 770 | 852 |
+| Total operating revenues | $16,965 | $14,143 | $17,970 |
+
+Context after table:
+although our revenues are principally derived from customers domiciled in the u.s. , the ultimate points of origination or destination for some products transported are outside the u.s .
+basis of presentation 2013 the consolidated financial statements are presented in accordance with accounting principles generally accepted in the u.s .
+( gaap ) as codified in the financial accounting standards board ( fasb ) accounting standards codification ( asc ) .
+significant accounting policies principles of consolidation 2013 the consolidated financial statements include the accounts of union pacific corporation and all of its subsidiaries .

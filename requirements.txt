@@ -1,0 +1,26 @@
+# Vector store + BM25
+opensearch-py>=2.4.0
+
+# Generation (GigaChat 2 Max)
+gigachat>=0.1.30
+
+# Embeddings + reranking
+sentence-transformers>=3.0.0
+FlagEmbedding>=1.2.10
+scikit-learn>=1.4.0
+
+# Document loading
+pypdf>=4.2.0
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0
+
+# Config / data
+python-dotenv>=1.0.0
+pandas>=2.2.0
+
+# Evaluation
+datasets>=2.19.0
+ragas>=0.1.20
+
+# UI
+streamlit>=1.35.0

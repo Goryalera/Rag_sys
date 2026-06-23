@@ -1,0 +1,25 @@
+Source: IP/2006/page_19.pdf
+FinQA ID: IP/2006/page_19.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+industry segment operating profits are defined as earnings before taxes and minority interest , interest expense , corporate items and corporate special items .
+industry segment oper- ating profits are defined by the securities and exchange commission as a non-gaap financial measure , and are not gaap alternatives to net income or any other operating measure prescribed by accounting principles generally accepted in the united states .
+international paper operates in six segments : print- ing papers , industrial packaging , consumer pack- aging , distribution , forest products and specialty businesses and other .
+the following table shows the components of net earnings ( loss ) for each of the last three years : in millions 2006 2005 2004 .
+
+Financial table:
+| <i>In millions</i> | 2006 | 2005 | 2004 |
+| --- | --- | --- | --- |
+| Industry segment operating profits | $2,074 | $1,622 | $1,703 |
+| Corporate items, net | (746) | (607) | (477) |
+| Corporate special items* | 2,373 | (134) | (141) |
+| Interest expense, net | (521) | (595) | (712) |
+| Minority interest | (9) | (9) | (21) |
+| Income tax (provision) benefit | (1,889) | 407 | (114) |
+| Discontinued operations | (232) | 416 | (273) |
+| Net earnings (loss) | $1,050 | $1,100 | $(35) |
+
+Context after table:
+* corporate special items include gains on transformation plan forestland sales , goodwill impairment charges , restructuring and other charges , net losses on sales and impairments of businesses , insurance recoveries and reversals of reserves no longer required. .

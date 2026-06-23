@@ -1,0 +1,34 @@
+Source: CE/2016/page_88.pdf
+FinQA ID: CE/2016/page_88.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the purchase price allocation is based upon preliminary information and is subject to change if additional information about the facts and circumstances that existed at the acquisition date becomes available .
+the final fair value of the net assets acquired may result in adjustments to the assets and liabilities , including goodwill .
+however , any subsequent measurement period adjustments are not expected to have a material impact on the company's results of operations .
+the preliminary purchase price allocation for the softer acquisition is as follows : december 1 , 2016 ( in $ millions ) .
+
+Financial table:
+|  | As ofDecember 1, 2016 (In $ millions) |
+| --- | --- |
+| Cash and cash equivalents | 11 |
+| Trade receivables - third party and affiliates | 53 |
+| Inventories | 58 |
+| Property, plant and equipment, net | 68 |
+| Intangible assets (Note 11) | 79 |
+| Goodwill (Note 11)<sup>(1)</sup> | 106 |
+| Other assets<sup>(2)</sup> | 33 |
+| Total fair value of assets acquired | 408 |
+| Trade payables - third party and affiliates | (41) |
+| Total debt (Note 14) | (103) |
+| Deferred income taxes | (30) |
+| Other liabilities | (45) |
+| Total fair value of liabilities assumed | (219) |
+| Net assets acquired | 189 |
+
+Context after table:
+______________________________ ( 1 ) goodwill consists of expected revenue and operating synergies resulting from the acquisition .
+none of the goodwill is deductible for income tax purposes .
+( 2 ) includes a $ 23 million indemnity receivable for uncertain tax positions related to the acquisition .
+transaction related costs of $ 3 million were expensed as incurred to selling , general and administrative expenses in the consolidated statements of operations .

@@ -1,0 +1,26 @@
+Source: BLK/2013/page_57.pdf
+FinQA ID: BLK/2013/page_57.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+management believes nonoperating income ( expense ) , less net income ( loss ) attributable to nci , as adjusted , provides comparability of information among reporting periods and is an effective measure for reviewing blackrock 2019s nonoperating contribution to results .
+as compensation expense associated with ( appreciation ) depreciation on investments related to certain deferred compensation plans , which is included in operating income , substantially offsets the gain ( loss ) on the investments set aside for these plans , management believes nonoperating income ( expense ) , less net income ( loss ) attributable to nci , as adjusted , provides a useful measure , for both management and investors , of blackrock 2019s nonoperating results that impact book value .
+during 2013 , the noncash , nonoperating pre-tax gain of $ 80 million related to the contributed pennymac investment has been excluded from nonoperating income ( expense ) , less net income ( loss ) attributable to nci , as adjusted due to its nonrecurring nature and because the more than offsetting associated charitable contribution expense of $ 124 million is reported in operating income .
+( in millions ) 2013 2012 2011 nonoperating income ( expense ) , gaap basis $ 116 $ ( 54 ) $ ( 114 ) less : net income ( loss ) attributable to nci 19 ( 18 ) 2 .
+
+Financial table:
+| <i>(in millions)</i> | 2013 | 2012 | 2011 |
+| --- | --- | --- | --- |
+| Nonoperating income (expense), GAAP basis | $116 | $(54) | $(114) |
+| Less: Net income (loss) attributable to NCI | 19 | (18) | 2 |
+| Nonoperating income (expense) | 97 | (36) | (116) |
+| Gain related to Charitable Contribution | (80) | — | — |
+| Compensation expense related to (appreciation) depreciation on deferred compensation plans | (10) | (6) | 3 |
+| Nonoperating income (expense), less net income (loss) attributable to NCI, as adjusted | $7 | $(42) | $(113) |
+
+Context after table:
+gain related to charitable contribution ( 80 ) 2014 2014 compensation expense related to ( appreciation ) depreciation on deferred compensation plans ( 10 ) ( 6 ) 3 nonoperating income ( expense ) , less net income ( loss ) attributable to nci , as adjusted $ 7 $ ( 42 ) $ ( 113 ) ( c ) net income attributable to blackrock , as adjusted : management believes net income attributable to blackrock , inc. , as adjusted , and diluted earnings per common share , as adjusted , are useful measures of blackrock 2019s profitability and financial performance .
+net income attributable to blackrock , inc. , as adjusted , equals net income attributable to blackrock , inc. , gaap basis , adjusted for significant nonrecurring items , charges that ultimately will not impact blackrock 2019s book value or certain tax items that do not impact cash flow .
+see note ( a ) operating income , as adjusted , and operating margin , as adjusted , for information on the pnc ltip funding obligation , merrill lynch compensation contribution , charitable contribution , u.k .
+lease exit costs , contribution to stifs and restructuring charges .

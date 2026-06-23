@@ -1,0 +1,25 @@
+Source: PPG/2018/page_61.pdf
+FinQA ID: PPG/2018/page_61.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+divestitures glass segment in 2017 , ppg completed a multi-year strategic shift in the company's business portfolio , resulting in the exit of all glass operations which consisted of the global fiber glass business , ppg's ownership interest in two asian fiber glass joint ventures and the flat glass business .
+accordingly , the results of operations , including the gains on the divestitures , and cash flows have been recast as discontinued operations for all periods presented .
+ppg now has two reportable business segments .
+the net sales and income from discontinued operations related to the former glass segment for the three years ended december 31 , 2018 , 2017 , and 2016 were as follows: .
+
+Financial table:
+| ($ in millions) | 2018 | 2017 | 2016 |
+| --- | --- | --- | --- |
+| Net sales | $— | $217 | $908 |
+| Income from operations | $21 | $30 | $111 |
+| Net gains on the divestitures of businesses | — | 343 | 421 |
+| Income tax expense | 5 | 140 | 202 |
+| Income from discontinued operations, net of tax | $16 | $233 | $330 |
+
+Context after table:
+during 2018 , ppg released $ 13 million of previously recorded accruals and contingencies established in conjunction with the divestitures of businesses within the former glass segment as a result of completed actions , new information and updated estimates .
+also during 2018 , ppg made a final payment of $ 20 million to vitro s.a.b .
+de c.v related to the transfer of certain pension obligations upon the sale of the former flat glass business .
+north american fiber glass business on september 1 , 2017 , ppg completed the sale of its north american fiber glass business to nippon electric glass co .

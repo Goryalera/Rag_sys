@@ -1,0 +1,20 @@
+Source: AON/2010/page_55.pdf
+FinQA ID: AON/2010/page_55.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+No relevant preceding text.
+
+Financial table:
+| Years ended December 31, | 2010 | 2009 | 2008 |
+| --- | --- | --- | --- |
+| Revenue | $2,111 | $1,267 | $1,356 |
+| Operating income | 234 | 203 | 208 |
+| Operating margin | 11.1% | 16.0% | 15.3% |
+
+Context after table:
+in october 2010 , we completed the acquisition of hewitt , one of the world 2019s leading human resource consulting and outsourcing companies .
+hewitt operates globally together with aon 2019s existing consulting and outsourcing operations under the newly created aon hewitt brand .
+hewitt 2019s operating results are included in aon 2019s results of operations beginning october 1 , 2010 .
+our hr solutions segment generated approximately 25% ( 25 % ) of our consolidated total revenues in 2010 and provides a broad range of human capital services , as follows : consulting services : 2022 health and benefits advises clients about how to structure , fund , and administer employee benefit programs that attract , retain , and motivate employees .

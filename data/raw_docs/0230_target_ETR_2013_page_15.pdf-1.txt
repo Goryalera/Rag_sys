@@ -1,0 +1,27 @@
+Source: ETR/2013/page_15.pdf
+FinQA ID: ETR/2013/page_15.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the miso deferral variance is primarily due to the deferral in april 2013 , as approved by the apsc , of costs incurred since march 2010 related to the transition and implementation of joining the miso rto .
+the decommissioning trusts variance is primarily due to lower regulatory credits resulting from higher realized income on decommissioning trust fund investments .
+there is no effect on net income as the credits are offset by interest and investment income .
+entergy wholesale commodities following is an analysis of the change in net revenue comparing 2013 to 2012 .
+
+Financial table:
+|  | Amount (In Millions) |
+| --- | --- |
+| 2012 net revenue | $1,854 |
+| Mark-to-market | (58) |
+| Nuclear volume | (24) |
+| Nuclear fuel expenses | (20) |
+| Nuclear realized price changes | 58 |
+| Other | (8) |
+| 2013 net revenue | $1,802 |
+
+Context after table:
+as shown in the table above , net revenue for entergy wholesale commodities decreased by approximately $ 52 million in 2013 primarily due to : 2022 the effect of rising forward power prices on electricity derivative instruments that are not designated as hedges , including additional financial power sales conducted in the fourth quarter 2013 to offset the planned exercise of in-the-money protective call options and to lock in margins .
+these additional sales did not qualify for hedge accounting treatment , and increases in forward prices after those sales were made accounted for the majority of the negative mark-to-market variance .
+it is expected that the underlying transactions will result in earnings in first quarter 2014 as these positions settle .
+see note 16 to the financial statements for discussion of derivative instruments ; 2022 the decrease in net revenue compared to prior year resulting from the exercise of resupply options provided for in purchase power agreements where entergy wholesale commodities may elect to supply power from another source when the plant is not running .

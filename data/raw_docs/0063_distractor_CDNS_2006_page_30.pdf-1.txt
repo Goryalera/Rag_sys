@@ -1,0 +1,21 @@
+Source: CDNS/2006/page_30.pdf
+FinQA ID: CDNS/2006/page_30.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+nasdaq composite s & p information technology s & p 500 * $ 100 invested on 12/29/01 in stock or on 12/31/01 in index-incuding reinvestment of dividends .
+indexes calculated on month-end basis .
+copyright b7 2007 , standard & poor 2019s , a division of the mcgraw-hill companies , inc .
+www.researchdatagroup.com/s&p.htm december 29 , december 28 , january 3 , january 1 , december 31 , december 30 .
+
+Financial table:
+|  | December 29, 2001 | December 28, 2002 | January 3, 2004 | January 1, 2005 | December 31, 2005 | December 30, 2006 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cadence Design Systems, Inc. | 100.00 | 54.38 | 81.52 | 61.65 | 75.54 | 79.96 |
+| S & P 500 | 100.00 | 77.90 | 100.24 | 111.15 | 116.61 | 135.03 |
+| NASDAQ Composite | 100.00 | 71.97 | 107.18 | 117.07 | 120.50 | 137.02 |
+| S & P Information Technology | 100.00 | 62.59 | 92.14 | 94.50 | 95.44 | 103.47 |
+
+Context after table:
+No relevant following text.

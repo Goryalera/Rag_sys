@@ -1,0 +1,29 @@
+Source: GIS/2017/page_86.pdf
+FinQA ID: GIS/2017/page_86.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+rent expense under all operating leases from continuing operations was $ 188.1 million in fiscal 2017 , $ 189.1 million in fiscal 2016 , and $ 193.5 million in fiscal 2015 .
+some operating leases require payment of property taxes , insurance , and maintenance costs in addition to the rent payments .
+contingent and escalation rent in excess of minimum rent payments and sublease income netted in rent expense were insignificant .
+noncancelable future lease commitments are : operating capital in millions leases leases .
+
+Financial table:
+| In Millions | Operating  Leases | Capital Leases |
+| --- | --- | --- |
+| Fiscal 2018 | $118.8 | $0.4 |
+| Fiscal 2019 | 101.7 | 0.4 |
+| Fiscal 2020 | 80.7 | 0.2 |
+| Fiscal 2021 | 60.7 | 0.1 |
+| Fiscal 2022 | 49.7 | — |
+| After fiscal 2022 | 89.1 | 0.1 |
+| Total noncancelable future lease commitments | $500.7 | $1.2 |
+| Less: interest |  | (0.1) |
+| Present value of obligations under capital leases |  | $1.1 |
+
+Context after table:
+depreciation on capital leases is recorded as deprecia- tion expense in our results of operations .
+as of may 28 , 2017 , we have issued guarantees and comfort letters of $ 504.7 million for the debt and other obligations of consolidated subsidiaries , and guarantees and comfort letters of $ 165.3 million for the debt and other obligations of non-consolidated affiliates , mainly cpw .
+in addition , off-balance sheet arrangements are generally limited to the future payments under non-cancelable operating leases , which totaled $ 500.7 million as of may 28 , 2017 .
+business segment and geographic information we operate in the consumer foods industry .

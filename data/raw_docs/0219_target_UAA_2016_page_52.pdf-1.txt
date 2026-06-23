@@ -1,0 +1,25 @@
+Source: UAA/2016/page_52.pdf
+FinQA ID: UAA/2016/page_52.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, segments_geography
+
+Context before table:
+2022 net revenues in our connected fitness operating segment increased $ 34.2 million to $ 53.4 million in 2015 from $ 19.2 million in 2014 primarily due to revenues generated from our two connected fitness acquisitions in 2015 and growth in our existing connected fitness business .
+operating income ( loss ) by segment is summarized below: .
+
+Financial table:
+|  | Year Ended December 31, |  |  |  |
+| --- | --- | --- | --- | --- |
+| (In thousands) | 2015 | 2014 | $ Change | % Change |
+| North America | $460,961 | $372,347 | $88,614 | 23.8% |
+| EMEA | 3,122 | (11,763) | 14,885 | 126.5 |
+| Asia-Pacific | 36,358 | 21,858 | 14,500 | 66.3 |
+| Latin America | (30,593) | (15,423) | (15,170) | (98.4) |
+| Connected Fitness | (61,301) | (13,064) | (48,237) | (369.2) |
+| Total operating income | $408,547 | $353,955 | $54,592 | 15.4% |
+
+Context after table:
+the increase in total operating income was driven by the following : 2022 operating income in our north america operating segment increased $ 88.6 million to $ 461.0 million in 2015 from $ 372.4 million in 2014 primarily due to the items discussed above in the consolidated results of operations .
+2022 operating income in our emea operating segment increased $ 14.9 million to $ 3.1 million in 2015 from a loss of $ 11.8 million in 2014 primarily due to sales growth discussed above in the consolidated results of operations .
+2022 operating income in our asia-pacific operating segment increased $ 14.5 million to $ 36.4 million in 2015 from $ 21.9 million in 2014 primarily due to sales growth discussed above in the consolidated results of operations .
+2022 operating loss in our latin america operating segment increased $ 15.2 million to $ 30.6 million in 2015 from $ 15.4 million in 2014 primarily due to increased investments to support growth in the region and the economic challenges in brazil during the period .

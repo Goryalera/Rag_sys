@@ -1,0 +1,31 @@
+Source: INTC/2016/page_43.pdf
+FinQA ID: INTC/2016/page_43.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+management 2019s discussion and analysis of financial condition and results of operations ( continued ) the following results drove changes in ccg operating income by approximately the amounts indicated: .
+
+Financial table:
+| (In Millions) | Operating Income Reconciliation |
+| --- | --- |
+| $10,646 | 2016 CCG Operating Income |
+| 1,250 | Lower CCG platform unit cost |
+| 905 | Lower CCG operating expense |
+| 625 | Higher gross margin from CCG platform revenue<sup>1</sup> |
+| (645) | Higher factory start-up costs, primarily driven by the ramp of our 10nm process technology |
+| 345 | Other |
+| $8,166 | 2015 CCG Operating Income |
+| (2,060) | Higher CCG platform unit costs |
+| (1,565) | Lower gross margin from CCG platform revenue<sup>2</sup> |
+| 435 | Lower factory start-up costs, primarily driven by the ramp of our 14nm process technology |
+| 430 | Lower production costs primarily on our 14nm products, treated as period charges in 2014 |
+| 375 | Lower operating expense |
+| 224 | Other |
+| $10,327 | 2014 CCG Operating Income |
+
+Context after table:
+1 higher gross margin from higher ccg platform revenue was driven by higher average selling prices on notebook and desktop platforms , offset by lower desktop and notebook platform unit sales .
+2 lower gross margin from lower ccg platform revenue was driven by lower desktop and notebook platform unit sales , partially offset by higher average selling prices on desktop , notebook , and tablet platforms .
+data center group segment product overview the dcg operating segment offers platforms designed to provide leading energy-efficient performance for all server , network , and storage applications .
+in addition , dcg focuses on lowering the total cost of ownership on other specific workload- optimizations for the enterprise , cloud service providers , and communications service provider market segments .

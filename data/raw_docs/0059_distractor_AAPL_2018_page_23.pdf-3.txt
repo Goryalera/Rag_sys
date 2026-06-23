@@ -1,0 +1,21 @@
+Source: AAPL/2018/page_23.pdf
+FinQA ID: AAPL/2018/page_23.pdf-3
+Document role: distractor
+Topics: distractor
+
+Context before table:
+data points are the last day of each fiscal year for the company 2019s common stock and september 30th for indexes .
+copyright a9 2018 standard & poor 2019s , a division of s&p global .
+copyright a9 2018 s&p dow jones indices llc , a division of s&p global .
+september september september september september september .
+
+Financial table:
+|  | September2013 | September2014 | September2015 | September2016 | September2017 | September2018 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Apple Inc. | $100 | $149 | $173 | $174 | $242 | $359 |
+| S&P 500 Index | $100 | $120 | $119 | $137 | $163 | $192 |
+| S&P Information Technology Index | $100 | $129 | $132 | $162 | $209 | $275 |
+| Dow Jones U.S. Technology Supersector Index | $100 | $130 | $130 | $159 | $203 | $266 |
+
+Context after table:
+No relevant following text.

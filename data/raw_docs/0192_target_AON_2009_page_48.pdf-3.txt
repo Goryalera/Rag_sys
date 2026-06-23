@@ -1,0 +1,23 @@
+Source: AON/2009/page_48.pdf
+FinQA ID: AON/2009/page_48.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+operating income operating income increased $ 54 million or 6% ( 6 % ) from 2008 to $ 900 million in 2009 .
+in 2009 , operating income margins in this segment were 14.3% ( 14.3 % ) , up 60 basis points from 13.7% ( 13.7 % ) in 2008 .
+contributing to increased operating income and margins were the merger with benfield , lower e&o costs due to insurance recoveries , a pension curtailment gain of $ 54 million in 2009 versus a curtailment loss of $ 6 million in 2008 , declines in anti-corruption and compliance initiative costs of $ 35 million , restructuring savings , and other cost savings initiatives .
+these items were partially offset by an increase of $ 140 million in restructuring costs , $ 95 million of lower fiduciary investment income , benfield integration costs and higher amortization of intangible assets obtained in the merger , and unfavorable foreign currency translation .
+
+Financial table:
+| Years Ended December 31, | 2009 | 2008 | 2007 |
+| --- | --- | --- | --- |
+| Segment revenue | $1,267 | $1,356 | $1,345 |
+| Segment operating income | 203 | 208 | 180 |
+| Segment operating income margin | 16.0% | 15.3% | 13.4% |
+
+Context after table:
+our consulting segment generated 17% ( 17 % ) of our consolidated total revenues in 2009 and provides a broad range of human capital consulting services , as follows : consulting services : 1 .
+health and benefits advises clients about how to structure , fund , and administer employee benefit programs that attract , retain , and motivate employees .
+benefits consulting include health and welfare , executive benefits , workforce strategies and productivity , absence management , benefits administration , data-driven health , compliance , employee commitment , investment advisory and elective benefits services .
+retirement specializes in global actuarial services , defined contribution consulting , investment consulting , tax and erisa consulting , and pension administration .

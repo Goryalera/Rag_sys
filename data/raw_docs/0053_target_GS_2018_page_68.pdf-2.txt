@@ -1,0 +1,29 @@
+Source: GS/2018/page_68.pdf
+FinQA ID: GS/2018/page_68.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the goldman sachs group , inc .
+and subsidiaries management 2019s discussion and analysis net revenues the table below presents net revenues by line item. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2018 | 2017 | 2016 |
+| Investment banking | $ 7,862 | $ 7,371 | $ 6,273 |
+| Investment management | 6,514 | 5,803 | 5,407 |
+| Commissions and fees | 3,199 | 3,051 | 3,208 |
+| Market making | 9,451 | 7,660 | 9,933 |
+| Other principal transactions | 5,823 | 5,913 | 3,382 |
+| Totalnon-interestrevenues | 32,849 | 29,798 | 28,203 |
+| Interest income | 19,679 | 13,113 | 9,691 |
+| Interest expense | 15,912 | 10,181 | 7,104 |
+| Net interest income | 3,767 | 2,932 | 2,587 |
+| Total net revenues | $36,616 | $32,730 | $30,790 |
+
+Context after table:
+in the table above : 2030 investment banking consists of revenues ( excluding net interest ) from financial advisory and underwriting assignments , as well as derivative transactions directly related to these assignments .
+these activities are included in our investment banking segment .
+2030 investment management consists of revenues ( excluding net interest ) from providing investment management services to a diverse set of clients , as well as wealth advisory services and certain transaction services to high-net-worth individuals and families .
+these activities are included in our investment management segment .

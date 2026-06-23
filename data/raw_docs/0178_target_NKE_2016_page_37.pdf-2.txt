@@ -1,0 +1,26 @@
+Source: NKE/2016/page_37.pdf
+FinQA ID: NKE/2016/page_37.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+off-balance sheet arrangements in connection with various contracts and agreements , we routinely provide indemnification relating to the enforceability of intellectual property rights , coverage for legal issues that arise and other items where we are acting as the guarantor .
+currently , we have several such agreements in place .
+however , based on our historical experience and the estimated probability of future loss , we have determined that the fair value of such indemnification is not material to our financial position or results of operations .
+contractual obligations our significant long-term contractual obligations as of may 31 , 2016 and significant endorsement contracts , including related marketing commitments , entered into through the date of this report are as follows: .
+
+Financial table:
+| Description of Commitment | Cash Payments Due During the Year Ending May 31, |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| (In millions) | 2017 | 2018 | 2019 | 2020 | 2021 | Thereafter | Total |
+| Operating Leases | $491 | $453 | $395 | $347 | $301 | $1,244 | $3,231 |
+| Capital Leases | 7 | 5 | 2 | 1 | — | — | 15 |
+| Long-Term Debt<sup>(1)</sup> | 115 | 75 | 74 | 74 | 71 | 3,365 | 3,774 |
+| Endorsement Contracts<sup>(2)</sup> | 1,198 | 1,238 | 945 | 827 | 698 | 4,514 | 9,420 |
+| Product Purchase Obligations<sup>(3)</sup> | 4,149 | — | — | — | — | — | 4,149 |
+| Other Purchase Obligations<sup>(4)</sup> | 384 | 118 | 90 | 48 | 42 | 90 | 772 |
+| TOTAL | $6,344 | $1,889 | $1,506 | $1,297 | $1,112 | $9,213 | $21,361 |
+
+Context after table:
+( 1 ) the cash payments due for long-term debt include estimated interest payments .
+estimates of interest payments are based on outstanding principal amounts , applicable fixed interest rates or currently effective interest rates as of may 31 , 2016 ( if variable ) , timing of scheduled payments and the term of the debt obligations. .

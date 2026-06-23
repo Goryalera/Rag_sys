@@ -1,0 +1,27 @@
+Source: ETR/2017/page_20.pdf
+FinQA ID: ETR/2017/page_20.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities
+
+Context before table:
+see note 3 to the financial statements for additional discussion of the settlement and benefit sharing .
+the volume/weather variance is primarily due to the effect of less favorable weather on residential and commercial sales , partially offset by an increase in industrial usage .
+the increase in industrial usage is primarily due to new customers in the primary metals industry and expansion projects and an increase in demand for existing customers in the chlor-alkali industry .
+entergy wholesale commodities following is an analysis of the change in net revenue comparing 2017 to 2016 .
+
+Financial table:
+|  | Amount (In Millions) |
+| --- | --- |
+| 2016 net revenue | $1,542 |
+| FitzPatrick sale | (158) |
+| Nuclear volume | (89) |
+| FitzPatrick reimbursement agreement | 57 |
+| Nuclear fuel expenses | 108 |
+| Other | 9 |
+| 2017 net revenue | $1,469 |
+
+Context after table:
+as shown in the table above , net revenue for entergy wholesale commodities decreased by approximately $ 73 million in 2017 primarily due to the absence of net revenue from the fitzpatrick plant after it was sold to exelon in march 2017 and lower volume in the entergy wholesale commodities nuclear fleet resulting from more outage days in 2017 as compared to 2016 .
+the decrease was partially offset by an increase resulting from the reimbursement agreement with exelon pursuant to which exelon reimbursed entergy for specified out-of-pocket costs associated with preparing for the refueling and operation of fitzpatrick that otherwise would have been avoided had entergy shut down fitzpatrick in january 2017 and a decrease in nuclear fuel expenses primarily related to the impairments of the indian point 2 , indian point 3 , and palisades plants and related assets .
+revenues received from exelon in 2017 under the reimbursement agreement are offset by other operation and maintenance expenses and taxes other than income taxes and had no effect on net income .
+see note 14 to the financial statements for discussion of the sale of fitzpatrick , the reimbursement agreement with exelon , and the impairments and related charges .

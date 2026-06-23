@@ -1,0 +1,24 @@
+Source: LMT/2016/page_50.pdf
+FinQA ID: LMT/2016/page_50.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+our rms business segment provides design , manufacture , service and support for a variety of military and civil helicopters , ship and submarine mission and combat systems ; mission systems and sensors for rotary and fixed-wing aircraft ; sea and land-based missile defense systems ; radar systems ; the littoral combat ship ( lcs ) ; simulation and training services ; and unmanned systems and technologies .
+in addition , rms supports the needs of government customers in cybersecurity and delivers communication and command and control capabilities through complex mission solutions for defense applications .
+rms 2019 major programs include black hawk and seahawk helicopters , aegis combat system ( aegis ) , lcs , space fence , advanced hawkeye radar system , tpq-53 radar system , ch-53k development helicopter , and vh-92a helicopter program .
+rms 2019 operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2016 | 2015 | 2014 |
+| --- | --- | --- | --- |
+| Net sales | $13,462 | $9,091 | $8,732 |
+| Operating profit | 906 | 844 | 936 |
+| Operating margin | 6.7% | 9.3% | 10.7% |
+| Backlog atyear-end | $28,400 | $30,100 | $13,300 |
+
+Context after table:
+2016 compared to 2015 rms 2019 net sales in 2016 increased $ 4.4 billion , or 48% ( 48 % ) , compared to 2015 .
+the increase was primarily attributable to higher net sales of approximately $ 4.6 billion from sikorsky , which was acquired on november 6 , 2015 .
+net sales for 2015 include sikorsky 2019s results subsequent to the acquisition date , net of certain revenue adjustments required to account for the acquisition of this business .
+this increase was partially offset by lower net sales of approximately $ 70 million for training .

@@ -1,0 +1,24 @@
+Source: LMT/2014/page_45.pdf
+FinQA ID: LMT/2014/page_45.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, segments_geography
+
+Context before table:
+the consolidated net adjustments for 2013 and 2012 are inclusive of approximately $ 600 million and $ 500 million in unfavorable items , which include a significant profit reduction on the f-35 development contract in both years , as well as a significant profit reduction on the c-5 program in 2013 , each as described in our aeronautics business segment 2019s results of operations discussion below .
+aeronautics our aeronautics business segment is engaged in the research , design , development , manufacture , integration , sustainment , support and upgrade of advanced military aircraft , including combat and air mobility aircraft , unmanned air vehicles and related technologies .
+aeronautics 2019 major programs include the f-35 lightning ii joint strike fighter , c-130 hercules , f-16 fighting falcon , f-22 raptor and the c-5m super galaxy .
+aeronautics 2019 operating results included the following ( in millions ) : .
+
+Financial table:
+|  | 2014 | 2013 | 2012 |
+| --- | --- | --- | --- |
+| Net sales | $14,920 | $14,123 | $14,953 |
+| Operating profit | 1,649 | 1,612 | 1,699 |
+| Operating margins | 11.1% | 11.4% | 11.4% |
+| Backlog at year-end | $27,600 | $28,000 | $30,100 |
+
+Context after table:
+2014 compared to 2013 aeronautics 2019 net sales for 2014 increased $ 797 million , or 6% ( 6 % ) , compared to 2013 .
+the increase was primarily attributable to higher net sales of approximately $ 790 million for f-35 production contracts due to increased volume and sustainment activities ; about $ 55 million for the f-16 program due to increased deliveries ( 17 aircraft delivered in 2014 compared to 13 delivered in 2013 ) partially offset by contract mix ; and approximately $ 45 million for the f-22 program due to increased risk retirements .
+the increases were partially offset by lower net sales of approximately $ 55 million for the f-35 development contract due to decreased volume , partially offset by the absence in 2014 of the downward revision to the profit booking rate that occurred in 2013 ; and about $ 40 million for the c-130 program due to fewer deliveries ( 24 aircraft delivered in 2014 compared to 25 delivered in 2013 ) and decreased sustainment activities , partially offset by contract mix .
+aeronautics 2019 operating profit for 2014 increased $ 37 million , or 2% ( 2 % ) , compared to 2013 .

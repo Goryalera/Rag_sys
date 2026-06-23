@@ -1,0 +1,24 @@
+Source: LMT/2010/page_36.pdf
+FinQA ID: LMT/2010/page_36.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+key combat aircraft programs include the f-35 lightning ii , f-16 fighting falcon , and f-22 raptor fighter aircraft .
+key air mobility programs include the c-130j super hercules and the c-5m super galaxy .
+aeronautics provides logistics support , sustainment , and upgrade modification services for its aircraft .
+aeronautics 2019 operating results included the following : ( in millions ) 2010 2009 2008 .
+
+Financial table:
+| <i>(In millions)</i> | 2010 | 2009 | <i>2008</i> |
+| --- | --- | --- | --- |
+| Net sales | $13,235 | $12,201 | $11,473 |
+| Operating profit | 1,502 | 1,577 | 1,433 |
+| Operating margin | 11.3% | 12.9% | 12.5% |
+| Backlog at year-end | 27,500 | 26,700 | 27,200 |
+
+Context after table:
+net sales for aeronautics increased by 8% ( 8 % ) in 2010 compared to 2009 .
+sales increased in all three lines of business during the year .
+the $ 800 million increase in air mobility primarily was attributable to higher volume on c-130 programs , including deliveries and support activities , as well as higher volume on the c-5 reliability enhancement and re-engining program ( rerp ) .
+there were 25 c-130j deliveries in 2010 compared to 16 in 2009 .

@@ -1,0 +1,25 @@
+Source: BLK/2016/page_79.pdf
+FinQA ID: BLK/2016/page_79.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+cash outflows from investing activities , excluding the impact of consolidated sponsored investment funds , for 2016 were $ 58 million and primarily reflected $ 384 million of investment purchases , $ 119 million of purchases of property and equipment and $ 30 million related to an acquisition , partially offset by $ 441 million of net proceeds from sales and maturities of certain investments .
+cash outflows from financing activities , excluding the impact of consolidated sponsored investment funds , for 2016 were $ 2831 million , primarily resulting from $ 1.4 billion of share repurchases , including $ 1.1 billion in open market- transactions and $ 274 million of employee tax withholdings related to employee stock transactions and $ 1.5 billion of cash dividend payments , partially offset by $ 82 million of excess tax benefits from vested stock-based compensation awards .
+the company manages its financial condition and funding to maintain appropriate liquidity for the business .
+liquidity resources at december 31 , 2016 and 2015 were as follows : ( in millions ) december 31 , december 31 , cash and cash equivalents ( 1 ) $ 6091 $ 6083 cash and cash equivalents held by consolidated vres ( 2 ) ( 53 ) ( 100 ) .
+
+Financial table:
+| (in millions) | December 31, 2016 | December 31, 2015 |
+| --- | --- | --- |
+| Cash and cash equivalents<sup>(1)</sup> | $6,091 | $6,083 |
+| Cash and cash equivalents held by consolidated VREs<sup>(2)</sup> | (53) | (100) |
+| Subtotal | 6,038 | 5,983 |
+| Credit facility — undrawn | 4,000 | 4,000 |
+| Total liquidity resources<sup>(3)</sup> | $10,038 | $9,983 |
+
+Context after table:
+total liquidity resources ( 3 ) $ 10038 $ 9983 ( 1 ) the percentage of cash and cash equivalents held by the company 2019s u.s .
+subsidiaries was approximately 50% ( 50 % ) at both december 31 , 2016 and 2015 .
+see net capital requirements herein for more information on net capital requirements in certain regulated subsidiaries .
+( 2 ) the company cannot readily access such cash to use in its operating activities .

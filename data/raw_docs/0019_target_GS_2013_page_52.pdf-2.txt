@@ -1,0 +1,29 @@
+Source: GS/2013/page_52.pdf
+FinQA ID: GS/2013/page_52.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+see notes 18 and 27 to the consolidated financial statements for information about exposure to mortgage repurchase requests , mortgage rescissions and mortgage-related litigation .
+includes client execution activities related to making markets in equity products and commissions and fees from executing and clearing institutional client transactions on major stock , options and futures exchanges worldwide , as well as over-the-counter transactions .
+equities also includes our securities services business , which provides financing , securities lending and other prime brokerage services to institutional clients , including hedge funds , mutual funds , pension funds and foundations , and generates revenues primarily in the form of interest rate spreads or fees .
+the table below presents the operating results of our institutional client services segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>in millions</i> | 2013 | 2012 | 2011 |
+| Fixed Income, Currency and Commodities Client Execution | $ 8,651 | $ 9,914 | $ 9,018 |
+| Equities client execution<sup>1</sup> | 2,594 | 3,171 | 3,031 |
+| Commissions and fees | 3,103 | 3,053 | 3,633 |
+| Securities services | 1,373 | 1,986 | 1,598 |
+| Total Equities | 7,070 | 8,210 | 8,262 |
+| Total net revenues | 15,721 | 18,124 | 17,280 |
+| Operating expenses | 11,782 | 12,480 | 12,837 |
+| Pre-tax earnings | $ 3,939 | $ 5,644 | $ 4,443 |
+
+Context after table:
+in april 2013 , we completed the sale of a majority stake in our americas reinsurance business and no longer consolidate this business .
+net revenues related to the americas reinsurance business were $ 317 million for 2013 , $ 1.08 billion for 2012 and $ 880 million for 2011 .
+see note 12 to the consolidated financial statements for further information about this sale .
+net revenues in institutional client services were $ 15.72 billion for 2013 , 13% ( 13 % ) lower than 2012 .

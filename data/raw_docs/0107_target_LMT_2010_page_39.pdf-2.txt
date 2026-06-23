@@ -1,0 +1,24 @@
+Source: LMT/2010/page_39.pdf
+FinQA ID: LMT/2010/page_39.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+space transportation includes the nasa orion program and , through ownership interests in two joint ventures , expendable launch services ( united launch alliance , or ula ) and space shuttle processing activities for the u.s .
+government ( united space alliance , or usa ) .
+the space shuttle is expected to complete its final flight mission in 2011 and our involvement with its launch and processing activities will end at that time .
+space systems 2019 operating results included the following : ( in millions ) 2010 2009 2008 .
+
+Financial table:
+| <i>(In millions)</i> | 2010 | 2009 | <i>2008</i> |
+| --- | --- | --- | --- |
+| Net sales | $8,246 | $8,654 | $8,027 |
+| Operating profit | 972 | 972 | 953 |
+| Operating margin | 11.8% | 11.2% | 11.9% |
+| Backlog at year-end | 17,800 | 16,800 | 17,900 |
+
+Context after table:
+net sales for space systems decreased by 5% ( 5 % ) in 2010 compared to 2009 .
+sales declined in all three lines of business during the year .
+the $ 253 million decrease in space transportation principally was due to lower volume on the space shuttle external tank , commercial launch vehicle activity and other human space flight programs , which partially were offset by higher volume on the orion program .
+there were no commercial launches in 2010 compared to one commercial launch in 2009 .

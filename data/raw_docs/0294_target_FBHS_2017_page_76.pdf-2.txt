@@ -1,0 +1,23 @@
+Source: FBHS/2017/page_76.pdf
+FinQA ID: FBHS/2017/page_76.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the components of external long-term debt were as follows : ( in millions ) 2017 2016 .
+
+Financial table:
+| <i>(In millions)</i> | <i>2017</i> | 2016 |
+| --- | --- | --- |
+| $400 million unsecured senior note due June 2020 | $398.3 | $397.6 |
+| $500 million unsecured senior note due June 2025 | 494.3 | 493.5 |
+| $1,250 million revolving credit agreement due June 2021 | 615.0 | 540.0 |
+| Total debt | 1,507.6 | 1,431.1 |
+| Less: current portion | — | — |
+| Total long-term debt | $1,507.6 | $1,431.1 |
+
+Context after table:
+senior notes payments during the next five years as of december 31 , 2017 are zero in 2018 through 2019 , $ 400 million in 2020 and zero in 2021 through 2022 .
+in our debt agreements , there are normal and customary events of default which would permit the lenders to accelerate the debt if not cured within applicable grace periods , such as failure to pay principal or interest when due or a change in control of the company .
+there were no events of default as of december 31 , 2017 .
+financial instruments we do not enter into financial instruments for trading or speculative purposes .

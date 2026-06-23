@@ -1,0 +1,24 @@
+Source: UPS/2005/page_43.pdf
+FinQA ID: UPS/2005/page_43.pdf-2
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+these covenants are not considered material to the overall financial condition of the company , and all covenant tests were satisfied as of december 31 , 2005 .
+commitments we have contractual obligations and commitments in the form of operating leases , capital leases , debt obligations , purchase commitments , and certain other liabilities .
+we intend to satisfy these obligations through the use of cash flow from operations .
+the following table summarizes our contractual obligations and commitments as of december 31 , 2005 ( in millions ) : capitalized leases operating leases principal purchase commitments liabilities .
+
+Financial table:
+| Year | Capitalized Leases | Operating Leases | Debt Principal | Purchase Commitments | Other Liabilities |
+| --- | --- | --- | --- | --- | --- |
+| 2006 | $64 | $403 | $774 | $1,280 | $48 |
+| 2007 | 107 | 348 | 70 | 826 | 68 |
+| 2008 | 115 | 248 | 37 | 738 | 69 |
+| 2009 | 66 | 176 | 104 | 652 | 65 |
+| 2010 | 61 | 126 | 30 | 478 | 62 |
+| After 2010 | 1 | 544 | 2,637 | 689 | 285 |
+| Total | $414 | $1,845 | $3,652 | $4,663 | $597 |
+
+Context after table:
+No relevant following text.

@@ -1,0 +1,24 @@
+Source: UPS/2012/page_51.pdf
+FinQA ID: UPS/2012/page_51.pdf-3
+Document role: target
+Topics: profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+and subsidiaries management's discussion and analysis of financial condition and results of operations liquidity and capital resources operating activities the following is a summary of the significant sources ( uses ) of cash from operating activities ( amounts in millions ) : .
+
+Financial table:
+|  | 2012 | 2011 | 2010 |
+| --- | --- | --- | --- |
+| Net income | $807 | $3,804 | $3,338 |
+| Non-cash operating activities(a) | 7,301 | 4,505 | 4,398 |
+| Pension and postretirement plan contributions (UPS-sponsored plans) | (917) | (1,436) | (3,240) |
+| Income tax receivables and payables | 280 | 236 | (319) |
+| Changes in working capital and other noncurrent assets and liabilities | (148) | (12) | (340) |
+| Other operating activities | (107) | (24) | (2) |
+| Net cash from operating activities | $7,216 | $7,073 | $3,835 |
+
+Context after table:
+( a ) represents depreciation and amortization , gains and losses on derivative and foreign exchange transactions , deferred income taxes , provisions for uncollectible accounts , pension and postretirement benefit expense , stock compensation expense , impairment charges and other non-cash items .
+cash from operating activities remained strong throughout the 2010 to 2012 time period .
+operating cash flow was favorably impacted in 2012 , compared with 2011 , by lower contributions into our defined benefit pension and postretirement benefit plans ; however , this was partially offset by changes in our working capital position , which was impacted by overall growth in the business .
+the change in the cash flows for income tax receivables and payables in 2011 and 2010 was primarily related to the timing of discretionary pension contributions during 2010 , as discussed further in the following paragraph .

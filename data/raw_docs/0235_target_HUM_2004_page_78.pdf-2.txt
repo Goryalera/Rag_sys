@@ -1,0 +1,25 @@
+Source: HUM/2004/page_78.pdf
+FinQA ID: HUM/2004/page_78.pdf-2
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+ochsner is a louisiana health benefits company offering network-based managed care plans to employer-groups and medicare eligible members .
+this acquisition enabled us to enter a new market with significant market share which should facilitate new sales opportunities in this and surrounding markets , including houston , texas .
+we paid $ 157.1 million in cash , including transaction costs .
+the fair value of the tangible assets ( liabilities ) as of the acquisition date are as follows: .
+
+Financial table:
+|  | (in thousands) |
+| --- | --- |
+| Cash and cash equivalents | $15,270 |
+| Investment securities | 84,527 |
+| Premiums receivable and other current assets | 20,616 |
+| Property and equipment and other assets | 6,847 |
+| Medical and other expenses payable | (71,063) |
+| Other current liabilities | (21,604) |
+| Other liabilities | (82) |
+| Net tangible assets acquired | $34,511 |
+
+Context after table:
+No relevant following text.

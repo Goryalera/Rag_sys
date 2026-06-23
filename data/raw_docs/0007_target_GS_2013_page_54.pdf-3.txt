@@ -1,0 +1,27 @@
+Source: GS/2013/page_54.pdf
+FinQA ID: GS/2013/page_54.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+investing & lending investing & lending includes our investing activities and the origination of loans to provide financing to clients .
+these investments , some of which are consolidated , and loans are typically longer-term in nature .
+we make investments , directly and indirectly through funds that we manage , in debt securities and loans , public and private equity securities , and real estate entities .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>in millions</i> | 2013 | 2012 | 2011 |
+| Equity securities | $3,930 | $2,800 | $ 603 |
+| Debt securities and loans | 1,947 | 1,850 | 96 |
+| Other | 1,141 | 1,241 | 1,443 |
+| Total net revenues | 7,018 | 5,891 | 2,142 |
+| Operating expenses | 2,684 | 2,666 | 2,673 |
+| Pre-tax earnings/(loss) | $4,334 | $3,225 | $ (531) |
+
+Context after table:
+net revenues in investing & lending were $ 7.02 billion for 2013 , 19% ( 19 % ) higher than 2012 , reflecting a significant increase in net gains from investments in equity securities , driven by company-specific events and stronger corporate performance , as well as significantly higher global equity prices .
+in addition , net gains and net interest income from debt securities and loans were slightly higher , while other net revenues , related to our consolidated investments , were lower compared with 2012 .
+if equity markets decline or credit spreads widen , net revenues in investing & lending would likely be negatively impacted .
+operating expenses were $ 2.68 billion for 2013 , essentially unchanged compared with 2012 .

@@ -1,0 +1,21 @@
+Source: BLL/2010/page_28.pdf
+FinQA ID: BLL/2010/page_28.pdf-3
+Document role: distractor
+Topics: distractor
+
+Context before table:
+page 15 of 100 shareholder return performance the line graph below compares the annual percentage change in ball corporation 2019s cumulative total shareholder return on its common stock with the cumulative total return of the dow jones containers & packaging index and the s&p composite 500 stock index for the five-year period ended december 31 , 2010 .
+it assumes $ 100 was invested on december 31 , 2005 , and that all dividends were reinvested .
+the dow jones containers & packaging index total return has been weighted by market capitalization .
+
+Financial table:
+|  | 12/31/05 | 12/31/06 | 12/31/07 | 12/31/08 | 12/31/09 | 12/31/10 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ball Corporation | $100.00 | $110.86 | $115.36 | $107.58 | $134.96 | $178.93 |
+| DJ Containers & Packaging Index | $100.00 | $112.09 | $119.63 | $75.00 | $105.34 | $123.56 |
+| S&P 500 Index | $100.00 | $115.80 | $122.16 | $76.96 | $97.33 | $111.99 |
+| Copyright© 2011 Standard & Poor’s, a division of The McGraw-Hill Companies Inc. All rights reserved. (www.researchdatagroup.com/S&P.htm) |  |  |  |  |  |  |
+| Copyright© 2011 Dow Jones & Company. All rights reserved. |  |  |  |  |  |  |
+
+Context after table:
+No relevant following text.

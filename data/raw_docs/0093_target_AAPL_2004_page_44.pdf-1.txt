@@ -1,0 +1,25 @@
+Source: AAPL/2004/page_44.pdf
+FinQA ID: AAPL/2004/page_44.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+liquidity and capital resources the following table presents selected financial information and statistics for each of the last three fiscal years ( dollars in millions ) : .
+
+Financial table:
+|  | 2004 | 2003 | 2002 |
+| --- | --- | --- | --- |
+| Cash, cash equivalents, and short-term investments | $5,464 | $4,566 | $4,337 |
+| Accounts receivable, net | $774 | $766 | $565 |
+| Inventory | $101 | $56 | $45 |
+| Working capital | $4,375 | $3,530 | $3,730 |
+| Days sales in accounts receivable (DSO) (a) | 30 | 41 | 36 |
+| Days of supply in inventory (b) | 5 | 4 | 4 |
+| Days payables outstanding (DPO) (c) | 76 | 82 | 77 |
+| Annual operating cash flow | $934 | $289 | $89 |
+
+Context after table:
+( a ) dso is based on ending net trade receivables and most recent quarterly net sales for each period .
+( b ) days supply of inventory is based on ending inventory and most recent quarterly cost of sales for each period .
+( c ) dpo is based on ending accounts payable and most recent quarterly cost of sales adjusted for the change in inventory .
+as of september 25 , 2004 , the company had $ 5.464 billion in cash , cash equivalents , and short-term investments , an increase of $ 898 million over the same balances at the end of fiscal 2003 .

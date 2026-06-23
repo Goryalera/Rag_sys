@@ -1,0 +1,23 @@
+Source: MSI/2009/page_69.pdf
+FinQA ID: MSI/2009/page_69.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+the acquisition helped the segment strengthen its position in the rapidly growing cable market in china .
+enterprise mobility solutions segment the enterprise mobility solutions segment designs , manufactures , sells , installs and services analog and digital two-way radios , wireless lan and security products , voice and data communications products and systems for private networks , wireless broadband systems and end-to-end enterprise mobility solutions to a wide range of customers , including government and public safety agencies ( which , together with all sales to distributors of two-way communication products , are referred to as the 2018 2018government and public safety market 2019 2019 ) , as well as retail , energy and utilities , transportation , manufacturing , healthcare and other commercial customers ( which , collectively , are referred to as the 2018 2018commercial enterprise market 2019 2019 ) .
+in 2009 , the segment 2019s net sales represented 32% ( 32 % ) of the company 2019s consolidated net sales , compared to 27% ( 27 % ) in 2008 and 21% ( 21 % ) in 2007 .
+years ended december 31 percent change ( dollars in millions ) 2009 2008 2007 2009 20142008 2008 20142007 .
+
+Financial table:
+|  | <i>Years Ended December 31</i> | <i>Percent Change</i> |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| <i>(Dollars in millions)</i> | 2009 | 2008 | 2007 | 2009—2008 | <i>2008—2007</i> |
+| Segment net sales | $7,008 | $8,093 | $7,729 | (13)% | 5% |
+| Operating earnings | 1,057 | 1,496 | 1,213 | (29)% | 23% |
+
+Context after table:
+segment results 20142009 compared to 2008 in 2009 , the segment 2019s net sales were $ 7.0 billion , a decrease of 13% ( 13 % ) compared to net sales of $ 8.1 billion in 2008 .
+the 13% ( 13 % ) decrease in net sales reflects a 21% ( 21 % ) decrease in net sales to the commercial enterprise market and a 10% ( 10 % ) decrease in net sales to the government and public safety market .
+the decrease in net sales to the commercial enterprise market reflects decreased net sales in all regions .
+the decrease in net sales to the government and public safety market was primarily driven by decreased net sales in emea , north america and latin america , partially offset by higher net sales in asia .

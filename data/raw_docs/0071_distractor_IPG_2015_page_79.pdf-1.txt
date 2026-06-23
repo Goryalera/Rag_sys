@@ -1,0 +1,24 @@
+Source: IPG/2015/page_79.pdf
+FinQA ID: IPG/2015/page_79.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+notes to consolidated financial statements 2013 ( continued ) ( amounts in millions , except per share amounts ) assumptions can materially affect the estimate of fair value , and our results of operations could be materially impacted .
+there were no stock options granted during the years ended december 31 , 2015 and 2014 .
+the weighted-average grant-date fair value per option during the year ended december 31 , 2013 was $ 4.14 .
+the fair value of each option grant has been estimated with the following weighted-average assumptions. .
+
+Financial table:
+|  | Year ended December 31, 2013 |
+| --- | --- |
+| Expected volatility<sup>1</sup> | 40.2% |
+| Expected term (years)<sup>2</sup> | 6.9 |
+| Risk-free interest rate<sup>3</sup> | 1.3% |
+| Expected dividend yield<sup>4</sup> | 2.4% |
+
+Context after table:
+40.2% ( 40.2 % ) expected term ( years ) 2 .
+6.9 risk-free interest rate 3 .
+1.3% ( 1.3 % ) expected dividend yield 4 .
+2.4% ( 2.4 % ) 1 the expected volatility used to estimate the fair value of stock options awarded is based on a blend of : ( i ) historical volatility of our common stock for periods equal to the expected term of our stock options and ( ii ) implied volatility of tradable forward put and call options to purchase and sell shares of our common stock .

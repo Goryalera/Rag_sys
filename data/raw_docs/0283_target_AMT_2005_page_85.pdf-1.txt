@@ -1,0 +1,29 @@
+Source: AMT/2005/page_85.pdf
+FinQA ID: AMT/2005/page_85.pdf-1
+Document role: target
+Topics: expenses_costs, debt_liabilities
+
+Context before table:
+as of december 31 , 2005 and 2004 , the company has assessed the recoverability of the note receivable from tv azteca and concluded that no adjustment to its carrying value is required .
+an executive officer and former director of the company served as a director of tv azteca from december 1999 to february 2006 .
+as of december 31 , 2005 and 2004 , the company also had other long-term notes receivable outstanding of approximately $ 11.1 million and $ 11.2 million , respectively .
+financing arrangements outstanding amounts under the company 2019s long-term financing arrangements consisted of the following as of december 31 , ( in thousands ) : .
+
+Financial table:
+|  | 2005 | 2004 |
+| --- | --- | --- |
+| American Tower credit facility | $793,000 | $698,000 |
+| SpectraSite credit facility | 700,000 |  |
+| Senior subordinated notes | 400,000 | 400,000 |
+| Senior subordinated discount notes, net of discount and warrant valuation | 160,252 | 303,755 |
+| Senior notes, net of discount and premium | 726,754 | 1,001,817 |
+| Convertible notes, net of discount | 773,058 | 830,056 |
+| Notes payable and capital leases | 60,365 | 59,986 |
+| Total | 3,613,429 | 3,293,614 |
+| Less current portion of other long-term obligations | (162,153) | (138,386) |
+| Long-term debt | $3,451,276 | $3,155,228 |
+
+Context after table:
+new credit facilities 2014in october 2005 , the company refinanced the two existing credit facilities of its principal operating subsidiaries .
+the company replaced the existing american tower $ 1.1 billion senior secured credit facility with a new $ 1.3 billion senior secured credit facility and replaced the existing spectrasite $ 900.0 million senior secured credit facility with a new $ 1.15 billion senior secured credit facility .
+as a result of the repayment of the previous credit facilities , the company recorded a net loss on retirement of long-term obligations of $ 9.8 million in the fourth quarter of 2005. .

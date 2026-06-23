@@ -1,0 +1,26 @@
+Source: GS/2015/page_76.pdf
+FinQA ID: GS/2015/page_76.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+and subsidiaries management 2019s discussion and analysis investing & lending investing & lending includes our investing activities and the origination of loans to provide financing to clients .
+these investments and loans are typically longer-term in nature .
+we make investments , some of which are consolidated , directly and indirectly through funds and separate accounts that we manage , in debt securities and loans , public and private equity securities , and real estate entities .
+the table below presents the operating results of our investing & lending segment. .
+
+Financial table:
+|  | Year Ended December |  |  |
+| --- | --- | --- | --- |
+| <i>$ in millions</i> | 2015 | 2014 | 2013 |
+| Equity securities | $3,781 | $4,579 | $4,974 |
+| Debt securities and loans | 1,655 | 2,246 | 2,044 |
+| Total net revenues<sup>1</sup> | 5,436 | 6,825 | 7,018 |
+| Operating expenses | 2,402 | 2,819 | 2,686 |
+| Pre-tax earnings | $3,034 | $4,006 | $4,332 |
+
+Context after table:
+net revenues related to our consolidated investments , previously reported in other net revenues within investing & lending , are now reported in equity securities and debt securities and loans , as results from these activities ( $ 391 million for 2015 ) are no longer significant principally due to the sale of metro in the fourth quarter of 2014 .
+reclassifications have been made to previously reported amounts to conform to the current presentation .
+net revenues in investing & lending were $ 5.44 billion for 2015 , 20% ( 20 % ) lower than 2014 .
+this decrease was primarily due to lower net revenues from investments in equities , principally reflecting the sale of metro in the fourth quarter of 2014 and lower net gains from investments in private equities , driven by corporate performance .

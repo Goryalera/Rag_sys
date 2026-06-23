@@ -1,0 +1,28 @@
+Source: HII/2017/page_104.pdf
+FinQA ID: HII/2017/page_104.pdf-1
+Document role: target
+Topics: revenue_sales, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the company had a gross state net operating loss carry-forward of $ 39 million , which expires in 2027 .
+a deferred tax asset of approximately $ 3 million ( net of federal benefit ) has been established for the net operating loss carry-forward , with a full valuation allowance as of december 31 , 2017 .
+other state and foreign net operating loss carry-forwards are separately and cumulatively immaterial to the company 2019s deferred tax balances and expire between 2026 and 2036 .
+debt long-term debt consisted of the following: .
+
+Financial table:
+|  | December 31 |  |
+| --- | --- | --- |
+| ($ in millions) | 2017 | 2016 |
+| Senior notes due December 15, 2021, 5.000% | — | 600 |
+| Senior notes due November 15, 2025, 5.000% | 600 | 600 |
+| Senior notes due December 1, 2027, 3.483% | 600 | — |
+| Mississippi economic development revenue bonds due May 1, 2024, 7.81% | 84 | 84 |
+| Gulf opportunity zone industrial development revenue bonds due December 1, 2028, 4.55% | 21 | 21 |
+| Less unamortized debt issuance costs | (26) | (27) |
+| Total long-term debt | 1,279 | 1,278 |
+
+Context after table:
+credit facility - in november 2017 , the company terminated its second amended and restated credit agreement and entered into a new credit agreement ( the "credit facility" ) with third-party lenders .
+the credit facility includes a revolving credit facility of $ 1250 million , which may be drawn upon during a period of five years from november 22 , 2017 .
+the revolving credit facility includes a letter of credit subfacility of $ 500 million .
+the revolving credit facility has a variable interest rate on outstanding borrowings based on the london interbank offered rate ( "libor" ) plus a spread based upon the company's credit rating , which may vary between 1.125% ( 1.125 % ) and 1.500% ( 1.500 % ) .

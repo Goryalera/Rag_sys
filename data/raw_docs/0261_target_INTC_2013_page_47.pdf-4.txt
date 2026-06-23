@@ -1,0 +1,22 @@
+Source: INTC/2013/page_47.pdf
+FinQA ID: INTC/2013/page_47.pdf-4
+Document role: target
+Topics: revenue_sales, profitability, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+in summary , our cash flows for each period were as follows: .
+
+Financial table:
+| (In Millions) | 2013 | 2012 | 2011 |
+| --- | --- | --- | --- |
+| Net cash provided by operating activities | $20,776 | $18,884 | $20,963 |
+| Net cash used for investing activities | (18,073) | (14,060) | (10,301) |
+| Net cash used for financing activities | (5,498) | (1,408) | (11,100) |
+| Effect of exchange rate fluctuations on cash and cash equivalents | (9) | (3) | 5 |
+| Net increase (decrease) in cash and cash equivalents | $(2,804) | $3,413 | $(433) |
+
+Context after table:
+operating activities cash provided by operating activities is net income adjusted for certain non-cash items and changes in certain assets and liabilities .
+for 2013 compared to 2012 , the $ 1.9 billion increase in cash provided by operating activities was due to changes in working capital , partially offset by lower net income in 2013 .
+income taxes paid , net of refunds , in 2013 compared to 2012 were $ 1.1 billion lower due to lower income before taxes in 2013 and 2012 income tax overpayments .
+changes in assets and liabilities as of december 28 , 2013 , compared to december 29 , 2012 , included lower income taxes payable and receivable resulting from a reduction in taxes due in 2013 , and lower inventories due to the sell-through of older-generation products , partially offset by the ramp of 4th generation intel core processor family products .

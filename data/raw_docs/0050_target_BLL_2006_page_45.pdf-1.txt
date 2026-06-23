@@ -1,0 +1,23 @@
+Source: BLL/2006/page_45.pdf
+FinQA ID: BLL/2006/page_45.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+the company defines free cash flow as cash flow from operating activities less additions to property , plant and equipment ( capital spending ) .
+free cash flow is typically derived directly from the company 2019s cash flow statements ; however , it may be adjusted for items that affect comparability between periods .
+an example of such an item included in 2006 is the property insurance proceeds for the replacement of the fire-damaged assets in our hassloch , germany , plant , which is included in capital spending amounts .
+based on this , our consolidated free cash flow is summarized as follows: .
+
+Financial table:
+| ($ in millions) | 2006 | 2005 | 2004 |
+| --- | --- | --- | --- |
+| Cash flows from operating activities | $401.4 | $558.8 | $535.9 |
+| Capital spending | (279.6) | (291.7) | (196.0) |
+| Proceeds for replacement of fire-damaged assets | 61.3 | – | – |
+| Free cash flow | $183.1 | $267.1 | $339.9 |
+
+Context after table:
+cash flows from operating activities in 2006 were negatively affected by higher cash pension funding and higher working capital levels compared to the prior year .
+the higher working capital was a combination of higher than planned raw material inventory levels , higher income tax payments and higher accounts receivable balances , the latter resulting primarily from the repayment of a portion of the accounts receivable securitization program and late payments from customers in europe .
+management expects the increase in working capital to be temporary and that working capital levels will return to normal levels by the end of the first half of 2007. .

@@ -1,0 +1,23 @@
+Source: MSI/2007/page_70.pdf
+FinQA ID: MSI/2007/page_70.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, segments_geography
+
+Context before table:
+these acquisitions did not have a material impact on the segment results in 2006 .
+enterprise mobility solutions segment the enterprise mobility solutions segment designs , manufactures , sells , installs and services analog and digital two-way radio , voice and data communications products and systems for private networks , wireless broadband systems and end-to-end enterprise mobility solutions to a wide range of enterprise markets , including government and public safety agencies ( which , together with all sales to distributors of two-way communications products , are referred to as the 201cgovernment and public safety market 201d ) , as well as retail , utility , transportation , manufacturing , healthcare and other commercial customers ( which , collectively , are referred to as the 201ccommercial enterprise market 201d ) .
+in 2007 , the segment 2019s net sales represented 21% ( 21 % ) of the company 2019s consolidated net sales , compared to 13% ( 13 % ) in 2006 and 14% ( 14 % ) in 2005 .
+( dollars in millions ) 2007 2006 2005 2007 20142006 2006 20142005 years ended december 31 percent change .
+
+Financial table:
+|  | <i>Years Ended December 31</i> | <i>Percent Change</i> |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| <i>(Dollars in millions)</i> | <i>2007</i> | <i>2006</i> | <i>2005</i> | <i>2007—2006</i> | <i>2006—2005</i> |
+| Segment net sales | $7,729 | $5,400 | $5,038 | 43% | 7% |
+| Operating earnings | 1,213 | 958 | 860 | 27% | 11% |
+
+Context after table:
+segment results 20142007 compared to 2006 in 2007 , the segment 2019s net sales increased 43% ( 43 % ) to $ 7.7 billion , compared to $ 5.4 billion in 2006 .
+the 43% ( 43 % ) increase in net sales was primarily due to increased net sales in the commercial enterprise market , driven by the net sales from the symbol business acquired in january 2007 .
+net sales in the government and public safety market increased 6% ( 6 % ) , primarily due to strong demand in north america .
+on a geographic basis , net sales increased in all regions .

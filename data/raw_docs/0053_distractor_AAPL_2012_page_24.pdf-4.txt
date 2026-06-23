@@ -1,0 +1,21 @@
+Source: AAPL/2012/page_24.pdf
+FinQA ID: AAPL/2012/page_24.pdf-4
+Document role: distractor
+Topics: distractor
+
+Context before table:
+s&p 500 s&p computer hardware dow jones us technology comparison of 5 year cumulative total return* among apple inc. , the s&p 500 index , the s&p computer hardware index , and the dow jones us technology index *$ 100 invested on 9/30/07 in stock or index , including reinvestment of dividends .
+fiscal year ending september 30 .
+copyright a9 2012 s&p , a division of the mcgraw-hill companies inc .
+september 30 , september 30 , september 30 , september 30 , september 30 , september 30 .
+
+Financial table:
+|  | September 30,  2007 | September 30,  2008 | September 30,  2009 | September 30,  2010 | September 30,  2011 | September 30,  2012 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Apple Inc. | $100 | $74 | $121 | $185 | $248 | $437 |
+| S&P 500 | $100 | $78 | $73 | $80 | $81 | $105 |
+| S&P Computer Hardware | $100 | $84 | $99 | $118 | $134 | $214 |
+| Dow Jones US Technology | $100 | $76 | $85 | $95 | $98 | $127 |
+
+Context after table:
+No relevant following text.

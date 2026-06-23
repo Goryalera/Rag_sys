@@ -1,0 +1,34 @@
+Source: PNC/2008/page_144.pdf
+FinQA ID: PNC/2008/page_144.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+at january 1 , 2008 , we had accrued $ 91 million of interest related to tax positions , most of which related to our cross-border leasing transactions .
+the total accrued interest and penalties at december 31 , 2008 was $ 164 million .
+while the leasing related interest decreased with a payment to the irs , the $ 73 million net increase primarily resulted from our acquisition of national city .
+note 22 summarized financial information of blackrock as required by sec regulation s-x , summarized consolidated financial information of blackrock follows ( in millions ) . .
+
+Financial table:
+| December 31 | 2008 | 2007 |
+| --- | --- | --- |
+| Total assets | $19,924 | $22,561 |
+| Total liabilities | $7,367 | $10,387 |
+| Non-controlling interest | 491 | 578 |
+| Stockholders’ equity | 12,066 | 11,596 |
+| Total liabilities, non-controlling interest and stockholders’ equity | $19,924 | $22,561 |
+| Year ended December 31 | 2008 | 2007 |
+| Total revenue | $5,064 | $4,845 |
+| Total expenses | 3,471 | 3,551 |
+| Operating income | 1,593 | 1,294 |
+| Non-operating income (expense) | (574) | 529 |
+| Income before income taxes and non-controlling interest | 1,019 | 1,823 |
+| Income taxes | 388 | 464 |
+| Non-controlling interest | (155) | 364 |
+| Net income | $786 | $995 |
+
+Context after table:
+note 23 regulatory matters we are subject to the regulations of certain federal and state agencies and undergo periodic examinations by such regulatory authorities .
+the access to and cost of funding new business initiatives including acquisitions , the ability to pay dividends , the level of deposit insurance costs , and the level and nature of regulatory oversight depend , in large part , on a financial institution 2019s capital strength .
+the minimum us regulatory capital ratios are 4% ( 4 % ) for tier 1 risk-based , 8% ( 8 % ) for total risk- based and 4% ( 4 % ) for leverage .
+however , regulators may require higher capital levels when particular circumstances warrant .

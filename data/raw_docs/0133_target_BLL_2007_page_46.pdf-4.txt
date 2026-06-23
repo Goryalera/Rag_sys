@@ -1,0 +1,24 @@
+Source: BLL/2007/page_46.pdf
+FinQA ID: BLL/2007/page_46.pdf-4
+Document role: target
+Topics: revenue_sales, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+page 30 of 94 are included in capital spending amounts .
+another example is the company 2019s decision in 2007 to contribute an additional $ 44.5 million ( $ 27.3 million ) to its pension plans as part of its overall debt reduction plan .
+based on this , our consolidated free cash flow is summarized as follows: .
+
+Financial table:
+| ($ in millions) | 2007 | 2006 | 2005 |
+| --- | --- | --- | --- |
+| Cash flows from operating activities | $673.0 | $401.4 | $558.8 |
+| Incremental pension funding, net of tax | 27.3 | – | – |
+| Capital spending | (308.5) | (279.6) | (291.7) |
+| Proceeds for replacement of fire-damaged assets | 48.6 | 61.3 | – |
+| Free cash flow | $440.4 | $183.1 | $267.1 |
+
+Context after table:
+based on information currently available , we estimate cash flows from operating activities for 2008 to be approximately $ 650 million , capital spending to be approximately $ 350 million and free cash flow to be in the $ 300 million range .
+capital spending of $ 259.9 million ( net of $ 48.6 million in insurance recoveries ) in 2007 was below depreciation and amortization expense of $ 281 million .
+we continue to invest capital in our best performing operations , including projects to increase custom can capabilities , improve beverage can and end making productivity and add more beverage can capacity in europe , as well as expenditures in the aerospace and technologies segment .
+of the $ 350 million of planned capital spending for 2008 , approximately $ 180 million will be spent on top-line sales growth projects .

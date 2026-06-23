@@ -1,0 +1,22 @@
+Source: BLL/2011/page_32.pdf
+FinQA ID: BLL/2011/page_32.pdf-2
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+these financial measures may be adjusted at times for items that affect comparability between periods such as business consolidation costs and gains or losses on acquisitions and dispositions .
+nonfinancial measures in the packaging businesses include production efficiency and spoilage rates ; quality control figures ; environmental , health and safety statistics ; production and sales volumes ; asset utilization rates ; and measures of sustainability .
+additional measures used to evaluate financial performance in the aerospace and technologies segment include contract revenue realization , award and incentive fees realized , proposal win rates and backlog ( including awarded , contracted and funded backlog ) .
+results of operations consolidated sales and earnings .
+
+Financial table:
+| ($ in millions) | 2011 | 2010 | 2009 |
+| --- | --- | --- | --- |
+| Net sales | $8,630.9 | $7,630.0 | $6,710.4 |
+| Net earnings attributable to Ball Corporation | 444.0 | 468.0 | 387.9 |
+
+Context after table:
+the increase in net sales in 2011 compared to 2010 was driven largely by the increase in demand for metal packaging in the prc , improved beverage container volumes in the americas , the consolidation of latapack-ball , the acquisition of two prc joint ventures and the extruded aluminum businesses , and improved aerospace program performance .
+in addition to the business segment performance analyzed below , net earnings attributable to ball corporation included discontinued operations related to the sale of the plastics business in august 2010 , business consolidation costs , debt refinancing costs , and the equity earnings and gains on the acquisitions .
+these items are detailed in the 201cmanagement performance measures 201d section below .
+higher sales in 2010 compared to 2009 were due largely to sales associated with 2010 business acquisitions described above .

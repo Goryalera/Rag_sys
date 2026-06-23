@@ -1,0 +1,27 @@
+Source: INTC/2013/page_33.pdf
+FinQA ID: INTC/2013/page_33.pdf-1
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities
+
+Context before table:
+in addition , any statements that refer to projections of our future financial performance , our anticipated growth and trends in our businesses , uncertain events or assumptions , and other characterizations of future events or circumstances are forward-looking statements .
+such statements are based on our current expectations and could be affected by the uncertainties and risk factors described throughout this filing and particularly in 201crisk factors 201d in part i , item 1a of this form 10-k .
+our actual results may differ materially , and these forward-looking statements do not reflect the potential impact of any divestitures , mergers , acquisitions , or other business combinations that had not been completed as of february 14 , 2014 .
+overview our results of operations for each period were as follows: .
+
+Financial table:
+|  | Three Months Ended | Twelve Months Ended |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| (Dollars in Millions, Except Per Share Amounts) | Dec. 28,2013 | Sept. 28,2013 | Change | Dec. 28,2013 | Dec. 29,2012 | Change |
+| Net revenue | $13,834 | $13,483 | $351 | $52,708 | $53,341 | $(633) |
+| Gross margin | $8,571 | $8,414 | $157 | $31,521 | $33,151 | $(1,630) |
+| Gross margin percentage | 62.0% | 62.4% | (0.4)% | 59.8% | 62.1% | (2.3)% |
+| Operating income | $3,549 | $3,504 | $45 | $12,291 | $14,638 | $(2,347) |
+| Net income | $2,625 | $2,950 | $(325) | $9,620 | $11,005 | $(1,385) |
+| Diluted earnings per common share | $0.51 | $0.58 | $(0.07) | $1.89 | $2.13 | $(0.24) |
+
+Context after table:
+revenue for 2013 was down 1% ( 1 % ) from 2012 .
+pccg experienced lower platform unit sales in the first half of the year , but saw offsetting growth in the back half as the pc market began to show signs of stabilization .
+dcg continued to benefit from the build out of internet cloud computing and the strength of our product portfolio resulting in increased platform volumes for dcg for the year .
+higher factory start-up costs for our next-generation 14nm process technology led to a decrease in gross margin compared to 2012 .

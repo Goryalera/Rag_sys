@@ -1,0 +1,24 @@
+Source: PNC/2015/page_48.pdf
+FinQA ID: PNC/2015/page_48.pdf-1
+Document role: distractor
+Topics: distractor
+
+Context before table:
+our stock transfer agent and registrar is : computershare trust company , n.a .
+250 royall street canton , ma 02021 800-982-7652 registered shareholders may contact the above phone number regarding dividends and other shareholder services .
+we include here by reference the information that appears under the common stock performance graph caption at the end of this item 5 .
+( c ) details of our repurchases of pnc common stock during the fourth quarter of 2015 are included in the following table : in thousands , except per share data 2015 period total shares purchased ( a ) average paid per total shares purchased as part of publicly announced programs ( b ) maximum number of shares that may yet be purchased under the programs ( b ) .
+
+Financial table:
+| 2015 period | Total sharespurchased (a) | Averagepricepaid pershare | Total sharespurchased aspartofpubliclyannouncedprograms (b) | Maximumnumberofshares thatmay yet bepurchasedunder theprograms (b) |
+| --- | --- | --- | --- | --- |
+| October 1 – 31 | 2,528 | $89.24 | 2,506 | 85,413 |
+| November 1 – 30 | 1,923 | $94.06 | 1,923 | 83,490 |
+| December 1 – 31 | 1,379 | $95.20 | 1,379 | 82,111 |
+| Total | 5,830 | $92.24 |  |  |
+
+Context after table:
+( a ) includes pnc common stock purchased in connection with our various employee benefit plans generally related to forfeitures of unvested restricted stock awards and shares used to cover employee payroll tax withholding requirements .
+note 12 employee benefit plans and note 13 stock based compensation plans in the notes to consolidated financial statements in item 8 of this report include additional information regarding our employee benefit and equity compensation plans that use pnc common stock .
+( b ) on march 11 , 2015 , we announced that our board of directors had approved the establishment of a new stock repurchase program authorization in the amount of 100 million shares of pnc common stock , effective april 1 , 2015 .
+repurchases are made in open market or privately negotiated transactions and the timing and exact amount of common stock repurchases will depend on a number of factors including , among others , market and general economic conditions , economic capital and regulatory capital considerations , alternative uses of capital , the potential impact on our credit ratings , and contractual and regulatory limitations , including the results of the supervisory assessment of capital adequacy and capital planning processes undertaken by the federal reserve as part of the ccar process .

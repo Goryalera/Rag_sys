@@ -1,0 +1,26 @@
+Source: HII/2011/page_72.pdf
+FinQA ID: HII/2011/page_72.pdf-3
+Document role: target
+Topics: expenses_costs, debt_liabilities, segments_geography
+
+Context before table:
+the tax matters agreement also provides special rules for allocating tax liabilities in the event that the spin-off , together with certain related transactions , is not tax-free .
+see note 20 : related party transactions and former parent company equity in item 8 .
+we do not expect either the transition services agreement or the tax matters agreement to have a significant impact on our financial condition and results of operations .
+the following table presents our contractual obligations as of december 31 , 2011 , and the related estimated timing of future cash payments : ( $ in millions ) total 2012 2013 - 2014 2015 - 2016 2017 and beyond .
+
+Financial table:
+| ($ in millions) | Total | 2012 | 2013 - 2014 | 2015 - 2016 | 2017 and beyond |
+| --- | --- | --- | --- | --- | --- |
+| Long-term debt | $1,859 | $29 | $129 | $396 | $1,305 |
+| Interest payments on long-term debt (1) | 854 | 112 | 219 | 202 | 321 |
+| Operating leases | 124 | 21 | 32 | 23 | 48 |
+| Purchase obligations (2) | 2,425 | 1,409 | 763 | 209 | 44 |
+| Other long-term liabilities (3) | 587 | 66 | 96 | 67 | 358 |
+| Total contractual obligations | $5,849 | $1,637 | $1,239 | $897 | $2,076 |
+
+Context after table:
+( 1 ) interest payments include interest on $ 554 million of variable interest rate debt calculated based on interest rates at december 31 , 2011 .
+( 2 ) a 201cpurchase obligation 201d is defined as an agreement to purchase goods or services that is enforceable and legally binding on us and that specifies all significant terms , including : fixed or minimum quantities to be purchased ; fixed , minimum , or variable price provisions ; and the approximate timing of the transaction .
+these amounts are primarily comprised of open purchase order commitments to vendors and subcontractors pertaining to funded contracts .
+( 3 ) other long-term liabilities primarily consist of total accrued workers 2019 compensation reserves , deferred compensation , and other miscellaneous liabilities , of which $ 201 million is the current portion of workers 2019 compensation liabilities .

@@ -1,0 +1,23 @@
+Source: MSI/2008/page_69.pdf
+FinQA ID: MSI/2008/page_69.pdf-3
+Document role: target
+Topics: revenue_sales, profitability, expenses_costs, cash_flow_liquidity, debt_liabilities, segments_geography
+
+Context before table:
+net sales and operating results for the company 2019s three operating segments for 2008 , 2007 and 2006 are presented below .
+mobile devices segment the mobile devices segment designs , manufactures , sells and services wireless handsets with integrated software and accessory products , and licenses intellectual property .
+in 2008 , the segment 2019s net sales represented 40% ( 40 % ) of the company 2019s consolidated net sales , compared to 52% ( 52 % ) in 2007 and 66% ( 66 % ) in 2006 .
+( dollars in millions ) 2008 2007 2006 2008 20142007 2007 20142006 years ended december 31 percent change .
+
+Financial table:
+|  | <i>Years Ended December 31</i> | <i>Percent Change</i> |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| <i>(Dollars in millions)</i> | <i>2008</i> | <i>2007</i> | <i>2006</i> | <i>2008—2007</i> | <i>2007—2006</i> |
+| Segment net sales | $12,099 | $18,988 | $28,383 | (36)% | (33)% |
+| Operating earnings (loss) | (2,199) | (1,201) | 2,690 | 83% | *** |
+
+Context after table:
+*** percentage change is not meaningful .
+segment results 20142008 compared to 2007 in 2008 , the segment 2019s net sales were $ 12.1 billion , a decrease of 36% ( 36 % ) compared to net sales of $ 19.0 billion in 2007 .
+the 36% ( 36 % ) decrease in net sales was primarily driven by a 37% ( 37 % ) decrease in unit shipments .
+the segment 2019s net sales were negatively impacted by the segment 2019s limited product offerings in critical market segments , particularly 3g products , including smartphones , as well as very low-tier products .
